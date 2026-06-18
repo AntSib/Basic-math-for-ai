@@ -1,0 +1,1657 @@
+%PDF-1.5
+%ÌÕÁÔÅØĞÄÆ
+4 0 obj
+<< /S /GoTo /D [ 5 0 R /FitH ] >>
+endobj
+14 0 obj
+<< /Type /Metadata /Subtype /XML  /Length 59999 >>      
+stream
+<?xpacket begin="ï»¿" id="W5M0MpCehiHzreSzNTczkc9d"?>
+<x:xmpmeta xmlns:x="adobe:ns:meta/">
+  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+    <rdf:Description rdf:about=""
+                     xmlns:pdf="http://ns.adobe.com/pdf/1.3/"
+                     xmlns:xmpRights="http://ns.adobe.com/xap/1.0/rights/"
+                     xmlns:dc="http://purl.org/dc/elements/1.1/"
+                     xmlns:photoshop="http://ns.adobe.com/photoshop/1.0/"
+                     xmlns:xmp="http://ns.adobe.com/xap/1.0/"
+                     xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/"
+                     xmlns:stEvt="http://ns.adobe.com/xap/1.0/sType/ResourceEvent#"
+                     xmlns:pdfaid="http://www.aiim.org/pdfa/ns/id/"
+                     xmlns:pdfuaid="http://www.aiim.org/pdfua/ns/id/"
+                     xmlns:pdfx="http://ns.adobe.com/pdfx/1.3/"
+                     xmlns:prism="http://prismstandard.org/namespaces/basic/3.0/"
+                     xmlns:jav="http://www.niso.org/schemas/jav/1.0/"
+                     xmlns:xmpTPg="http://ns.adobe.com/xap/1.0/t/pg/"
+                     xmlns:stFnt="http://ns.adobe.com/xap/1.0/sType/Font#"
+                     xmlns:Iptc4xmpCore="http://iptc.org/std/Iptc4xmpCore/1.0/xmlns/"
+                     xmlns:pdfaExtension="http://www.aiim.org/pdfa/ns/extension/"
+                     xmlns:pdfaSchema="http://www.aiim.org/pdfa/ns/schema#"
+                     xmlns:pdfaProperty="http://www.aiim.org/pdfa/ns/property#"
+                     xmlns:pdfaType="http://www.aiim.org/pdfa/ns/type#"
+                     xmlns:pdfaField="http://www.aiim.org/pdfa/ns/field#">
+      <pdfaExtension:schemas>
+        <rdf:Bag>
+          <rdf:li rdf:parseType="Resource">
+            <pdfaSchema:schema>Adobe PDF Schema</pdfaSchema:schema>
+            <pdfaSchema:prefix>pdf</pdfaSchema:prefix>
+            <pdfaSchema:namespaceURI>http://ns.adobe.com/pdf/1.3/</pdfaSchema:namespaceURI>
+            <pdfaSchema:property>
+              <rdf:Seq>
+                <rdf:li rdf:parseType="Resource">
+                  <pdfaProperty:name>Trapped</pdfaProperty:name>
+                  <pdfaProperty:valueType>Text</pdfaProperty:valueType>
+                  <pdfaProperty:category>internal</pdfaProperty:category>
+                  <pdfaProperty:description>Indication if the document has been modified to include trapping information</pdfaProperty:description>
+                </rdf:li>
+              </rdf:Seq>
+            </pdfaSchema:property>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <pdfaSchema:schema>XMP Media Management Schema</pdfaSchema:schema>
+            <pdfaSchema:prefix>xmpMM</pdfaSchema:prefix>
+            <pdfaSchema:namespaceURI>http://ns.adobe.com/xap/1.0/mm/</pdfaSchema:namespaceURI>
+            <pdfaSchema:property>
+              <rdf:Seq>
+                <rdf:li rdf:parseType="Resource">
+                  <pdfaProperty:name>DocumentID</pdfaProperty:name>
+                  <pdfaProperty:valueType>URI</pdfaProperty:valueType>
+                  <pdfaProperty:category>internal</pdfaProperty:category>
+                  <pdfaProperty:description>UUID based identifier for all versions and renditions of a document</pdfaProperty:description>
+                </rdf:li>
+                <rdf:li rdf:parseType="Resource">
+                  <pdfaProperty:name>InstanceID</pdfaProperty:name>
+                  <pdfaProperty:valueType>URI</pdfaProperty:valueType>
+                  <pdfaProperty:category>internal</pdfaProperty:category>
+                  <pdfaProperty:description>UUID based identifier for specific incarnation of a document</pdfaProperty:description>
+                </rdf:li>
+                <rdf:li rdf:parseType="Resource">
+                  <pdfaProperty:name>VersionID</pdfaProperty:name>
+                  <pdfaProperty:valueType>Text</pdfaProperty:valueType>
+                  <pdfaProperty:category>internal</pdfaProperty:category>
+                  <pdfaProperty:description>Document version identifier</pdfaProperty:description>
+                </rdf:li>
+                <rdf:li rdf:parseType="Resource">
+                  <pdfaProperty:name>RenditionClass</pdfaProperty:name>
+                  <pdfaProperty:valueType>RenditionClass</pdfaProperty:valueType>
+                  <pdfaProperty:category>internal</pdfaProperty:category>
+                  <pdfaProperty:description>The manner in which a document is rendered</pdfaProperty:description>
+                </rdf:li>
+              </rdf:Seq>
+            </pdfaSchema:property>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <pdfaSchema:schema>IPTC Core Schema</pdfaSchema:schema>
+            <pdfaSchema:prefix>Iptc4xmpCore</pdfaSchema:prefix>
+            <pdfaSchema:namespaceURI>http://iptc.org/std/Iptc4xmpCore/1.0/xmlns/</pdfaSchema:namespaceURI>
+            <pdfaSchema:property>
+              <rdf:Seq>
+                <rdf:li rdf:parseType="Resource">
+                  <pdfaProperty:name>CreatorContactInfo</pdfaProperty:name>
+                  <pdfaProperty:valueType>ContactInfo</pdfaProperty:valueType>
+                  <pdfaProperty:category>external</pdfaProperty:category>
+                  <pdfaProperty:description>Document creator's contact information</pdfaProperty:description>
+                </rdf:li>
+              </rdf:Seq>
+            </pdfaSchema:property>
+            <pdfaSchema:valueType>
+              <rdf:Seq>
+                <rdf:li rdf:parseType="Resource">
+                  <pdfaType:type>ContactInfo</pdfaType:type>
+                  <pdfaType:namespaceURI>http://iptc.org/std/Iptc4xmpCore/1.0/xmlns/</pdfaType:namespaceURI>
+                  <pdfaType:prefix>Iptc4xmpCore</pdfaType:prefix>
+                  <pdfaType:description>Basic set of information to get in contact with a person</pdfaType:description>
+                  <pdfaType:field>
+                    <rdf:Seq>
+                      <rdf:li rdf:parseType="Resource">
+                        <pdfaField:name>CiAdrCity</pdfaField:name>
+                        <pdfaField:valueType>Text</pdfaField:valueType>
+                        <pdfaField:description>Contact information city</pdfaField:description>
+                      </rdf:li>
+                      <rdf:li rdf:parseType="Resource">
+                        <pdfaField:name>CiAdrCtry</pdfaField:name>
+                        <pdfaField:valueType>Text</pdfaField:valueType>
+                        <pdfaField:description>Contact information country</pdfaField:description>
+                      </rdf:li>
+                      <rdf:li rdf:parseType="Resource">
+                        <pdfaField:name>CiAdrExtadr</pdfaField:name>
+                        <pdfaField:valueType>Text</pdfaField:valueType>
+                        <pdfaField:description>Contact information address</pdfaField:description>
+                      </rdf:li>
+                      <rdf:li rdf:parseType="Resource">
+                        <pdfaField:name>CiAdrPcode</pdfaField:name>
+                        <pdfaField:valueType>Text</pdfaField:valueType>
+                        <pdfaField:description>Contact information local postal code</pdfaField:description>
+                      </rdf:li>
+                      <rdf:li rdf:parseType="Resource">
+                        <pdfaField:name>CiAdrRegion</pdfaField:name>
+                        <pdfaField:valueType>Text</pdfaField:valueType>
+                        <pdfaField:description>Contact information regional information such as state or province</pdfaField:description>
+                      </rdf:li>
+                      <rdf:li rdf:parseType="Resource">
+                        <pdfaField:name>CiEmailWork</pdfaField:name>
+                        <pdfaField:valueType>Text</pdfaField:valueType>
+                        <pdfaField:description>Contact information email address(es)</pdfaField:description>
+                      </rdf:li>
+                      <rdf:li rdf:parseType="Resource">
+                        <pdfaField:name>CiTelWork</pdfaField:name>
+                        <pdfaField:valueType>Text</pdfaField:valueType>
+                        <pdfaField:description>Contact information telephone number(s)</pdfaField:description>
+                      </rdf:li>
+                      <rdf:li rdf:parseType="Resource">
+                        <pdfaField:name>CiUrlWork</pdfaField:name>
+                        <pdfaField:valueType>Text</pdfaField:valueType>
+                        <pdfaField:description>Contact information Web URL(s)</pdfaField:description>
+                      </rdf:li>
+                    </rdf:Seq>
+                  </pdfaType:field>
+                </rdf:li>
+              </rdf:Seq>
+            </pdfaSchema:valueType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <pdfaSchema:schema>PRISM Basic Metadata</pdfaSchema:schema>
+            <pdfaSchema:prefix>prism</pdfaSchema:prefix>
+            <pdfaSchema:namespaceURI>http://prismstandard.org/namespaces/basic/3.0/</pdfaSchema:namespaceURI>
+            <pdfaSchema:property>
+              <rdf:Seq>
+                <rdf:li rdf:parseType="Resource">
+                  <pdfaProperty:name>complianceProfile</pdfaProperty:name>
+                  <pdfaProperty:valueType>Text</pdfaProperty:valueType>
+                  <pdfaProperty:category>internal</pdfaProperty:category>
+                  <pdfaProperty:description>PRISM specification compliance profile to which this document adheres</pdfaProperty:description>
+                </rdf:li>
+                <rdf:li rdf:parseType="Resource">
+                  <pdfaProperty:name>publicationName</pdfaProperty:name>
+                  <pdfaProperty:valueType>Text</pdfaProperty:valueType>
+                  <pdfaProperty:category>external</pdfaProperty:category>
+                  <pdfaProperty:description>Publication name</pdfaProperty:description>
+                </rdf:li>
+                <rdf:li rdf:parseType="Resource">
+                  <pdfaProperty:name>aggregationType</pdfaProperty:name>
+                  <pdfaProperty:valueType>Text</pdfaProperty:valueType>
+                  <pdfaProperty:category>external</pdfaProperty:category>
+                  <pdfaProperty:description>Publication type</pdfaProperty:description>
+                </rdf:li>
+                <rdf:li rdf:parseType="Resource">
+                  <pdfaProperty:name>bookEdition</pdfaProperty:name>
+                  <pdfaProperty:valueType>Text</pdfaProperty:valueType>
+                  <pdfaProperty:category>external</pdfaProperty:category>
+                  <pdfaProperty:description>Edition of the book in which the document was published</pdfaProperty:description>
+                </rdf:li>
+                <rdf:li rdf:parseType="Resource">
+                  <pdfaProperty:name>volume</pdfaProperty:name>
+                  <pdfaProperty:valueType>Text</pdfaProperty:valueType>
+                  <pdfaProperty:category>external</pdfaProperty:category>
+                  <pdfaProperty:description>Publication volume number</pdfaProperty:description>
+                </rdf:li>
+                <rdf:li rdf:parseType="Resource">
+                  <pdfaProperty:name>number</pdfaProperty:name>
+                  <pdfaProperty:valueType>Text</pdfaProperty:valueType>
+                  <pdfaProperty:category>external</pdfaProperty:category>
+                  <pdfaProperty:description>Publication issue number within a volume</pdfaProperty:description>
+                </rdf:li>
+                <rdf:li rdf:parseType="Resource">
+                  <pdfaProperty:name>pageRange</pdfaProperty:name>
+                  <pdfaProperty:valueType>Text</pdfaProperty:valueType>
+                  <pdfaProperty:category>external</pdfaProperty:category>
+                  <pdfaProperty:description>Page range for the document within the print version of its publication</pdfaProperty:description>
+                </rdf:li>
+                <rdf:li rdf:parseType="Resource">
+                  <pdfaProperty:name>issn</pdfaProperty:name>
+                  <pdfaProperty:valueType>Text</pdfaProperty:valueType>
+                  <pdfaProperty:category>external</pdfaProperty:category>
+                  <pdfaProperty:description>ISSN for the printed publication in which the document was published</pdfaProperty:description>
+                </rdf:li>
+                <rdf:li rdf:parseType="Resource">
+                  <pdfaProperty:name>eIssn</pdfaProperty:name>
+                  <pdfaProperty:valueType>Text</pdfaProperty:valueType>
+                  <pdfaProperty:category>external</pdfaProperty:category>
+                  <pdfaProperty:description>ISSN for the electronic publication in which the document was published</pdfaProperty:description>
+                </rdf:li>
+                <rdf:li rdf:parseType="Resource">
+                  <pdfaProperty:name>isbn</pdfaProperty:name>
+                  <pdfaProperty:valueType>Text</pdfaProperty:valueType>
+                  <pdfaProperty:category>external</pdfaProperty:category>
+                  <pdfaProperty:description>ISBN for the publication in which the document was published</pdfaProperty:description>
+                </rdf:li>
+                <rdf:li rdf:parseType="Resource">
+                  <pdfaProperty:name>doi</pdfaProperty:name>
+                  <pdfaProperty:valueType>Text</pdfaProperty:valueType>
+                  <pdfaProperty:category>external</pdfaProperty:category>
+                  <pdfaProperty:description>Digital Object Identifier for the document</pdfaProperty:description>
+                </rdf:li>
+                <rdf:li rdf:parseType="Resource">
+                  <pdfaProperty:name>url</pdfaProperty:name>
+                  <pdfaProperty:valueType>URL</pdfaProperty:valueType>
+                  <pdfaProperty:category>external</pdfaProperty:category>
+                  <pdfaProperty:description>URL at which the document can be found</pdfaProperty:description>
+                </rdf:li>
+                <rdf:li rdf:parseType="Resource">
+                  <pdfaProperty:name>byteCount</pdfaProperty:name>
+                  <pdfaProperty:valueType>Integer</pdfaProperty:valueType>
+                  <pdfaProperty:category>internal</pdfaProperty:category>
+                  <pdfaProperty:description>Approximate file size in octets</pdfaProperty:description>
+                </rdf:li>
+                <rdf:li rdf:parseType="Resource">
+                  <pdfaProperty:name>pageCount</pdfaProperty:name>
+                  <pdfaProperty:valueType>Integer</pdfaProperty:valueType>
+                  <pdfaProperty:category>internal</pdfaProperty:category>
+                  <pdfaProperty:description>Number of pages in the print version of the document</pdfaProperty:description>
+                </rdf:li>
+                <rdf:li rdf:parseType="Resource">
+                  <pdfaProperty:name>subtitle</pdfaProperty:name>
+                  <pdfaProperty:valueType>Text</pdfaProperty:valueType>
+                  <pdfaProperty:category>external</pdfaProperty:category>
+                  <pdfaProperty:description>Document's subtitle</pdfaProperty:description>
+                </rdf:li>
+              </rdf:Seq>
+            </pdfaSchema:property>
+          </rdf:li>
+        </rdf:Bag>
+      </pdfaExtension:schemas>
+      <pdf:Producer>Zettlr + Mermaid.js + Pandoc + LuaLaTeX</pdf:Producer>
+      <pdf:Keywords></pdf:Keywords>
+      <pdf:Trapped>False</pdf:Trapped>
+      <pdf:PDFVersion>1.5</pdf:PDFVersion>
+      <xmpRights:Marked>True</xmpRights:Marked>
+      <xmpRights:WebStatement>https://creativecommons.org/licenses/by-nc-nd/4.0/</xmpRights:WebStatement>
+      <dc:format>application/pdf</dc:format>
+      <dc:title>
+        <rdf:Alt>
+          <rdf:li xml:lang="en">Algorithmic Planetoid Document</rdf:li>
+        </rdf:Alt>
+      </dc:title>
+      <dc:description>
+        <rdf:Alt>
+          <rdf:li xml:lang="en">Algorithmic Planetoid Document</rdf:li>
+        </rdf:Alt>
+      </dc:description>
+      <dc:rights>
+        <rdf:Alt>
+          <rdf:li xml:lang="en">Â© Dmitry Vlasov 2025. All rights reserved.</rdf:li>
+        </rdf:Alt>
+      </dc:rights>
+      <dc:publisher>
+        <rdf:Bag>
+          <rdf:li>Dmitry Vlasov</rdf:li>
+        </rdf:Bag>
+      </dc:publisher>
+      <dc:date>
+        <rdf:Seq>
+          <rdf:li>2025-09-30</rdf:li>
+        </rdf:Seq>
+      </dc:date>
+      <dc:type>
+        <rdf:Bag>
+          <rdf:li>Text</rdf:li>
+        </rdf:Bag>
+      </dc:type>
+      <dc:creator>
+        <rdf:Seq>
+          <rdf:li>Dmitry Vlasov</rdf:li>
+        </rdf:Seq>
+      </dc:creator>
+      <dc:source>input.tex</dc:source>
+      <dc:language>
+        <rdf:Bag>
+          <rdf:li>ru-RU</rdf:li>
+        </rdf:Bag>
+      </dc:language>
+      <photoshop:AuthorsPosition>professor</photoshop:AuthorsPosition>
+      <xmp:CreateDate>2025-09-30T19:02:18+03:00</xmp:CreateDate>
+      <xmp:ModifyDate>2025-09-30T19:02:18+03:00</xmp:ModifyDate>
+      <xmp:MetadataDate>2025-09-30T19:02:18+03:00</xmp:MetadataDate>
+      <xmp:CreatorTool>LaTeX via pandoc</xmp:CreatorTool>
+      <xmpMM:DocumentID>uuid:d13efdc4-c46c-49b6-b5f2-00a3ef2b1333</xmpMM:DocumentID>
+      <xmpMM:InstanceID>uuid:eaeaea8d-759b-46c9-8a33-3efd7ae41dce</xmpMM:InstanceID>
+      <xmpMM:VersionID>1</xmpMM:VersionID>
+      <xmpMM:RenditionClass>default</xmpMM:RenditionClass>
+      <Iptc4xmpCore:CreatorContactInfo rdf:parseType="Resource">
+        <Iptc4xmpCore:CiAdrExtadr>dmitry-v-vlasov@mail.ru</Iptc4xmpCore:CiAdrExtadr>
+        <Iptc4xmpCore:CiEmailWork>dmitry-v-vlasov@mail.ru</Iptc4xmpCore:CiEmailWork>
+      </Iptc4xmpCore:CreatorContactInfo>
+      <prism:complianceProfile>three</prism:complianceProfile>
+      <prism:aggregationType>manual</prism:aggregationType>
+      <prism:pageCount>1</prism:pageCount>
+      <xmpTPg:Fonts>
+        <rdf:Bag>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>LMRoman10-Regular</stFnt:fontFace>
+            <stFnt:fontFamily>LM Roman 10</stFnt:fontFamily>
+            <stFnt:fontName>LMRoman10-Regular</stFnt:fontName>
+            <stFnt:versionString>2.004;PS 2.004;hotconv 1.0.49;makeotf.lib2.0.14853</stFnt:versionString>
+            <stFnt:fontFileName>lmroman10-regular.otf</stFnt:fontFileName>
+            <stFnt:fontType>opentype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>LMRoman10-Bold</stFnt:fontFace>
+            <stFnt:fontFamily>LM Roman 10</stFnt:fontFamily>
+            <stFnt:fontName>LMRoman10-Bold</stFnt:fontName>
+            <stFnt:versionString>2.004;PS 2.004;hotconv 1.0.49;makeotf.lib2.0.14853</stFnt:versionString>
+            <stFnt:fontFileName>lmroman10-bold.otf</stFnt:fontFileName>
+            <stFnt:fontType>opentype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Liberation Serif</stFnt:fontFace>
+            <stFnt:fontFamily>Liberation Serif</stFnt:fontFamily>
+            <stFnt:fontName>LiberationSerif</stFnt:fontName>
+            <stFnt:versionString>2.1.5</stFnt:versionString>
+            <stFnt:fontFileName>liberationserif-regular.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Liberation Serif</stFnt:fontFace>
+            <stFnt:fontFamily>Liberation Serif</stFnt:fontFamily>
+            <stFnt:fontName>LiberationSerif</stFnt:fontName>
+            <stFnt:versionString>2.1.5</stFnt:versionString>
+            <stFnt:fontFileName>liberationserif-regular.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Liberation Serif</stFnt:fontFace>
+            <stFnt:fontFamily>Liberation Serif</stFnt:fontFamily>
+            <stFnt:fontName>LiberationSerif</stFnt:fontName>
+            <stFnt:versionString>2.1.5</stFnt:versionString>
+            <stFnt:fontFileName>liberationserif-regular.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Liberation Serif Bold Italic</stFnt:fontFace>
+            <stFnt:fontFamily>Liberation Serif</stFnt:fontFamily>
+            <stFnt:fontName>LiberationSerif-BoldItalic</stFnt:fontName>
+            <stFnt:versionString>2.1.5</stFnt:versionString>
+            <stFnt:fontFileName>liberationserif-bolditalic.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Liberation Serif Bold</stFnt:fontFace>
+            <stFnt:fontFamily>Liberation Serif</stFnt:fontFamily>
+            <stFnt:fontName>LiberationSerif-Bold</stFnt:fontName>
+            <stFnt:versionString>2.1.5</stFnt:versionString>
+            <stFnt:fontFileName>liberationserif-bold.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Liberation Serif Italic</stFnt:fontFace>
+            <stFnt:fontFamily>Liberation Serif</stFnt:fontFamily>
+            <stFnt:fontName>LiberationSerif-Italic</stFnt:fontName>
+            <stFnt:versionString>2.1.5</stFnt:versionString>
+            <stFnt:fontFileName>liberationserif-italic.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Liberation Serif</stFnt:fontFace>
+            <stFnt:fontFamily>Liberation Serif</stFnt:fontFamily>
+            <stFnt:fontName>LiberationSerif</stFnt:fontName>
+            <stFnt:versionString>2.1.5</stFnt:versionString>
+            <stFnt:fontFileName>liberationserif-regular.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Liberation Serif Bold</stFnt:fontFace>
+            <stFnt:fontFamily>Liberation Serif</stFnt:fontFamily>
+            <stFnt:fontName>LiberationSerif-Bold</stFnt:fontName>
+            <stFnt:versionString>2.1.5</stFnt:versionString>
+            <stFnt:fontFileName>liberationserif-bold.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Liberation Serif Italic</stFnt:fontFace>
+            <stFnt:fontFamily>Liberation Serif</stFnt:fontFamily>
+            <stFnt:fontName>LiberationSerif-Italic</stFnt:fontName>
+            <stFnt:versionString>2.1.5</stFnt:versionString>
+            <stFnt:fontFileName>liberationserif-italic.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Liberation Serif Bold Italic</stFnt:fontFace>
+            <stFnt:fontFamily>Liberation Serif</stFnt:fontFamily>
+            <stFnt:fontName>LiberationSerif-BoldItalic</stFnt:fontName>
+            <stFnt:versionString>2.1.5</stFnt:versionString>
+            <stFnt:fontFileName>liberationserif-bolditalic.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Liberation Serif</stFnt:fontFace>
+            <stFnt:fontFamily>Liberation Serif</stFnt:fontFamily>
+            <stFnt:fontName>LiberationSerif</stFnt:fontName>
+            <stFnt:versionString>2.1.5</stFnt:versionString>
+            <stFnt:fontFileName>liberationserif-regular.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Liberation Serif</stFnt:fontFace>
+            <stFnt:fontFamily>Liberation Serif</stFnt:fontFamily>
+            <stFnt:fontName>LiberationSerif</stFnt:fontName>
+            <stFnt:versionString>2.1.5</stFnt:versionString>
+            <stFnt:fontFileName>liberationserif-regular.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Liberation Serif</stFnt:fontFace>
+            <stFnt:fontFamily>Liberation Serif</stFnt:fontFamily>
+            <stFnt:fontName>LiberationSerif</stFnt:fontName>
+            <stFnt:versionString>2.1.5</stFnt:versionString>
+            <stFnt:fontFileName>liberationserif-regular.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Liberation Serif</stFnt:fontFace>
+            <stFnt:fontFamily>Liberation Serif</stFnt:fontFamily>
+            <stFnt:fontName>LiberationSerif</stFnt:fontName>
+            <stFnt:versionString>2.1.5</stFnt:versionString>
+            <stFnt:fontFileName>liberationserif-regular.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Liberation Serif Bold Italic</stFnt:fontFace>
+            <stFnt:fontFamily>Liberation Serif</stFnt:fontFamily>
+            <stFnt:fontName>LiberationSerif-BoldItalic</stFnt:fontName>
+            <stFnt:versionString>2.1.5</stFnt:versionString>
+            <stFnt:fontFileName>liberationserif-bolditalic.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Liberation Serif Bold</stFnt:fontFace>
+            <stFnt:fontFamily>Liberation Serif</stFnt:fontFamily>
+            <stFnt:fontName>LiberationSerif-Bold</stFnt:fontName>
+            <stFnt:versionString>2.1.5</stFnt:versionString>
+            <stFnt:fontFileName>liberationserif-bold.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Liberation Serif Italic</stFnt:fontFace>
+            <stFnt:fontFamily>Liberation Serif</stFnt:fontFamily>
+            <stFnt:fontName>LiberationSerif-Italic</stFnt:fontName>
+            <stFnt:versionString>2.1.5</stFnt:versionString>
+            <stFnt:fontFileName>liberationserif-italic.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Liberation Serif</stFnt:fontFace>
+            <stFnt:fontFamily>Liberation Serif</stFnt:fontFamily>
+            <stFnt:fontName>LiberationSerif</stFnt:fontName>
+            <stFnt:versionString>2.1.5</stFnt:versionString>
+            <stFnt:fontFileName>liberationserif-regular.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Liberation Serif Bold</stFnt:fontFace>
+            <stFnt:fontFamily>Liberation Serif</stFnt:fontFamily>
+            <stFnt:fontName>LiberationSerif-Bold</stFnt:fontName>
+            <stFnt:versionString>2.1.5</stFnt:versionString>
+            <stFnt:fontFileName>liberationserif-bold.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Liberation Serif Italic</stFnt:fontFace>
+            <stFnt:fontFamily>Liberation Serif</stFnt:fontFamily>
+            <stFnt:fontName>LiberationSerif-Italic</stFnt:fontName>
+            <stFnt:versionString>2.1.5</stFnt:versionString>
+            <stFnt:fontFileName>liberationserif-italic.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Liberation Serif Bold Italic</stFnt:fontFace>
+            <stFnt:fontFamily>Liberation Serif</stFnt:fontFamily>
+            <stFnt:fontName>LiberationSerif-BoldItalic</stFnt:fontName>
+            <stFnt:versionString>2.1.5</stFnt:versionString>
+            <stFnt:fontFileName>liberationserif-bolditalic.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Liberation Serif</stFnt:fontFace>
+            <stFnt:fontFamily>Liberation Serif</stFnt:fontFamily>
+            <stFnt:fontName>LiberationSerif</stFnt:fontName>
+            <stFnt:versionString>2.1.5</stFnt:versionString>
+            <stFnt:fontFileName>liberationserif-regular.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Liberation Serif Bold Italic</stFnt:fontFace>
+            <stFnt:fontFamily>Liberation Serif</stFnt:fontFamily>
+            <stFnt:fontName>LiberationSerif-BoldItalic</stFnt:fontName>
+            <stFnt:versionString>2.1.5</stFnt:versionString>
+            <stFnt:fontFileName>liberationserif-bolditalic.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Liberation Serif Bold</stFnt:fontFace>
+            <stFnt:fontFamily>Liberation Serif</stFnt:fontFamily>
+            <stFnt:fontName>LiberationSerif-Bold</stFnt:fontName>
+            <stFnt:versionString>2.1.5</stFnt:versionString>
+            <stFnt:fontFileName>liberationserif-bold.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Liberation Serif Italic</stFnt:fontFace>
+            <stFnt:fontFamily>Liberation Serif</stFnt:fontFamily>
+            <stFnt:fontName>LiberationSerif-Italic</stFnt:fontName>
+            <stFnt:versionString>2.1.5</stFnt:versionString>
+            <stFnt:fontFileName>liberationserif-italic.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Liberation Serif</stFnt:fontFace>
+            <stFnt:fontFamily>Liberation Serif</stFnt:fontFamily>
+            <stFnt:fontName>LiberationSerif</stFnt:fontName>
+            <stFnt:versionString>2.1.5</stFnt:versionString>
+            <stFnt:fontFileName>liberationserif-regular.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Liberation Serif Bold</stFnt:fontFace>
+            <stFnt:fontFamily>Liberation Serif</stFnt:fontFamily>
+            <stFnt:fontName>LiberationSerif-Bold</stFnt:fontName>
+            <stFnt:versionString>2.1.5</stFnt:versionString>
+            <stFnt:fontFileName>liberationserif-bold.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Liberation Serif Italic</stFnt:fontFace>
+            <stFnt:fontFamily>Liberation Serif</stFnt:fontFamily>
+            <stFnt:fontName>LiberationSerif-Italic</stFnt:fontName>
+            <stFnt:versionString>2.1.5</stFnt:versionString>
+            <stFnt:fontFileName>liberationserif-italic.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Liberation Serif Bold Italic</stFnt:fontFace>
+            <stFnt:fontFamily>Liberation Serif</stFnt:fontFamily>
+            <stFnt:fontName>LiberationSerif-BoldItalic</stFnt:fontName>
+            <stFnt:versionString>2.1.5</stFnt:versionString>
+            <stFnt:fontFileName>liberationserif-bolditalic.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Liberation Serif</stFnt:fontFace>
+            <stFnt:fontFamily>Liberation Serif</stFnt:fontFamily>
+            <stFnt:fontName>LiberationSerif</stFnt:fontName>
+            <stFnt:versionString>2.1.5</stFnt:versionString>
+            <stFnt:fontFileName>liberationserif-regular.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Bookman Old Style</stFnt:fontFace>
+            <stFnt:fontFamily>Bookman Old Style</stFnt:fontFamily>
+            <stFnt:fontName>BookmanOldStyle</stFnt:fontName>
+            <stFnt:versionString>2.35</stFnt:versionString>
+            <stFnt:fontFileName>bookmanoldstyle-regular.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Bookman Old Style</stFnt:fontFace>
+            <stFnt:fontFamily>Bookman Old Style</stFnt:fontFamily>
+            <stFnt:fontName>BookmanOldStyle</stFnt:fontName>
+            <stFnt:versionString>2.35</stFnt:versionString>
+            <stFnt:fontFileName>bookmanoldstyle-regular.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Bookman Old Style Bold</stFnt:fontFace>
+            <stFnt:fontFamily>Bookman Old Style</stFnt:fontFamily>
+            <stFnt:fontName>BookmanOldStyle-Bold</stFnt:fontName>
+            <stFnt:versionString>2.35</stFnt:versionString>
+            <stFnt:fontFileName>bookosb.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Bookman Old Style Italic</stFnt:fontFace>
+            <stFnt:fontFamily>Bookman Old Style</stFnt:fontFamily>
+            <stFnt:fontName>BookmanOldStyle-Italic</stFnt:fontName>
+            <stFnt:versionString>2.36</stFnt:versionString>
+            <stFnt:fontFileName>bookosi.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Bookman Old Style Bold Italic</stFnt:fontFace>
+            <stFnt:fontFamily>Bookman Old Style</stFnt:fontFamily>
+            <stFnt:fontName>BookmanOldStyle-BoldItalic</stFnt:fontName>
+            <stFnt:versionString>2.35</stFnt:versionString>
+            <stFnt:fontFileName>bookosbi.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Bookman Old Style</stFnt:fontFace>
+            <stFnt:fontFamily>Bookman Old Style</stFnt:fontFamily>
+            <stFnt:fontName>BookmanOldStyle</stFnt:fontName>
+            <stFnt:versionString>2.35</stFnt:versionString>
+            <stFnt:fontFileName>bookmanoldstyle-regular.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Bookman Old Style</stFnt:fontFace>
+            <stFnt:fontFamily>Bookman Old Style</stFnt:fontFamily>
+            <stFnt:fontName>BookmanOldStyle</stFnt:fontName>
+            <stFnt:versionString>2.35</stFnt:versionString>
+            <stFnt:fontFileName>bookmanoldstyle-regular.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Bookman Old Style Bold</stFnt:fontFace>
+            <stFnt:fontFamily>Bookman Old Style</stFnt:fontFamily>
+            <stFnt:fontName>BookmanOldStyle-Bold</stFnt:fontName>
+            <stFnt:versionString>2.35</stFnt:versionString>
+            <stFnt:fontFileName>bookosb.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Bookman Old Style Italic</stFnt:fontFace>
+            <stFnt:fontFamily>Bookman Old Style</stFnt:fontFamily>
+            <stFnt:fontName>BookmanOldStyle-Italic</stFnt:fontName>
+            <stFnt:versionString>2.36</stFnt:versionString>
+            <stFnt:fontFileName>bookosi.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Bookman Old Style Bold Italic</stFnt:fontFace>
+            <stFnt:fontFamily>Bookman Old Style</stFnt:fontFamily>
+            <stFnt:fontName>BookmanOldStyle-BoldItalic</stFnt:fontName>
+            <stFnt:versionString>2.35</stFnt:versionString>
+            <stFnt:fontFileName>bookosbi.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>DejaVu Sans Mono</stFnt:fontFace>
+            <stFnt:fontFamily>DejaVu Sans Mono</stFnt:fontFamily>
+            <stFnt:fontName>DejaVuSansMono</stFnt:fontName>
+            <stFnt:versionString>2.34</stFnt:versionString>
+            <stFnt:fontFileName>dejavusansmono.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>DejaVu Sans Mono</stFnt:fontFace>
+            <stFnt:fontFamily>DejaVu Sans Mono</stFnt:fontFamily>
+            <stFnt:fontName>DejaVuSansMono</stFnt:fontName>
+            <stFnt:versionString>2.34</stFnt:versionString>
+            <stFnt:fontFileName>dejavusansmono.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>DejaVu Sans Mono</stFnt:fontFace>
+            <stFnt:fontFamily>DejaVu Sans Mono</stFnt:fontFamily>
+            <stFnt:fontName>DejaVuSansMono</stFnt:fontName>
+            <stFnt:versionString>2.34</stFnt:versionString>
+            <stFnt:fontFileName>dejavusansmono.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>DejaVu Sans Mono Bold</stFnt:fontFace>
+            <stFnt:fontFamily>DejaVu Sans Mono</stFnt:fontFamily>
+            <stFnt:fontName>DejaVuSansMono-Bold</stFnt:fontName>
+            <stFnt:versionString>2.34</stFnt:versionString>
+            <stFnt:fontFileName>dejavusansmono-bold.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>DejaVu Sans Mono Oblique</stFnt:fontFace>
+            <stFnt:fontFamily>DejaVu Sans Mono</stFnt:fontFamily>
+            <stFnt:fontName>DejaVuSansMono-Oblique</stFnt:fontName>
+            <stFnt:versionString>2.34</stFnt:versionString>
+            <stFnt:fontFileName>dejavusansmono-oblique.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>DejaVu Sans Mono Bold Oblique</stFnt:fontFace>
+            <stFnt:fontFamily>DejaVu Sans Mono</stFnt:fontFamily>
+            <stFnt:fontName>DejaVuSansMono-BoldOblique</stFnt:fontName>
+            <stFnt:versionString>2.34</stFnt:versionString>
+            <stFnt:fontFileName>dejavusansmono-boldoblique.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>DejaVu Sans Mono</stFnt:fontFace>
+            <stFnt:fontFamily>DejaVu Sans Mono</stFnt:fontFamily>
+            <stFnt:fontName>DejaVuSansMono</stFnt:fontName>
+            <stFnt:versionString>2.34</stFnt:versionString>
+            <stFnt:fontFileName>dejavusansmono.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>DejaVu Sans Mono</stFnt:fontFace>
+            <stFnt:fontFamily>DejaVu Sans Mono</stFnt:fontFamily>
+            <stFnt:fontName>DejaVuSansMono</stFnt:fontName>
+            <stFnt:versionString>2.34</stFnt:versionString>
+            <stFnt:fontFileName>dejavusansmono.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>DejaVu Sans Mono</stFnt:fontFace>
+            <stFnt:fontFamily>DejaVu Sans Mono</stFnt:fontFamily>
+            <stFnt:fontName>DejaVuSansMono</stFnt:fontName>
+            <stFnt:versionString>2.34</stFnt:versionString>
+            <stFnt:fontFileName>dejavusansmono.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>DejaVu Sans Mono Bold</stFnt:fontFace>
+            <stFnt:fontFamily>DejaVu Sans Mono</stFnt:fontFamily>
+            <stFnt:fontName>DejaVuSansMono-Bold</stFnt:fontName>
+            <stFnt:versionString>2.34</stFnt:versionString>
+            <stFnt:fontFileName>dejavusansmono-bold.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>DejaVu Sans Mono Oblique</stFnt:fontFace>
+            <stFnt:fontFamily>DejaVu Sans Mono</stFnt:fontFamily>
+            <stFnt:fontName>DejaVuSansMono-Oblique</stFnt:fontName>
+            <stFnt:versionString>2.34</stFnt:versionString>
+            <stFnt:fontFileName>dejavusansmono-oblique.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>DejaVu Sans Mono Bold Oblique</stFnt:fontFace>
+            <stFnt:fontFamily>DejaVu Sans Mono</stFnt:fontFamily>
+            <stFnt:fontName>DejaVuSansMono-BoldOblique</stFnt:fontName>
+            <stFnt:versionString>2.34</stFnt:versionString>
+            <stFnt:fontFileName>dejavusansmono-boldoblique.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>DejaVu Sans Mono</stFnt:fontFace>
+            <stFnt:fontFamily>DejaVu Sans Mono</stFnt:fontFamily>
+            <stFnt:fontName>DejaVuSansMono</stFnt:fontName>
+            <stFnt:versionString>2.34</stFnt:versionString>
+            <stFnt:fontFileName>dejavusansmono.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>DejaVu Sans Mono Bold</stFnt:fontFace>
+            <stFnt:fontFamily>DejaVu Sans Mono</stFnt:fontFamily>
+            <stFnt:fontName>DejaVuSansMono-Bold</stFnt:fontName>
+            <stFnt:versionString>2.34</stFnt:versionString>
+            <stFnt:fontFileName>dejavusansmono-bold.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>DejaVu Sans Mono Oblique</stFnt:fontFace>
+            <stFnt:fontFamily>DejaVu Sans Mono</stFnt:fontFamily>
+            <stFnt:fontName>DejaVuSansMono-Oblique</stFnt:fontName>
+            <stFnt:versionString>2.34</stFnt:versionString>
+            <stFnt:fontFileName>dejavusansmono-oblique.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>DejaVu Sans Mono Bold Oblique</stFnt:fontFace>
+            <stFnt:fontFamily>DejaVu Sans Mono</stFnt:fontFamily>
+            <stFnt:fontName>DejaVuSansMono-BoldOblique</stFnt:fontName>
+            <stFnt:versionString>2.34</stFnt:versionString>
+            <stFnt:fontFileName>dejavusansmono-boldoblique.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Bookman Old Style Bold</stFnt:fontFace>
+            <stFnt:fontFamily>Bookman Old Style</stFnt:fontFamily>
+            <stFnt:fontName>BookmanOldStyle-Bold</stFnt:fontName>
+            <stFnt:versionString>2.35</stFnt:versionString>
+            <stFnt:fontFileName>bookosb.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Bookman Old Style Bold</stFnt:fontFace>
+            <stFnt:fontFamily>Bookman Old Style</stFnt:fontFamily>
+            <stFnt:fontName>BookmanOldStyle-Bold</stFnt:fontName>
+            <stFnt:versionString>2.35</stFnt:versionString>
+            <stFnt:fontFileName>bookosb.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontName>lasy6</stFnt:fontName>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>LMSans10-Regular</stFnt:fontFace>
+            <stFnt:fontFamily>LM Sans 10</stFnt:fontFamily>
+            <stFnt:fontName>LMSans10-Regular</stFnt:fontName>
+            <stFnt:versionString>2.004;PS 2.004;hotconv 1.0.49;makeotf.lib2.0.14853</stFnt:versionString>
+            <stFnt:fontFileName>lmsans10-regular.otf</stFnt:fontFileName>
+            <stFnt:fontType>opentype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>DejaVu Sans Mono</stFnt:fontFace>
+            <stFnt:fontFamily>DejaVu Sans Mono</stFnt:fontFamily>
+            <stFnt:fontName>DejaVuSansMono</stFnt:fontName>
+            <stFnt:versionString>2.34</stFnt:versionString>
+            <stFnt:fontFileName>dejavusansmono.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>LatinModernMath-Regular</stFnt:fontFace>
+            <stFnt:fontFamily>Latin Modern Math</stFnt:fontFamily>
+            <stFnt:fontName>LatinModernMath-Regular</stFnt:fontName>
+            <stFnt:versionString>1.959</stFnt:versionString>
+            <stFnt:fontFileName>latinmodern-math.otf</stFnt:fontFileName>
+            <stFnt:fontType>opentype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>LatinModernMath-Regular</stFnt:fontFace>
+            <stFnt:fontFamily>Latin Modern Math</stFnt:fontFamily>
+            <stFnt:fontName>LatinModernMath-Regular</stFnt:fontName>
+            <stFnt:versionString>1.959</stFnt:versionString>
+            <stFnt:fontFileName>latinmodern-math.otf</stFnt:fontFileName>
+            <stFnt:fontType>opentype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>LatinModernMath-Regular</stFnt:fontFace>
+            <stFnt:fontFamily>Latin Modern Math</stFnt:fontFamily>
+            <stFnt:fontName>LatinModernMath-Regular</stFnt:fontName>
+            <stFnt:versionString>1.959</stFnt:versionString>
+            <stFnt:fontFileName>latinmodern-math.otf</stFnt:fontFileName>
+            <stFnt:fontType>opentype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>LatinModernMath-Regular</stFnt:fontFace>
+            <stFnt:fontFamily>Latin Modern Math</stFnt:fontFamily>
+            <stFnt:fontName>LatinModernMath-Regular</stFnt:fontName>
+            <stFnt:versionString>1.959</stFnt:versionString>
+            <stFnt:fontFileName>latinmodern-math.otf</stFnt:fontFileName>
+            <stFnt:fontType>opentype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>LatinModernMath-Regular</stFnt:fontFace>
+            <stFnt:fontFamily>Latin Modern Math</stFnt:fontFamily>
+            <stFnt:fontName>LatinModernMath-Regular</stFnt:fontName>
+            <stFnt:versionString>1.959</stFnt:versionString>
+            <stFnt:fontFileName>latinmodern-math.otf</stFnt:fontFileName>
+            <stFnt:fontType>opentype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>LatinModernMath-Regular</stFnt:fontFace>
+            <stFnt:fontFamily>Latin Modern Math</stFnt:fontFamily>
+            <stFnt:fontName>LatinModernMath-Regular</stFnt:fontName>
+            <stFnt:versionString>1.959</stFnt:versionString>
+            <stFnt:fontFileName>latinmodern-math.otf</stFnt:fontFileName>
+            <stFnt:fontType>opentype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontName>lmmi10</stFnt:fontName>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontName>lmmi7</stFnt:fontName>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontName>lmmi5</stFnt:fontName>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>LatinModernMath-Regular</stFnt:fontFace>
+            <stFnt:fontFamily>Latin Modern Math</stFnt:fontFamily>
+            <stFnt:fontName>LatinModernMath-Regular</stFnt:fontName>
+            <stFnt:versionString>1.959</stFnt:versionString>
+            <stFnt:fontFileName>latinmodern-math.otf</stFnt:fontFileName>
+            <stFnt:fontType>opentype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>LatinModernMath-Regular</stFnt:fontFace>
+            <stFnt:fontFamily>Latin Modern Math</stFnt:fontFamily>
+            <stFnt:fontName>LatinModernMath-Regular</stFnt:fontName>
+            <stFnt:versionString>1.959</stFnt:versionString>
+            <stFnt:fontFileName>latinmodern-math.otf</stFnt:fontFileName>
+            <stFnt:fontType>opentype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>LatinModernMath-Regular</stFnt:fontFace>
+            <stFnt:fontFamily>Latin Modern Math</stFnt:fontFamily>
+            <stFnt:fontName>LatinModernMath-Regular</stFnt:fontName>
+            <stFnt:versionString>1.959</stFnt:versionString>
+            <stFnt:fontFileName>latinmodern-math.otf</stFnt:fontFileName>
+            <stFnt:fontType>opentype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>LatinModernMath-Regular</stFnt:fontFace>
+            <stFnt:fontFamily>Latin Modern Math</stFnt:fontFamily>
+            <stFnt:fontName>LatinModernMath-Regular</stFnt:fontName>
+            <stFnt:versionString>1.959</stFnt:versionString>
+            <stFnt:fontFileName>latinmodern-math.otf</stFnt:fontFileName>
+            <stFnt:fontType>opentype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>LatinModernMath-Regular</stFnt:fontFace>
+            <stFnt:fontFamily>Latin Modern Math</stFnt:fontFamily>
+            <stFnt:fontName>LatinModernMath-Regular</stFnt:fontName>
+            <stFnt:versionString>1.959</stFnt:versionString>
+            <stFnt:fontFileName>latinmodern-math.otf</stFnt:fontFileName>
+            <stFnt:fontType>opentype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>LatinModernMath-Regular</stFnt:fontFace>
+            <stFnt:fontFamily>Latin Modern Math</stFnt:fontFamily>
+            <stFnt:fontName>LatinModernMath-Regular</stFnt:fontName>
+            <stFnt:versionString>1.959</stFnt:versionString>
+            <stFnt:fontFileName>latinmodern-math.otf</stFnt:fontFileName>
+            <stFnt:fontType>opentype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontName>msam10</stFnt:fontName>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontName>msam7</stFnt:fontName>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontName>msam5</stFnt:fontName>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontName>msbm10</stFnt:fontName>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontName>msbm7</stFnt:fontName>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontName>msbm5</stFnt:fontName>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>DejaVu Sans Mono Oblique</stFnt:fontFace>
+            <stFnt:fontFamily>DejaVu Sans Mono</stFnt:fontFamily>
+            <stFnt:fontName>DejaVuSansMono-Oblique</stFnt:fontName>
+            <stFnt:versionString>2.34</stFnt:versionString>
+            <stFnt:fontFileName>dejavusansmono-oblique.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>DejaVu Sans Mono Bold</stFnt:fontFace>
+            <stFnt:fontFamily>DejaVu Sans Mono</stFnt:fontFamily>
+            <stFnt:fontName>DejaVuSansMono-Bold</stFnt:fontName>
+            <stFnt:versionString>2.34</stFnt:versionString>
+            <stFnt:fontFileName>dejavusansmono-bold.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>DejaVu Sans Mono Bold Oblique</stFnt:fontFace>
+            <stFnt:fontFamily>DejaVu Sans Mono</stFnt:fontFamily>
+            <stFnt:fontName>DejaVuSansMono-BoldOblique</stFnt:fontName>
+            <stFnt:versionString>2.34</stFnt:versionString>
+            <stFnt:fontFileName>dejavusansmono-boldoblique.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Liberation Serif</stFnt:fontFace>
+            <stFnt:fontFamily>Liberation Serif</stFnt:fontFamily>
+            <stFnt:fontName>LiberationSerif</stFnt:fontName>
+            <stFnt:versionString>2.1.5</stFnt:versionString>
+            <stFnt:fontFileName>liberationserif-regular.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Liberation Serif Bold</stFnt:fontFace>
+            <stFnt:fontFamily>Liberation Serif</stFnt:fontFamily>
+            <stFnt:fontName>LiberationSerif-Bold</stFnt:fontName>
+            <stFnt:versionString>2.1.5</stFnt:versionString>
+            <stFnt:fontFileName>liberationserif-bold.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Liberation Serif</stFnt:fontFace>
+            <stFnt:fontFamily>Liberation Serif</stFnt:fontFamily>
+            <stFnt:fontName>LiberationSerif</stFnt:fontName>
+            <stFnt:versionString>2.1.5</stFnt:versionString>
+            <stFnt:fontFileName>liberationserif-regular.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Liberation Serif Bold</stFnt:fontFace>
+            <stFnt:fontFamily>Liberation Serif</stFnt:fontFamily>
+            <stFnt:fontName>LiberationSerif-Bold</stFnt:fontName>
+            <stFnt:versionString>2.1.5</stFnt:versionString>
+            <stFnt:fontFileName>liberationserif-bold.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Liberation Serif Bold</stFnt:fontFace>
+            <stFnt:fontFamily>Liberation Serif</stFnt:fontFamily>
+            <stFnt:fontName>LiberationSerif-Bold</stFnt:fontName>
+            <stFnt:versionString>2.1.5</stFnt:versionString>
+            <stFnt:fontFileName>liberationserif-bold.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Liberation Serif Italic</stFnt:fontFace>
+            <stFnt:fontFamily>Liberation Serif</stFnt:fontFamily>
+            <stFnt:fontName>LiberationSerif-Italic</stFnt:fontName>
+            <stFnt:versionString>2.1.5</stFnt:versionString>
+            <stFnt:fontFileName>liberationserif-italic.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Bookman Old Style Bold</stFnt:fontFace>
+            <stFnt:fontFamily>Bookman Old Style</stFnt:fontFamily>
+            <stFnt:fontName>BookmanOldStyle-Bold</stFnt:fontName>
+            <stFnt:versionString>2.35</stFnt:versionString>
+            <stFnt:fontFileName>bookosb.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+          <rdf:li rdf:parseType="Resource">
+            <stFnt:fontFace>Liberation Serif</stFnt:fontFace>
+            <stFnt:fontFamily>Liberation Serif</stFnt:fontFamily>
+            <stFnt:fontName>LiberationSerif</stFnt:fontName>
+            <stFnt:versionString>2.1.5</stFnt:versionString>
+            <stFnt:fontFileName>liberationserif-regular.ttf</stFnt:fontFileName>
+            <stFnt:fontType>truetype</stFnt:fontType>
+          </rdf:li>
+        </rdf:Bag>
+      </xmpTPg:Fonts>
+      <xmpTPg:NPages>1</xmpTPg:NPages>
+    </rdf:Description>
+  </rdf:RDF>
+</x:xmpmeta>
+                                                               
+                                                               
+                                                               
+                                                               
+                                                               
+                                                               
+                                                               
+                                                               
+                                                               
+                                                               
+                                                               
+                                                               
+                                                               
+                                                               
+                                                               
+                                                               
+                                                               
+                                                               
+                                                               
+                                                               
+                                                               
+                                                               
+                                                               
+                                                               
+                                                               
+                                                               
+                                                               
+                                                               
+                                                               
+                                                               
+                                                               
+                                                               
+<?xpacket end="w"?>
+
+endstream
+endobj
+16 0 obj
+<< /Filter /FlateDecode /Length 5975 >>       
+stream
+xÚÍ\Ë+»­÷Wøº¢÷hènÛÈ,É%È½ƒs$“ûûwQ¢$ªªüÚ½²î¶UzP$E.RR©ÃÿÔá——¿hüW}ğa	Ù’q‹Šñğ÷ß^şú7<ø><¨Åætø¿Rõ·ƒËaQÁâû¯‡¿¼üéEqgıÿâÑBóŸÿ p*øó//ß^şpÑÊt\²5Ñ¾ısMILjÉ>¾ıvøë›²'£ìEáƒfgúØc@ñùr4ôÿ’ğıŒOÆçãøj\~«PãÕxEuOø”Úã«6oÜWm ı÷{êÕ?ğù¬¥S?Tûâ·­.‘Ërº|+ı”Q0ìÙµïŞ¾Í¢úß¾ıñ	2ÿü’2f.-&»Æ¿ÏÓ±z…’àïœøDÿóHú Õ’²Ó4¢^t4‡hÂ’Uài¨hvÇ©ÜÈK&8ÙKÒKX÷aœR.ÔOøx|ç2ÿI\Ğ¨¥ˆ¾èOeÜ§BÎ#Ë¬ÔUï.à×%pÛ‡8èÖ|Ç˜Ÿev¸¸°7ü\‚×«ùÄÓĞp¦×lè—H4Ÿvéç>.v,´ª7•—R,—–aj|Æ„.’aeÄ¬0ÄµNšFwåäàTY×µ3Iß¹tÉ<t³aèó‘[)¥Uáğ¬Ú,¾q³‘^	¥>\!
+Ô†T.è¾ÖíÑ¿ÍúP¬N}øQ›ŞÒ‡¦¥õEÁ½I	uËÖWïIŒ=‹Fpù¹„6×µcŠ|òÈ8JkÖ[­âÕU2’És/e¼Âæ6B™/)„	i‹Ò§jM~	Ÿ\ËøÉæ1”`ílµGM8œ™åÉœñÁ„]ªö€ì‚×4;üWµÜG¶Ÿl/B}înÚü7<ı6ü<•‰œ¿	7<Ès‹W[?ìlè~Xû¸Ìrí‡‹wİ· –ÖD·š}± :»›¶±h1ÛG’y©uaN1'
+WòàNyëï2kİZoyÑµèÇù#}ÉuÌ]ÌM;²"ëuz+}5ÖUïQk«ÕºÑw­¼ĞcÀ«ièjämY$×„f7|â…t¾a¸†l«*´şŠAª¸¤:Ï}…VËÊ¥kb",ÆWÖ:V‚¦]è)Å‡˜=àvéW3Kér)ÜjÏ­#+‡s¬‡—i5yÂ6DÅ]Ò¯[t¯N”eÜ™ã„udvnSĞÃu1“ØÊõÖË„`ïºù»œÙ›äjÖu
+°®Ü^*VnÙî_‹“ÔÉ3ctŠo<M]z´‘¹œ›L3ÕÚ¦’ùš…k*f×4ZªÄY}„ÔùéY8…Ì¥…•’ÏæïMŸÑV¹«¦úhsS‰•'¯İ7Ùp;ßĞ½P›ÒÀÍÂ™pE%oè@GwI2£†ìãn¦&ÅïÏ¨€ÔŞêˆË‹F¤Õ H‹&”ïk¬šáıu6á­ÜMíµÅÒ&:Û¹9vµ—ÌÏt÷Ö-É›ŸÅİOÔ|İİ³#xÚ­[³hco»uc–ŒY<áÖA/>¥Õ,G` L£O±.ñÜŠÃªZB¿>dI7„Wv{B®Îy¡[®ò±èñ6N=ª}çÏFø eÒ×ÀÜ¹k*Gi.˜l¢ß·ºñŠğª–ÿ“C™w¶_dqOS¾Z©Ôné©ë«ö–#!?×¸&ÿ™Ø„dVyß° uKÊâìhüŞQc`åq+äEk6W­zŞ</w{*ÍçV+í
+nD¤W ¶JsÜs0§r9í˜iLİ˜ØXAçÌàq<xTÌJâSEfYõ›ñR½–äxbTAà®KkK•¶EYÆúaHŸXê§U-#×Z“!N"]‡,\ã»²'™1\éá$`”_Á(?Ã¨&à«FÀ[¶%³Ğ\÷E_|òK²=ÿTdã„c.ˆ†âê°¬¬(ÖbybD<ÖV*É£<•IÑ–ˆ8ŸûÃ+–¥š´gY*D:K´Î&¤Â›k62Ã6Ìsj%75LWñvgd…/ÜÚÊÖ¤64Ş{¨ı^I@ÓIw³ÀjÊ¨Æ]XçâÖuêã7lw5VÑJ‡öX" @™fİ˜ÏäzT'.Ì0]ØØÃ•ü¶IÕ8oıH¦tQ¡SÁ!6ïã¢ıIÛLÍ—[©kØånŸÆïgPœ÷nqÚİIÎèÅ¸ç’3Ê.İÎ3_%g¤Ñ¨¨jÏh4LÇÑÂ„ë†›Ğád\z’'ÎyÕû•¿pç§zªT~0Úó6,Ã@Ø›»¨.õ9œğŒŸ;ª@¼G“×`¨kÙ›äŞnÂºÒì,LÇ~ê„gï‰g}‚Urw“*7 Oòñ,PèaTĞR%ƒ JL› yÿ »Šù¬cïYrHÚÅn-ï‚J7%)¯V¥–³*ù÷¬Äœ¹"ƒO5C›Çq6d]G¹³ù×@Òm D»O>¬'ş=‹Ä*à!8¢5›ê|Î
+Qùòô7›7nzAØôÅ9³¡qG_|c!÷^Meˆ`I»İL…ÖÚ‘Ø»ù`¯Í’`ùfªŠMa	\;'pw÷»¼J‹6±³İ²ö
+x“×IæmÉ×%ñ@Ò®˜®–š4}=¬(f¯-\-FìáDr÷Â‰äß®/‚ª“Ém¿C>×3Š5¯VÇ›PñDÅU³¾½7³ÎûŠÃÆÆÉ´»çŒeµÚw’ßµÑ´6Úá²]"ÔM"ÔqÖ‚“É5ƒù>œõ~Jj·’¢‹İqôzO¦¹¹/Û¿m’–½çÕN&§+ñ4ÜKJ7ıæ!ĞïRóšä!^_…¡ÌÎæ‹G>7V…ïÊÏví§©Ï;‰g3Ğ«ï`û‘%ûTšy0·<¦¸à5B¨ÿZ˜bŸÜŠš²¼ïg8Ly ·<Î´)è»áŒQfÑ¨óL8ãóâs\q¨ø-—õ¤´Ëæí7ZG4µÖT2?É÷±@Õ'œSÛ.‚qÄ¦n793"œ¯ærZ/>†ï8Ìµ{úÌÜ9}öÃB2›)iöµüªËfÖPz¶U‰õFÖI¥všÁsŞÙp&Tn}”ö¦‰wñyG¿èhqüÁ\ß&'SRÃ¡Ğ÷„g…¾\ª§ë'–ZzŒ’Yfr÷Ğ¡uz±k&Õ€3ØÛà°b´`Ÿ!{‚Á¾Í±IÑ.b	ƒ•0Ot1{ÙÚÍé§ÍJ´¡„3SVı§S{^»ä0W[()ß|FÊo{Bî÷¶oÇ9çBë)«>TóJ—	à]tõC5éiWªÍM	zì´»mwNÍÕÒ{ªÀmõ0%…%ıÔìŠ¾³cDq_+_ÿì\¥AŠcÚ?h)Ì8õ3>Ùjy±ÜMäÓJ–GÂñéM B5Ú”ŠwÙôBmEw1e•wá“JÏ`#šå¯§ 74¤¬ÆN+tè„Çã€»µDZµ,eĞÂ©ª¨µvÉÁ‹ ˆ§—û¨Q°+lSGÜ‹ç¢ö ¬X Üï<îV\$Ç4åêO§D&Ú[JŠ‘lÃ‹ƒª¡DÂÏÊm§Ëeö³­J:F½]ß
+Ú4`m3jtü]’úYNRÎÔ|=Q?yò‘¬¿îÇ¹N÷âİƒ_Mà×-
+ÿo&ğ“_}ñ’Ãx¤Íâ¾ˆ¦.ÈƒØÀà¨o}mÀQyBõ|Ûqò#ŸÙ(µ$8Š™ê¹µ{à¨œúàlSËèÕ–¬Ø4Yæp ¹dîıŠQœ‘¿™=Ë-ä)n¶‹)„¶Ÿâã˜HLPº+ó¨»Ô0³±‰&§E[7Î”]÷T%g¦ô#êw™¹“–iùºk¹whrï˜<"Ì·Õ|?9w¨2ö‘‹8¸¿æõ˜şt0Võ[ò¬çVŞóuˆÚj­ª1“z6uu6gq‡WÎa2kî+ÎnØ$JóÅÍöÅ\Ø§W¾ôo³«gHåe’ÑØÜÇåÏœ8×Ú¶.Ê`Ÿ‰³a¬,]»)sÖLóÂì›b2™-õjáY­Tª4~\_ŞÍO—6“•µıÀúJMSNîı<¢·“të\`Õ:;	å
+}ëØ³Ö[¹‡¼87Ò»â”o÷ d÷8i;cRÎ	ëvØÄñ"òÓµ˜ÆjÉlw—{Gr:¿DÆûEeÿ“ ¢™šßùï»ñO‚!ã8ŒÜCpÁü¾hÈX·Ä¨¿‡V}”³)'@Î˜zN¢>Ù¦‘Ü¤%RR#Ä×d®¥’TÏÜšnzyê5jÜ'¨ª3¸v”]´¶+>T¸£ÜCNMØğwAq¿F¶¥Øİ¤X7>ÚÓyŠv¨Øß»—ëzUÁ—ÇãaÁ6VñğÖ<(¾!dl‰Öí¤G¹(3¸LÓUƒÖGîÏÕjçò,\X®w|ÖÇÊ`ªÃÛ ‹“òøe–t u
+Š¼÷á8H–Ùİ8Û!jZ]d~'¦_©Ã*dWöTÖAùàòİ`|{aÒ¼ÍZL»¡"B‘®¶œut«
+* HÌWMI½‡ÙpÕ·¯4æ¿â0Ï½»G¶èëñ@;/¼QÖğ]­§,Š¿ƒç,²×ò¼¥å¼Ş€6ÁÒëËf€À1%Ó¿‰¯]e^:ü|pè¬—hÇQÉS]‚+^Lsbñ«ØÂ¤^5°²ïŒÎ¼åeW§ò°N-	_}€ÖµóÒóÕR¿ò|\º‹3ÚÓ¾aÖ®|n¯{nQG›HBXªïì9b®Æı¾ CÓ\õµK¢«>ˆÁ‘¤n·‡Ãoú\m‚ßŞ— ÕLÁË0†¼>O“ŸÎÂß{“€«‰1å&Ô¾÷Ş$09¾‹™3¸b/QÎ\@îÖ·´ò¨;yãé¤£¶¤ÛµÎ1™ãk·{4°MĞ‰´q©ùÁG]LÏg]Áƒkuİïİtc›ŞœÒĞÅYÌ-Ú›GÙë‰î‚¥JÍÏGŒ{´R£û®÷0D·÷†Òµİ
+],NŞô'Ó»SŠd^á7o|1+&ïqğõlSê$®^ğŞŸÜïm+dg–¨£¼Äimp'Ë¸¶^Óßv€|áDêıô,ØrãHŞø†lùU¤U(©Y¨qEXà­©Ûw‘lØ»gå·Ø£%k‹‹íÖkë“UİM0»Í#¼‰³ |Ø®é£…{àˆ³R#¿TXÑVGıeÔÌ¬¸º
+b¯\1W®‚¸WAÈÚ¢=Œœæ;!1ËKşw TAŞ1æÇ½ÍÑ'ñÎzÙ½†¯U‹Ñ’’ö¦ü2ª}+ 3)™¤;o£æVô-by7Rw.şğ<Ï-ªPOXvn{ÇunŞs[1·µï´[”ï¸éÙ:ğşäÔöêRcİM0İş»j5wQ¶Zú«q®,èı>ˆ­3àoL?I.o"æ‡\BÒşùG9,Ùå;·Æí²{îÖx £CÓwîŒ—‰fŞ”/wùäÉjÎ Õc ¦Ôn÷‡â`HÏI*q…øêbú5e]Y¦>7MßçûD»TzÑÿë;ãf9çÁÁD—}âPï—C©üRŞ‡çÁûR¼Š:ÛÀäE+C¯óÉ‡¸$­“…ÀP†$[µ_4¢,C’Hf âw6‰~{kè¢Äâs¶‡¿^PdmÒæà€1èª©“l>Ø%¹„Æà×Öåˆc²Ô¬&Pn´jÚ;jáíL-±Á9”dg|jÁŒ V zŠñ@dƒ¨L%¡_>Ğä "›Pâ T<¢YrÌˆ1ÂCáhD»xC„•—¤XJĞÌ%"5ßÛ·xâT2¥ó¬m ªœA•$CuÀÓH=—fèÜZLÕ]pÔ¹£,¼£)Ÿ1•˜lC ó|¤uUº%MªT%c@y¤«úñ°šıïáåÉn§lé‘Ë&„äJ÷5¬äã10´‰Noz’Z€"P‰qt?ĞC¥G*Bœ~‚ çµ«•¼JqÈ%![:ï·€ÀœZÃ£/²Í TµŠ²«¿Ï“\Q–"şõKòT|ó&’¸lò$göàd&šDæ§NØÛ¬IÔ*(ªåñ….-.Îï‹+ó9$¢òp¶7s¤
+îFWj¹H‰ğ*;UK JBr¶Jµô#)ˆÂtëxA… IªI‘Z¡$æ€0ÖLTÁãáU².Bôq1¶Ìw-¹!TƒºÑ)?	Õ8tH|éB5†NÆ<„Š2E	tJÛeJu¬/¬`™š²Pô$R*Kô¢&R*Èô¢Ì.TC,ñœ¤ŠBEišTAµÁCª˜œ‚¯³“TQ˜h‘v©š@ì’b¥*IûY¬T–†\QƒMërEIH¤²R®Ô¿·nˆ)C2C¬¡r2˜»+
+m¦÷htÁ¢a°Úä.Øôº`êB>tÁö
+ä‘`·…šÒZh>J”6Xµ°¤¾°AÍr-1aÅ„Â4ØGJiÑ©ptåaĞIØ
+‚âhÔÎÑ{M-M¯e¡äĞP @¢-F‚OÀ€2ÖuòpÔõÂ_k!l“'§‘a%+ã\È%é¥Hç‹ÀşY3ŠXÇœ¿‘áØ]A)Ø)Ht"D#p	>$!(4¤Q£-­AHŞ‹`SB°ÁÏ”ÀSJR¢24ÊÁ>öŞØèˆ³¤DAL…¿ÖBr‚Øx0:99 Œ¦)º.(É4jgJØ”×©r_ÅV°$#ƒ¿‰à‚ "“ºce4‘&²[I».õ¤È D©t–kkÔq‘]lS1gÈk+Ñ’×ÍXM]íŞv…^ÿF›Wò,XV#Lç¡‚ÎõY„1u¤\–¶OA;ı:`©`¹û€¥àa*>ÃYÓ+{±Š3
+"4³Ø$ )ïJ— n°ê…Î  ír¨ÅÜsÖeÅ›ÔËˆ¥Xâ™Ş
+×BÅKÆ:š¡(ıbÏî5ôØÓrÅ(­5é	ôŸn¨ŒqIñ }£•S!ŒY‚Ö–\3D^jİ††êC{³áÇP²Ñ¢9VY;92-µD`HlˆåĞïŞ’üGH<Ë±²ÛÀd ‰Iüh’ÍaCT.‚#ÃÚ`uÌS¦U!ÎÓ]JÚ’~…ØåHÆìß$mhü£Õ¶ëphDY×šaN…nÁÄ——4ı3†ĞÖNWÑ­¥®–=‘˜ËA†"9OV=’·&äŞ&îéZ>|CÇŒ½€®üúÚ‘ s­{Ù¯;e™Œ5Vøã]o†¯T	ƒr P"‹Àz(şË Òğc!¸…¹$Øl*æoeˆ¬BYï&¿­ĞıVÂ¸zŞQPPö¾÷4JÄx£°Q5ºj„o§ÇÓ~L» TEğ ·ÎtÕIG1B+™i…ŞÖSŸROÎœ !BQËšfEG­D×;Y­§Nùf~<ïácÅ¼	"f­F!ì3¼$Ùœ>B/‘„ôÂNoïªÏ©(gN¨	1¯ÕÂ{“èª•L#¶ÂAXëj¿#Ïİ‘MB%W Pá|]'„r,Er}%mK
+¬*x¶¬€¾Ga[¾twVs¾¡¢¿?^şUş¶H¿Ÿ–G´_½.×ù(ÌYRyÈÿP{GÍğw4|5Ä/ØêWÄMÁ–ÃS-ÓB` ³Ÿ2-pŒ0]°|d}[6)´÷ÔƒÚ–áãCœ?*oÛµTbs{¹×h)şŠHJ’”÷ÑÿÔŞ«æÛ-8ywä¦ŞëËaÊxa`ñA$mòØXŞ¼¸eË:~D¯Aaî´)\Dö¨e6o	ôWßgC)ñÖ:ñyÔåHfyµ‰¯å+ßcçMä÷;µC"ÍÕçù6iÙ«ÇÇÔOIy‘ï‹óûòœ¼ÅªÆ-Üó3âÀØ;÷yƒ¥áûŸüÂD~bÿ™¾>/ú=IE$³š®UéÁÿ"ZM
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Contents 16 0 R /Resources 15 0 R /MediaBox [ 0 0 595.276 841.89 ] /Parent 24 0 R /Annots 25 0 R >>
+endobj
+25 0 obj
+[ 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R ]
+endobj
+6 0 obj
+<< /Type /Annot /Border[0 0 0]/H/I/C[0 1 1] /Rect [ 149.179 692.857 308.779 706.225 ]
+ /Subtype/Link/A<</Type/Action/S/URI/URI(https://scikit-learn.org/stable/modules/generated/sklearn.metrics.accuracy_score.html)>>
+ >>
+endobj
+7 0 obj
+<< /Type /Annot /Border[0 0 0]/H/I/C[0 1 1] /Rect [ 149.179 630.473 274.094 642.761 ]
+ /Subtype/Link/A<</Type/Action/S/URI/URI(https://scikit-learn.org/stable/modules/generated/sklearn.metrics.f1_score.html)>>
+ >>
+endobj
+8 0 obj
+<< /Type /Annot /Border[0 0 0]/H/I/C[0 1 1] /Rect [ 149.179 552.765 302.42 565.154 ]
+ /Subtype/Link/A<</Type/Action/S/URI/URI(https://scikit-learn.org/stable/modules/generated/sklearn.metrics.roc_auc_score.html)>>
+ >>
+endobj
+9 0 obj
+<< /Type /Annot /Border[0 0 0]/H/I/C[0 1 1] /Rect [ 151.587 459.765 355.694 472.998 ]
+ /Subtype/Link/A<</Type/Action/S/URI/URI(https://scikit-learn.org/stable/modules/generated/sklearn.metrics.average_precision_score.html)>>
+ >>
+endobj
+10 0 obj
+<< /Type /Annot /Border[0 0 0]/H/I/C[0 1 1] /Rect [ 149.179 328.425 336.522 340.705 ]
+ /Subtype/Link/A<</Type/Action/S/URI/URI(https://scikit-learn.org/stable/modules/generated/sklearn.metrics.mean_absolute_error.html)>>
+ >>
+endobj
+11 0 obj
+<< /Type /Annot /Border[0 0 0]/H/I/C[0 1 1] /Rect [ 149.179 249.823 333.634 262.996 ]
+ /Subtype/Link/A<</Type/Action/S/URI/URI(https://scikit-learn.org/stable/modules/generated/sklearn.metrics.mean_squared_error.html)>>
+ >>
+endobj
+12 0 obj
+<< /Type /Annot /Border[0 0 0]/H/I/C[0 1 1] /Rect [ 127.06 186.46 330.776 199.634 ]
+ /Subtype/Link/A<</Type/Action/S/URI/URI(https://en.wikipedia.org/wiki/Root-mean-square_deviation)>>
+ >>
+endobj
+13 0 obj
+<< /Type /Annot /Border[0 0 0]/H/I/C[0 1 1] /Rect [ 149.179 95.3 274.865 107.689 ]
+ /Subtype/Link/A<</Type/Action/S/URI/URI(https://scikit-learn.org/stable/modules/generated/sklearn.metrics.r2_score.html)>>
+ >>
+endobj
+17 0 obj
+<< /D [ 5 0 R /XYZ 55.693 837.232 null ] >>
+endobj
+18 0 obj
+<< /D [ 5 0 R /XYZ 56.693 799.37 null ] >>
+endobj
+15 0 obj
+<<  /ColorSpace 3 0 R /Pattern 2 0 R /ExtGState 1 0 R  /Font << /F103 19 0 R /F81 20 0 R /F46 21 0 R /F107 22 0 R /F108 23 0 R >> /ProcSet [ /PDF /Text ] >>
+endobj
+1 0 obj
+<<>>
+endobj
+2 0 obj
+<<>>
+endobj
+3 0 obj
+<<  /pgfprgb [/Pattern /DeviceRGB] >>
+endobj
+26 0 obj
+<< /S /GoTo /D (Doc-Start) >>
+endobj
+28 0 obj
+(\376\377\004\041\004\077\004\100\004\060\004\062\004\076\004\107\004\075\004\070\004\072\000\040\004\077\004\076\000\040\004\074\004\065\004\102\004\100\004\070\004\072\004\060\004\074\000\040\004\072\004\073\004\060\004\101\004\101\004\070\004\104\004\070\004\072\004\060\004\106\004\070\004\070\000\040\004\070\000\040\004\100\004\065\004\063\004\100\004\065\004\101\004\101\004\070\004\070)
+
+endobj
+29 0 obj
+<< /S /GoTo /D (Doc-Start) >>
+endobj
+31 0 obj
+(\376\377\004\034\004\065\004\102\004\100\004\070\004\072\004\070\000\040\004\072\004\073\004\060\004\101\004\101\004\070\004\104\004\070\004\072\004\060\004\106\004\070\004\070)
+
+endobj
+32 0 obj
+<< /S /GoTo /D (Doc-Start) >>
+endobj
+34 0 obj
+(\376\377\004\034\004\065\004\102\004\100\004\070\004\072\004\070\000\040\004\100\004\065\004\063\004\100\004\065\004\101\004\101\004\070\004\070)
+
+endobj
+35 0 obj
+[ 17 [ 339.8 ] 20 [ 660.2 660.2 ] 53 [ 779.8 ] 58 [ 939.9 ] 66 [ 500 ] 68 [ 580.1 600.1 580.1 640.1 580.1 379.9 580.1 ] 76 [ 359.9 ] 78 [ 660.2 339.8 1000 680.2 620.1 640.1 620.1 460 520 460 660.2 600.1 ] 92 [ 620.1 ] 178 [ 500 ] ]
+endobj
+37 0 obj
+<< /Filter /FlateDecode /Length 24 >>         
+stream
+xÚk`ğa```QĞıÿ(  :%ò
+endstream
+endobj
+38 0 obj
+<< /Filter /FlateDecode /Length 13916 >>      
+stream
+xÚÕ¼\”Uú8~wî˜.Ã03ï0\ä:Üo"WEDÉB	
+Š‚€
+İDÓ4Ì¢4»Yj¹İw¡r4+±Ú­m+k«­oŞj[k÷»”»Yßo[¿çœyPk×İıïçÿùÎË¼ç9ç<çœç<÷ó¾!jÒODÄ1o=µ{`åçØòüV/[ÕØùAñ“‘„HË–­ëá7<ø|=!²v¬¯hé\¾êË¼s¹„ø}Hˆxãòö¾–Ü¡C„,!„ŸÓÚÜØ4´`!©á|™­Ø ;,?õ³Xl]ÕÓ;Ğ%?@Hš˜.¢½cYc¦ñB2¦áš­«{;Åå¢r:ˆøüêÆUÍ]Û=Šu!–#]Í7¿úT’ŠôÈ“ˆ³¸"!DrŸ$GÜë-ácÒÂ€„“ÈÅb‰„ãèj[É”Oå¼¹óOøï9ÉQO(e[á#½g~' pX„|BŒø•¡Ká\üÁN‘X"•ÉJ•ÚÏ_£ÕëC¡FSX¸ÙÂ[#l‘QÑ1Óbãâ“ìÉ)©ié™YÙ9¹Óófä8
+‹ŠKJËfÎ*Ÿ]1§rî¼ª«æ/X¸¨zqMíÕ×,©«op6’¥Ëšš[–·¶­XÙ¾juGçš®îµëÖ÷ö]{İõ7Ü¸¡ã¦›6o¹yë¶[¶ßºã¶Ûï¸sç®»vß}Ï½÷İ¿ç÷îÛÿĞÃ~öÈ£=şÄ“OıüO»?óìs‡Ü‡<ô…_:6rüåW^ıå¯^{ı×oüæÍ·Ş>ñùí{ïğ»?ú¯O:}æì'D,IÀ¾ˆú#%ùäFØ wÂ8÷+îuî”èFÑ€èVÑ~Ñ[bµxx‰¸A|‡y‹ùk>˜7ó|4ŸÌ§ñ¹|ŸÏ—ğøü£üSV‰5Ğª·FX£­IÖzë]ÖÇ"¸i„&" "8Âa‰ˆˆ˜ÑÑlãlZ›5ŠDqQê(mTP”!*,*2*!*=*/ª=ª?jsÔ¶¨[£vFíz*j(êHÔÑ¨W¢Şˆz;ê£¨sÑyÑè¢hgô²è–è•ç•‘ÏS#ûş¿q¿Dú?Dú7#ı·‰ƒØ_|•¸^<hî7ÿ•äCxÑŸÊçLĞÿğeô_cœ _‡ô‡F˜úMŒ~ş'è¯š 0j_ÔôÿéÿéÏ ¿9zÅyòò=Œÿñ ñ{ñèùaŸ'Èè	ğèÆÎŒ;5vrì©ß¿øûù^Õ<»åìîOg·|Ÿ*Ïö}	[î9«;;ılÒ'égVœéû$üì_ÎÙwz÷é‡No'äô£tÔëé5§°–|fî™Â3©§Zpjö©™§JNÊ?•u*ùTì©ˆSš“?œüîä·'¿>y:ùŞÉ7Oşæä«„|Ürøã'œ¬:9ïdêÉä“ö“¨=ÚÉKÌ2C[çışø‡kåÚ¹k/k]MşÎ‡[H¿\µP›O®øÃÅq	ğ´ÅĞÀSäa²™lá »ÉäfrÙN “DKĞ;ÜDv’¿’¯Ér7Ù"r…ö y‚|C.oÉCäçäuò+ò²”,#ƒ¤‰¼AšÉkä×ämôÄo’·ÈIù-9AŞ!O“åä<¹ƒ|@Ş#ï“Vòßd”ÜBV6²’¬"íd5ÙG:ÈÒIºH7YKzÈ:²ü‰ô’kI¹Ü@®'n²Ÿl 7¢Õn$&_’#0€¤ 9#X‹ “q   %¨  jáj¸–@¨ÁüAõĞ@ş—|Nh„¥°š Z`9´B¬€•Ğ«`5t¿‘ßtĞ	k º¡ ÖÂ:‚`ĞCù”ü
+ë¡Œ`‚0èƒká:¸n€!ÌÄE‚xô1ı`…°A$l„Mä{òùŒü¢ b`Ü›aÜ[aÜq	°n…pÜƒäyH„$°C29G>‡;È‡äò19IN‘³ä#r†‘a®rÉsäy…›I!Ï’WÉ&rœl%ÿÃ•“{ÉWäeò3r'”“Û¡‚Ûs ær[Èan€¼K‘ÃUÜ=ä~î^î>î~nF%ÔpI71HÄÈpĞ^¿ğ}=EãßHFÛÁ>T(	ZçÂ¶~¢Âşo¸´œüŒÿÄGUıµ¾Ÿ»À­2Pe?‰s3™Cf’,òîy€Œ¿BòhB¿qÜƒ:x‚{ĞfM¾†ZbF¾pÄí8›Ì#‹P—O£Îş–(Œ
+ :CÄh	”/Ø÷‡ñ;zÆŸÿ-b$!·ba14ÿs‘.\õ0êæÄFÒHzå((A][7ß3~hümŒñ8[I%d.©&HÑz´º»QJ“¨ŸÁ°‚˜È¤f¶¿J~‰öjÁîÜxÃøÃã§Çÿ<~W.ÄùËÑzFÊ^F»;cÍ¨1‹¹QÑ.ñ'’»Ç‡0¶ÙH,I$™¤”, ‹ÉÕ¤-íZÔ
+7y…ü9Pö9gæ¢¹\»¸_òÑøÌñ7#@d¸+±"Å6\1ùºéíÁ6 ŸØÿZ÷)Ô©oÑÒ,He&êSÚÂvôw‡EzQŒ([LÄZññ¹ñpF)Æ*+‰DŞÅ“bäÀ<R‹{èA¿pÙƒ×è]!¢ö¾„~â;´l?´¸È€b˜Uh[áV. ¯¯D‹_ÿ—Ç0NÆW!g9¢@MÅù#‘»ù¤„ÌÂù¯"q…ZR‡~ˆúê](ı×¡7¹lAé o»½Ü]èïE
+Fëxıâ/†ãŒ³o£]¼Öõ_h_gÑbÑfÉçx}I¾Cÿğ2ŠCÿ£@JıĞ#ĞÂcÑns!ò¡®BıhCßÑ{áqxƒ_ÂÇàá8.³r3¸™\·—;À½ÊıE”-ºF´Qt³èÑ§âHqx—øi±Kb‘HVIº%›%/IÆd×şğgçFÏaÏç±qÿñäñìñüñÁñYæh„r¢$~D‡vjE>'“tÔíl2ùQ5Ázô×-x­Àk%rfr¦}m/hEÛğº¯}x@y<×“È“aô'G™5x¯ãèíßÂëúõß	è<^Ğá%£¾}n(óVæé’ğÊBÍ+‚™0æ¢_„^x%zÅm°ÄëqxÁK0¯Ã;È¯Oá`Œs\—É5s-¨_›¹-Üvnw7rïî1¼âÎ£øN"²‹ªE‹Eõ¢½¢çÅ*±Aœ$n_'~Mü®„ ?‹%Û¥axIgJ×KŸ”şZz¯sÒ/¤_Ê”²2Ù2Y³ì~ÙãrƒÜ¦Ğ+V)[P÷¡ô’ê†Ü’ûÉùqø¢Eâj¨=)Á$]¤Ïá¾æÖ“7Q:D/s‹VqQ/É¸§cäSˆ“&İğl%Ïs×ÃÒ+Š8…¸^Ä‘¯¸kqG/Ã r÷Íñ…PÀ}ŠQøD{¸«È#ãaÜWÜ+ëÉ0<Ëi=NnìÃx·›.ú_Q˜¨•Ëår=É/zXäà¬ğw'–2±–so‘{ÄÛá[ñòsî(<Ä•Ã>0¡ÚL^ç1ÖÁ‹Qÿ	'Š—&rõ’TÎ,Iƒ}¢'P½f‘Xî!‘M|=É†Ñ­äS1µ¶7{Ä•.	 +§À¹Ÿç®m—wKî‡%©ğ<+= ¿å~A9÷Jş&Œ2g¸ÙœBÒ‡œ:[Ã½Æ5âÈÉÍÉÎJOKMI¶'%&ÄÇÅN‹‰Š´EXy‹9<Ìd5„èƒƒtZ¿ŸZ¥TÈeR‰XÄI(µ•9yW´Ó%¶Íš•Hë¶FlhœÒàtñØTv1‹w24şbLb¶\‚éğb:&0AËç‘¼Ä¾ÔÆ»Ş,±ñn¸úª„w”Øjy×(ƒ+,f?¬X­8‚/5´–ğ.pò¥®²u­¥Îœï JYl+nV&&ƒJ‚*„\e¶ÎƒP–àÊJsrDî‡T¹fÛJJ]å¶J‚KUÚØäªºª¦´ÄdµÖ&&¸ x™m©‹ØŠ\šx†BŠÙ2.i±KÆ–áÛèvÈvş`Â±[İZ²Ô¯n²55.©q‰kéºx×L[‰kæµŸÜğÈÂ—¢ØdaÍa2{¼ÿ`yII-]- ¸fëTt“h ÔĞÆÓêÀÀVŞµïªš©½Vz¯­ÅI*æ×X‘j[é­<İÆü¶œv$’¶Ñmz7Ül+¥-Î¼Ka+²µ¬p¢°Œ.2¿Ï:dœí8<~–Ì.åÖØ¬®“­¶±$ì`˜ß7\îàË/îIL8¨Õy9}Ğ_# j¿©@óDƒ:…j«Rd+GqñËx¤¤Ææâ¢²é­9›,ËF4üÔr´ùçĞæRAH¢ğD5ğAE°şùâ–F¡E¥ı†PªË„Êa¿vÅÇ»ââ¨¦ÈŠQ´HY>«g$&¬sUØ:µ¼«YFªjpPm®YnµR)ow;ÈR¬¸ú¯ªñÖy²Ô4DöøZç¤=Ç|=Á‹hO¿¯gb¸Ó†êü;»äÑ­>°´5×ú¿ÓİìíGó)åŠ%QU5ÑÛMÑÎ[kQ4ehŠe6¾lÀ9Ğèï_jãµ¶ƒ¥Nß–ÜãÇ¶›\[k[™êJórÃX\#2qµ^ˆ3‰ªX`«¸êê¾tÀ)NhÉf5æÚ)©ú@F„9PÕA‰ØÑ˜NÉ‡húH…kyV$"J©ÄÕÏ‰DÜl…1ªŸR.æ0Ì#†ø¹Úy•ßäÍÕ~›W©ı&äiÇò¾ÉC0%Ùª³ê¢ğ˜\şÀ‹ıààa€ó>}yhü<M˜ÍÄ:BÈ6©Šø¿rÑn­åê–WØüu•£õuõu¤`4%RÑ)JmÑé™PW¹jUåÜU« iU%+WÑy!‚Ìî¶c^0ğ<ÑÁõ$ ¾6HdJ7\ïPÊê}Fè4BÀ‹œs^9Ş(8ó†€ö8¦ii`Ÿ5Ğ¯N85P¥‡’5Àk@«¢MyèîCî#/ê¦|ò*Çò´ŸÑ«iÎË+¸@	×…˜a:[3ÒRó!CgÍÈÌ¢—¨WªHÊßñÃC·UÄ{¾èu8ÛóÒ%Û¿?<Ó?4xd$0¾Täw\íhE:«Çßÿ÷G¶;”Ã JÚú<Äa°h˜S”ò†d’ç1Dëˆ£ImO€°ïE!§"öªÜÜÇÏÅb…|ë†­K„qEĞ‰LyüS‡Á6¹­Ê1º—£t?l;ŸŒäØ±
+º€¨#u¸9•GdZª¥#ó‰·X i"[np›éÑ¶‚ø_«¶éç{6%¥}îyªæ'ğ*ùñk6«XşdïËˆÙyİ57ÏÍH·¾¿½ïØŠ•u­Ç?Ğ¥ÎHò@ÊÈfà6;Ë*k¯+¾¾4”=Õ›Mˆ´ Ïmñ˜ÿ¿áH%ñªpE`RPæªøwHÒ¦   ÂÃ7……™üµ›t:S€\¥U*¤ÁogÃÓÙ°!´G¸GPK¸¡ÔCR7·ß‘™Vk3Õ·ÛHmdäYz,¨²ÃZ`õ„Ù`Ğı6èôuÙÜpëpÖâ&C¼ö[Ÿ2¬¡ªŒ‹yÆ.Œb+2.¿ÈNj-Zz+@"í
+ )ÉÖT3‡Ú.ƒ3G5lº 	¢LÕ¥GÇDÛd6‰éTzØf‹–,xuoÍïï‹:,))6ÏSèqôhm±êü”X¥D£3XÂÒ9îíkûfä´­—t›[ö,İûªÙ3¤‰°úpµ?ÍŠ		VˆtI1R˜=w'.ÌËšíµ[-!²µÈï4XïÈ>›`º	âM`2Át( AóP  »ªLà0Á	ö—l-¢avæ†AÇŠØ¸ ØØ8¥B©Rü11!(Q!OLP*	ñ	‰&£)Ìø *>H¥ŠWÈJùíö¤ »=)UÄi5AÑVeZb\|’<*m*¢-RB8{’\fR)	â ).^‘˜”1sæìÈøç¹Ÿ‰ƒÚ!›_¢›û™C¥I²$q
+MÈ“
+ÕĞûŠÄ¼ÏAlĞ‚) ~®ãêa´)8Â•ã¶?Nï`¢«óŒU`xï7ÖzŒ£Úo¨oÅğè"ÆZí˜qt®¶´¹äœ	Q’£Kó^¤ „º†-
+=$g«R¼üí+X ×æÉ_Ù*jÍÄ«E^mv§šÌŒ)Ä1Ñ1I“a¶EÈ¤¬…ÚZ<d0XUxIâdZ®ezx°ßó;D¿ôn¦=M¬ùÙ‘©ij›5Äó†çİ‡~áù¥çµ sF–¤{DnÒiRÇ8Ñ;²€”XndD­3æİÀİTæg	I®üşSÎ>ö8©,VOC	Œ_'bõxÆëA nX:Ä‰Ğ«òÏ’rñkk˜S©%vt#)É2k°U-6|ÿÅ}-ÌÇÏ‹ûEb'¹d“# *<¢CO«AíPkrÕê âæ~9œœœ%ÁÒ¡’…7Dd5L›¡²¸aCªùR±!rëè™_%éPäğsÅÃ¾x¨Š‡øòé]‡áÄ„[«»€4 [Ó£!kT;Ê¼ıÆ×­aæçµ'ÊD`'+ÒRÍL0-5+˜†¡¡/ŸñG[ÕS»ä×çÆ[3ù`SEšc~\öéíÛ_®ôO
+³/š»dSBÓÃsnwÍè{ö¦ö¤¼4ëâL®nvQªU‘’ŸY5½8½´æêú=÷E…i_6ååfí_WÜ¹°ğÀ˜é–i™Vï›Œñ/Ä$GI0|ïzÎß¦
+·„èİàïˆ®B›8`G`O0±õŠeZ¥©A¥Z/‡c1èÔYúªå wsGQ$¤^wV'´°O(´Ğ¯¥!%Y<ü+vCçÁ[&ƒœ×¡¡_¨õF¸Ñü»0Š<³×Ò˜@¼ìÓQvÑ3¡|’Ùt6ŒxóPIÑsEHáÄ‚…OtlôŒ¹+*2OŞùêãKÃËS¤ägÄ—ÅÔJı!=öúÁó_{>JÍ](~ä¸Ù˜ÚsbIiRÉ¢İ;*ó#Ñn+¨7Q¤Í¡ 6M ¼ n.ß¡ÃË*GøoĞ"c0}røÇ¦çà¡ÎâÁİÍ=ÈÒ÷¶ì+'£İ
+ÿÀ\YytõwlÓñTUêÖÄw}Æ¶::ŠÚAwBOPğ¸qpSj‹œ7ÌÑMfŠNî\ç¹ãÏëwŒ=õHbÚ£ó‚Fkd*ŸŞ0cV_yÙmpíÆÛ7AÒG;/l{iEâÌsˆ2½0.¤xÛÂ%;çÌñ¾Ùº÷÷Ê:œ$‘[YärƒB*³º¹ãäª	‰
+İaì	'‘A2™R®’Ş›Ğ«V¹’Á™F§AæC=Úf½¥Ÿ‰]7­Ï¥…½ZhÔÂ|*bûøÓÓÀtëÂgcÔ&„fì³‚©"ÆûVôL,§aáH’A·Ÿ^nèC2lù%Ò¥Çxİ5q­:<ßî™[ÛÌî‘ënxızÇÚ™w^ÿÕgêEé™K2gØçFäK~¿¶4ÜD³¼ å†owßó?7ZbF«£"¿_
+ó
+ŒQÙ…77m_X‚|)G¾Ô£ÜéóŸNGP$@ *D}>.&juCÆ3âpê2ô*™uÁjğ×äºlúeÀªòDiİØ'+¨öj:æ<ê0RÇS‘ér¨¿¯bç¯¾HÌê¹Õ+s¯ÈDïß²î›Û>ó¼vëÿ>Ğtàº
+éXwG[ñƒ×ÉâË§ÅÍµË k`kd|<øÕÖÜö{çÇÖnxà*èÎ+›•Íâì|LËßG¹'‘'‡VÀÍ”<×€i^ 5tsPRppP‘*Ô;”*¥=,É I~åÑf7÷š#]OÀ)
+B£W:E*§.QT¯?¯ƒ³:pê J't°Oƒ:è×A§:Ğ¡2pnîWS³ZŸÁ³œöBı}=_zK–Â q c‚m—¦º¶Œ4Á{
+É{»ĞüÃ{í!‰ŒOÍÛ’gôÛµ+&é7·í~¢² Ô¬‰ŒPkü"bDçŞó„LWë´,3àïµv”,hİP9£R£QN‹’)
+ê[é	&Â“%~LœI¦“™¤šŒ8L‡«!>µ"ÓO³ ~VXµ_‘’äå˜ªÃDs•h=‡Ds7FjŠ6º¹7ÁysdÑÓL³
+ÂªK55°`„ß€¹àC¥#7÷ª#¡`$³ß>m¤¢?tDkb‡óv¨²Ã>;Ú¡ß¬j/_\}ÏToÙÕ…şcTK¿¨Q:šİys?l)µ²AHrr@(YV=Á1;DÈô>'ÃìI¢§U*öš]f²“IŞq,BêF˜ˆè ½7aÄ|Q4/cÅôé%…ÉÖ“)kÕÈÖ˜yÓLaxğğüù×{>ÿàè·Ë+{gG¥ÖÕ¥OúæµÚŸ:Tä/˜÷vFø¾®¹5D“×-zª¢ 43¥-îš5,Q(t¼¿E1İX>»åê{—–w¤æ\3İ“•×“ÃW´çì~7vw}ÕìškfUÕı°16Ş˜’Å‡hŒá1şÔ¿ÍÃÛaÔs‰ ›Ÿ3…íï‰ G ”Há÷¢Y@ğÀ ¥=² ’ÓD‚hŸ¢?Üi
+tú9j¿zÓ úÙÎi„FğV®2‚ÃÆrjôT÷v‰FF3r¯"{¨œò.>dNI¹½ºŒ®-3úç¬\9gÎÊÕÿ­¶dfíÎH÷ß5ïœ¨LÉÑ•s*±¯b•§h,<Ãà72¢2ÆÀ©£bc€:ŒÚu5¹Kq¿°Û±ßƒxæ`^ôqğ‘n1Ãófè5ÃMp  vqp€ƒítqP°™…×Zx^gÑ<`¶™Íà¸Q-¤Õò¼Å Ór WÄ§îHëÉ jÅ•Rª‰ÿ[l°Á»cÚ´˜˜¥GsZi°5-Õ™2-Ö™½Ób¸O©Á£·"Y¥¾/s_vsï;ê‰µ>¥?:“¡*ødĞ&I†óÉp6N$Ã¾dL/‚“á8’!Ù‡éÅqıZy¦›s¼ç’sôš©Ÿ.ö¡"ûÌël.ä¡S^“çõFìš)ğ:"zÇÃ–pö¦=4ÛûÒjŒ^¯Èüµy[ıóXz½f2·¦‹Ñ¸–EOSB-“j Ìâ=ue¤ÛAìÓ‰LáFS.ö˜EeJˆæ–øòã—1wì®ˆ(ß}ƒ:Üb;nÖfó2ÉO¼&9úÃu52µfdDá—q›ç¥ÔñWùÇíªÏŒ6¡§M€ßlQûËò
+rĞF°|¯É‘¨Uzó;¹j‡B©,™ÂiB,!ö:{…”N-|İ>–Ğafç¤q^„{‘{‰Â?õ ‚úŸïÓ
+ô0é=îP-‘4E¶±»¢ó"´»†_Â`½zº*H!ÑXsD×WÏBZ—áùğ——ç“ãóvTõäôFöÎWÉÁ(–L‰É¥³vÌ´•U,„*çÜPg€q§%iç4ûÎô²™ÎJŞR¯#,‡;ìPLËH¯!Ó`­E“~GıÜÁJè¬g%œ¨„}•€Õ~V­ªG%T–/¸Ìäë¼&a¥ıìşÙÔ‹± [éÏâ9yy££ì¹M°7ë
+=¦ÿ>Î0Æ°C‚TÆZ©äsØÆ‚UœË¼r1pñ3uÓW•›‡–TmºJ-GIç%Œ*ŒĞêR"b®®Ñ©‹Ç>.1kıõÙaùfmQˆÚosÇä[´»İ/òl).²e'Ï.Ì]–YêYšf–£ üÂS`eAl¸mº§/×,— >šÏÅóŒ1şy‚ÆÓ—€xÖl8>¢+öå¯A_Tˆ²J!/&RÌ~‹”~¹i´ÃŞÖ›Qx~Ği"cvDGGEé”ûÒ ?ªÒÀÎD­S¡Ûµ“v&Bêå½•S,éçëû 3œ	0˜ '`úYKU8 ¡<õGE5EVS$Äd4aáTLy^Õ‘xŸœ¦ˆ'3‹ÉÇ+l¾TŠ5û6ŞU¢ÑªóRÆ-–‡j5†ôø¥Â2ø±çÃK­º]Ï<€Ì®Ìİ3Ã,“ K9Ÿ3ƒmÑÓ=İ…fLIÌ	ğîˆ>ß›«ÏÁœô	ä§?	#åÛ"hˆ,¤A¦*01Ã>3ô›¡ÊV5ö‰İÜ¡C}ªòğ‰Ü“="¢n‰8R’IĞá9ŠgQ>2dòˆ^Šë}Òs‹ç„Ç3vï®­@ÏiÊÊlÈ©¹q­Èsóç÷ÿÉsrç­_=ğé-—lni(ºë{î¥tzŠÄ¿B:#QòÏ[Å|=OÌĞhâÔQ;ØRÌß›Ü)Y\ƒZ¥İbğoHƒyi¥µ:-!N­ÁiN›9sö:9$ö-Î”‘¤_kÑÖ÷›Í\•Ùiî4‹\l×ƒlã3˜ËS©¿¿èHY9ŠrÆeİ\úè¤RxÏ-R©}æ;}Ğœ)Çg™4’±œ2ø²¬#µpŞô>„ºúJŸ^}ãêß+iÉ“Ê,ùö±;#JÃuwµß3÷¦ğ™IW­¬+™+òt”ÅnÜuîä®'-±¯ça
+ŠÜ–)ê?îáyÍs¤²0v÷½·İÂä½ùø'ä#|ì¶ğÑVš›Çètö è†0/µ÷©˜—ö¯1´¸	ß¡A—L9ß÷´úĞi §ª`(O­>,8j/‡ğD¶F°…	–LeÅ%îzĞT‘*‹÷@FÏb^7%ôF\%•øÑı'å›üç÷—>Ù³õú·{K·6¦/›oÏª6§U'D×‰Î}KŸzxeXÊR¢·=pæÿİ”W5†ºP•g/Ì™·lÉ‡}ÉbLÂÁÎán‡W‹°ñF[„
+-Ãâˆ{q³qe¡F%jËë¹6§5Ôhtò¤?°ŞÚÉCçy8ËÃ	yèÇC:NÖî`Çxpñ°ïÇzy7wa8š¦ß“Ï_§$˜@Œ	®dT8¸`}4€åÜ¾‡>/"Sl²óàòªµ™)•‰*‚,©F1O‘“0vwZ–ÉçÃ.‘ç…3&´Hur«§/ÕìO½D:¼qL9›úÜìñ/D? Ÿ’É+Ô‚Tˆ4A´_ŒZLBÌ¡ÉD*™“L&iL´ŸZÜ!éÆ$‘†*h;ƒU:÷øyG¤R•ç§Ô~¹"ÎœËEŒpZ]§nP'Ò¡VŒÄ™Üã_<‡&cœ{üØplbnœ÷9‡>7®<¥zÀûœ#¾òÂ›ñÚ±u©cöø7ãiÖÄÎ¿uôğ_G)97ØTç¼GlzH©ƒ´@S.<e„Hèkj12›(kòQè9%ó¥îë›®z!óáªŒô¨\,¿¹¸õÚçöô„m¹î…™'gF…éõolî~|÷JÑ9ÏŸæ,^´Ô8wÍœm‹[æeÁ¬ª¡A¦à`cEÁíKo¬^ZÂr¤ñó¢$3ĞóŞ5¬Q†¹a¯#D!HReƒVÅ«VZ¨ÏˆÜ\‚#Hêõ!ÎÎ`¨
+m0œ†cÁà
+lq²FG0¼û‚a0úY{ğQîNº¸·È„®MfªŸ¡j]8çVh¦Ìn+µ[Yx¢OÙ#¹).‹ó‡"Ï‹¡‰¹Ë[ï˜_w{sÌîª®R?ÉÏãï{¬+2kµ/^Z'·µá~3Æ¿˜E_‘XòK‡ï@•°Çàa"@I}P
+êY»Cgü[hìğ7*‘á^i¯Yµ/Î@SëŒTÕëH Ò¸\}d¿ï}Çù)/;:Y£ÃÉì%È¾)¯?lnî…á¸®3¦æí”uy£Ş§IÌ}ÑÇIÔ•ÑÁ‡¥ycx`”ïé`õW˜~G]ü„‰ËÚá·ºÄˆÔl}ƒÖŸïù…gexÊk†®Õ7šŸ9%KtN1¶¾4)Ü œ7§EëFcéÙá~#êu……öy+À³†°EDÄoˆÎùÎaj   > ª¡*€Úe	JL°ÒîñÇ,“BÎ³—£2yL&7™Â0ûşÊh
+2M&]˜Q)+µZÎ¶ĞŸ©B®,ˆM€SFv†ì4êœÊ°B?îâ r.È¸w‰	Äø¡Àš‘Ku„WÂY%ğJ JøŠÉJ‡R¤,<På‹
+”½•£ŸCÇÆŸG/Jc½OdX–¤É	`§Ÿ­ò&_*Ä“©oÀ,•±wà}.sÉÛ„<qn.°X¥‹
+ôö\ğ<©Ô¨gpÍütÿ@¿û÷ûk³ì¢s# ’DOKå>ğ‹ñlƒx¼ç:ØbÕ)åìİ‘'ãå9’N<¦N€.9tÙ¡Kı ›äĞ¯€Tq€)Hbí`g/¾J¶%'ÛCmqÉ¥B.IO²'SF§ïÀIt:Ú•¶¸Şp¿39ÀiĞíTÂN9q&+_DVÉ
+®êˆKr€8Šz«oO9¥&—gë&ù-h5=‡VNæ¥>ÈL½ÏÀÙSß[H">~O¾Âa.sê¯¤2áÑMnB¼öP ÄÙ´\glvxğîÌ™9œi¦Z§õäÍ\¸hm×…Ó§E‡µ
+ğÑÑ§BM%(¿:Ís7´Åhu˜½ŠÅúÔïÈÍí›“·8ÈÏ¤
+²ÌŸÏ½¦$Ş÷70$Vs·³÷7DäÍp„¾¿á.Cƒ¢XııÜí§NyjÁÕŞG§iĞä}CLrö¯Ç~vÕ‘5´jºğ§wÌ¤zV¾qU“?ÍÀÓâ-(BTŸxz=}ªg'z|ŸzéeMÿü‡s“‡|°dDHf‘jòÿãG:ƒ¾·¾ø#ÛBß­şôGLÆ/°ò )¿ÉÊ
+‰…\ƒe¹HIæcÁöú	}¦F÷Iªqß9(‰e’5ˆ÷-™ƒøs°\(úY,%ÙXæ ^Î'šXç[¢“ÿ;/WHş?¼V°ëCXúï]œÑw‰¦]r•áuR¼Tü®¤^ò–´EV„×Ùù{Š8%Q>¦üAµO­>â×âwÚ¿_“M/­üÿĞÍLq˜ü•ä‘eD‚' -±“é˜ùKá¸÷·Wd¦èê	ƒ!¾aaDÄ¿Ö“wX„™Ô,&zòµ Kˆ:,O€¥$,#NW‹è¿h‡[XLRá>Sª”ğ“$ø€ÁRl—Ò¶Ê`1‰ã”–a»œK`1Iàò,Çv5×*Àb’Ìõ0X›ÙÄ` âhÆyÄ³XDrÅUŒsŠXBa>)™&~N€eä´ø´ ËIªä¨ +ˆQò¥ +Å¤rV‘åS¬&­ª öS½¥ºV€ıÉ’ïZJÊ«Œ¼
+b°
+ÛB>`1Éù–ÁjºC‚ #ı/ü©ÄN“tC'ƒµtÃÆyŞ}Rş,ÀÈsÃ_Dé	`¤'4ÁÁØºD€Å$;Ô;¿á?&Àß;(ÃÿB€)ş6Q0¦0ê€1ŸÁá”c» #=Æ.[ş¦ø08’ê€ñ=F0ep"Å7iñMF
+ËŸM³é4U3˜ÑoÚ&À´}7…Õ^ü×˜¶3]U3ş‡Éù¦-i[ŞÖÓvmsßÔØÓÈ/ëèìëj[ŞÚÃ/lmæ+;Vwôôu6óÅ]]=m«ù”œœ”D¼e$ñ…íí<Ãîæ»š»›»Ö57%ñE+W5®æçµ7ñzúÚ›ŸàÛºùF¾§«±©yUc×J¾£å§g_ßÚ¶¬•_ÕØÇ/mÆI—·u÷4w!um«ùeÍ]=X®XÛÕÖİÔ¶Œâw']¶\QG{Óe<måsñ?Ş)´b#kKüÑiş³[!sI3YNºğŞCIéÀ‹ş¾«‘¬Æ\~i'MX.ÀŞ>„›¾xDY~ˆûÇ+;‰İ‚õ¦+ãÅ,cëõ\ÑW´Mô‚èÑKx?x%ã.Â/!m¸KúK—6r-£€Ço#Û3£ƒtâ¸.†ÕŠ­<Yˆ%]½ûVã—ÎÛÉZŠ±Ö…0½7²;)$¯’(@$	[‘šv,'çîfµf,›±\Ç¨¡˜ÿpOÖ¬µ±ñŒûtı&OGtáHÇ·üK´¯ÇmÈ‡V„él}X.e#º˜~ĞU{½^Şµ±QËXå¡·¾‚¬eûìF:›oşnÜß?–Åh¿B-òáò$w
+çÿ™‘ãz1'ñ¯œšÿÓR¹œ–…ê`>¡¡V¬'`{9â-Ãó°\Îhnec)¼1['ö×!èz[Ã·û+‘M;iØG0Ÿ¶¹Œµ,c¿£kví©{Ê<…8îrî¼™QßÄìRµZµ”q³í„'Ul­US8JWiÃr“j
+ÉF{Îfş«ƒõöLH³M ¥‹iÀj6û|AnTš„QkY_[×»ÃR&‘ÕH•õ	Œ#Ë˜DÚ…Ù’Ø*öR¼Š­ÕÆ([}ÉÜmlŸ^mibô­cØİ2÷É£‡éV÷ş^¬oÍl$åãZÛ>í£ë®bø+™î¬gT4²¹.–rÒjû•hBbøú½T.e+xeçµfÆ]¯ÎPŞÏaøT~ŞşËWöI§uµŒq©ƒq©ÙÂ¤…¶1ëig¼à™»…½7³™»V³õ2 <¢Üh¬Â§!S5s’÷ÍW ¹S2)»+Ñ9_ìéavº–i×¥–ó#¼a:è£pµÀeŸõz×.ìËÇº/ÛÙ¤­v²ß’w{ñj>•ĞTûî$×6á›¼+,cŞzºf7I‚Å¶Şo©À5¨ÖP[êf+Ñ‘½òQ“ÄâoÒ”‹§C;ÊŠ^IL¦jJ³ÀUˆAñé¯ãíxïatQÍ§µnÒ€c©îxq}³Sì}•‹ıT×DKã[ÛÑä:ô÷»Ñ3Ó_"3­.Ç–¹L³Ê˜EĞöRlY€wÊ»™¨%¥xU²Ö…ÄıVUÉ4ÿbo0)A_{« Ï.–-yµ¡oŠN^I$™”U› k™UûüqÓUßš”?ë¦Ä·µº.ÒZ_5E…H²ŒYk· !Ş·™IŠj Õ¥Za5j3ëû\:9½köüÎt³{Pº‚Ohfûjhlb¤™Å\¯ÿl<ÛñËW(Çš§Ì²^˜óÇÖk"V³†µŒ“Ñ­ƒíâ'$Ä‡²]]Ì©fæ	/×ŠËWÌxÖ1k¥QbÒ»Ùl=?©”û‹°¥}Âô]&¯œ.În¼£‘QÔÉ8Û†ó{ıô?–9/è¢×Çz½´o]/›.ó@S³ö„	ì®)z{i4ı)NQêV±ù}zÕqÑ|ë™üW2iNÍ}ùÆ$¦/âRÏº”ÍÛÍV÷îÇK×Tíöe^şOv|÷c:ô÷v4©ålï—KÎ—«x£X÷”İ,c¥7C]}‰º.;%ùfîbX»àåinB£şú)~àJ¤ï›Ïk“ÔV×	Ò˜´±É¨}©;„¬°ƒÍÖÈ¬úÇìØ'±ÆKxİòOQ;ÉåËWğe~K…ÚTŠ¼û¡”;1Ã"ôÿ4nf“t’…g›,–Ï&²ÿ› /YcŞÓñš†-±ì›HÃ/ßLÌ}sØ×7c™°ÇK÷1Õû<=ÕÈFæÓ.·§Næ…Ñë˜Æµ	~ÃgÍ¸O^hoöÆÿSQÕ×g¿„ŞÉHJ÷Ä³ûá	Áj¼/eÜôjéZv÷æk…ÍeÖr­Ğ×-èU«@gËDÌ^Í2¬6úµLÖ
+4t	^~1Ûg·Ašÿ#;¤ßª	Îv2¯İÍ<@£Õ«¹«¦øŸîËl¶Q°¥vá¤ÑÄ"š/šÓ™Ö²Ñ^¿4Õ“5_4îRßĞ=E“»]^Ëò+ïˆ!];‘û^;1¢›ù†¡ÍË«.ÁŠÿÓÜldÔú2‡f!oã/á'S_ç$/'½çÊ&ÁtÆ~£°{J¿
+:O#ód“£š-ZÆ¼ää¨µÌ‡%\dWŞœŞÇù.ƒ&ón^ĞÕfû–×,<‹øÏğ¯Yğ#“¬‰Y W+Ú.ÑŠ‰óh£Ì›ø2­6Öß6¡‡—ï¿QàAÛ¡—Ëó¡cŠÏñ•b;ö®p-^ÿ~üë§†<¿ï)oÛ?ı\Ø;‚zEo|÷ÚúÚ+šãòQ3™»¯h´·­¢q¿Åy¨}\Ù3ã‹Çøæê;wüSLªfĞ•ŒõbÎb:´=õ¾²q¨ÎO4ÓóZDßÍòcã¦J´ãŸÖ±Eœ/..gŠ³Åñq…8çJfùÑqÿ©÷“ØeWÌG/få&¤ Ö•Œ™Ä®`µñ;®pä$şöT©í
+ílûßµÑS¾ÿöúÿ‚mW7wuÓ]©IiÌb&ŸTò$ıWfä0é­#Èjíj~µèìêó«¹ÒÍ‹67o=ä†×‡$–‡
+•ğúø;DBôğ4|EDÄBK‡F&ÒßõÌc!ŞÛÀ¯Üãg‡3½¥Ã”©¯î*¶Twõë»ªnß=jøÎíùÒ¡~tJ³ş4TkÁÂá_½5WOÊèÿ “;ÜÜÆg‰b{¨ÅÍíÀbÆĞ~½å(—AöƒŠX¸´¡½Ë-…Á\*Ù•XO!í~ß#¤ç’I»œ—Š†=\&z~=g=C_…ês¬÷C@‹À*5J–©Pø ¹ T)ÌÇ†ök‘ÌG‡öañÈĞ~“¥PûÉ~ÑÓ(=<HÚ¥ò(B÷ÃĞÜ}í†=°„D"4ˆÓ|¢?[Ø®A`ıèÈ^rÜP<T¿ËR¨…"RO÷8M±à4ù©IBÓ}£rJ!Z%Y>’õCõÈÃi#-¹ñ>™2‰GH‡èÃ8ÙáPìÕé¿ª¿Ùòeıó¸…=ÃHåİXâä_åû‡q¢Á¡bı»´áñ ı	,!Ç÷ÇZFhçûC³õÇhçAú—h'îìĞŞËsØ	ùCVı³à†Lú!ì}{÷íw‹ovê¬?J¥KÀY4‡2õwã”»…¾ÛÛ_ã(kÉmØÛ5äĞo¦k C×ÒgY.P¸Ôíe´›sõJQwò‡zeXäõÊ±Èòö¡^ñC½T½â†zQ¶?Ô‹
+É‡z‘{.”ôÂQÔ.=Y IGMR‘ØÈtJ4ÜğŠ×€á†Â‘ã?c‹ÀÃlv¸g¨×€ÅC½Ù–BÜH¸ƒhÖz¸'¸‹Ì@¨t¨W(%Œ@RC,ô?sé}ÃP¯’ÓøÒ #sôà÷LÃ×Qú?†›¸û†,ÿİà†ëÛ›jy§ÁÍZ®Æ>Iús–A\`öo<”«ßÖ«²Ü„ıšáyúM´m8W¿Ëîálıú^·øÓáGõmXŸ1œ¬oú—ĞÒáŸ«/ãËÂËâ™&Åà‹ğ‘‘A˜ÉîFG±lğÙà²Áëeƒ+eƒ+dƒ­²Á:Ùà5²ÁE²Hy„œ—›åar£Ü ×Ëƒär­Ü_®–+år¹T.–sr"'à
+UpŠ Âul©XÊ»¾]`sƒòª«][¸*HÅÂ"ƒ+;¾Â-'ó]Yñ.YÕ55n«uqÛØÛå†PZßb¢ÿc×aµe‡‰–ã[vÔÖ}üåÃÔ
+TTõ½„6w wfì0,³\'£½°su²ÎAÚ9èí4„»vW,¨q=^ëJ¥Àxxm…+y¿¤æ0w·±´ä0·‰µ5‡áSî¦Òù´>-©@#õØ\r˜ôÑ‚¢"õÁ©©híÜ&Š¶ŸˆÆII;Ckç¤ÍÍİGñîí+-9Ø×ÇpÂd/ÃÙæ`8’t6ìÁ%JÖ×3¬´÷`Å‚=iï!©pe²™§·ÁKTi`35@#êô$Ê:/Šä=Šä½©QÔKâÅÒİâÃÒİ‚XĞYá†¯Ô•YËJ·—à(Ñç´ÖÈjCûÛËJ[m¥Î’¿ÖW%hG0dì!&‰¿òÄÿñi.‚Ò6ªéU5å¤¨¶x‰·æTJÔ[§ÉZ[¤×væ3%n5Üh:"&ğQÅ×ºÔ¶"—~iWbab!íÖåOÿ3<¡Ëpãt«é<&ti±Y‡Vô#ôWÚêæ¾*mu9¶;]¼­Ä%¥ç…†[Iwwtÿ?¤ó¨õ
+endstream
+endobj
+36 0 obj
+<< /Type /FontDescriptor /FontName /DJKGBD+BookmanOldStyle-Bold /Flags 4 /FontBBox [ 0 -227 1000 717 ] /Ascent 717 /CapHeight 681 /Descent -227 /ItalicAngle 0 /StemV 131 /XHeight 487 /FontFile2 38 0 R /CIDSet 37 0 R >>
+endobj
+39 0 obj
+<< /Filter /FlateDecode /Length 497 >>        
+stream
+xÚ…“]oÚ0†ïó+¼$z‘â$8i+©|M¬Z©
+švâ‹–Ø‘.ø÷³ı’Vš&†ÊÃùğûŸŒ¾¼íÂg©&÷œ½S§Ï¦¤pñ½hƒÑh©ËsCª%’$‡h÷ÄŞŒ.wÔ³ñb³Ü¨ª¿³ÉUÖgICÖ¿“ætªÔgŠ;‡÷ô3\~{ù:_†s­7…ÚÖr×_j²\Ë»Ê}Õ×¶âÿÉÌf°Ì·ûA¦«´zbÑ=çÜş±Rr¡ç¶&WÅl2x8VJš«lvp&‚(f²*û+ùß²±csÅ»K×S³QGÌflònƒ]o.^ı]0ÙI¦R'6¾¡ÓæíÎm[“ÓÄxçLÒÑ¶·3{-b7Š´Ñª¿ÜšÉgİşÒ‹=G^jI][”d
+u¢`f‡Ás6[ÛO’Å9ªG Mã‡!Tş*ŒkE¶çñ*÷4õ”D Š=% q¥gPæiƒÖ tIÑeŠºuÓ”€2Ğô  GP
+Âyéõ¼è´ÍAkĞÂ“à %nS¸PBµH<e<xÈàAÀC2xğÁƒ€‡TgP=w§Ç<JrÜ¿w™n??ö§<c—Ç/±ß·•¢=ouëªü×¿ Ã‹ëh»ş Ö 1;
+endstream
+endobj
+23 0 obj
+<< /Type /Font /Subtype /Type0 /Encoding /Identity-H /BaseFont /DJKGBD+BookmanOldStyle-Bold /DescendantFonts [ 40 0 R ] /ToUnicode 39 0 R >>
+endobj
+40 0 obj
+<< /Type /Font /Subtype /CIDFontType2 /CIDToGIDMap /Identity /BaseFont /DJKGBD+BookmanOldStyle-Bold /FontDescriptor 36 0 R /W 35 0 R /CIDSystemInfo << /Registry (Adobe) /Ordering (Identity) /Supplement 0 >> >>
+endobj
+41 0 obj
+[ 11 [ 333 333 ] 29 [ 333 ] 36 [ 610.8 ] 51 [ 610.8 ] 68 [ 500 ] 70 [ 443.8 ] 72 [ 443.8 ] 74 [ 500 ] 76 [ 277.8 ] 81 [ 500 500 ] 85 [ 389.2 389.2 ] 89 [ 443.8 ] 965 [ 636.2 ] 975 [ 722.2 ] 993 [ 500 ] 998 [ 443.8 ] 1001 [ 500 ] 1003 [ 467.8 ] 1005 [ 638.2 496.1 500 500 ] 1010 [ 443.8 722.2 443.8 ] 1015 [ 500 ] 1024 [ 464.8 ] ]
+endobj
+43 0 obj
+<< /Filter /FlateDecode /Length 32 >>         
+stream
+xÚk``á``àZ‘æÀ@GÀÂÈÀà¾“¡  ä
+endstream
+endobj
+44 0 obj
+<< /Filter /FlateDecode /Length 9337 >>       
+stream
+xÚí|{\\ÕµÿÚçÌæÍğ˜	œ3C‚0@˜¼%aB` „·2yÁ CÀ C˜Ibâ#Tc“ yùªkµ¾j“!‰6Z¯F«VÛZã£Z«Ñ\ĞŒZµik¬ŠÌÜuö‰Úöwïıã÷ùı²OÎœµösíïZ{íµÏ ñĞ,¸ªêò
+Ø/Ÿ{s~‡wsk··×òˆë× $@æn]äÛ¬‹®˜WÛ{Wu_ë}T *Ç¼£«º6´æxk'€ş€„œŸ·<9ûÊœ‚ıÍèÀõ6Ù›È7#ŸÑÑ¼r‡V’‚üf íç]şVïunÂªW($İŞ+{*‰`ŞÕXŸïñvûŠ¼+„üİ q¿îíóõ¥›µ ‹Ú $·+YDv@z—Ô	9ÄNŸ•ì>hgDÊ0RV*‘*YÉ)PE«áÊ(öjÅ¦Î¯[ øè7Ò7qÊ­ä—Í@zï ìÃÒ¹Âè ÁOV¼'€H
+‘#”—HxÄI‚Œ$p-ëg×²×²ìMì~ö÷R£4UúkéÇÒÏS“¶'í´¯8—Ê•r‹¹Ë9·Œ[Á]Ãåå^ãŞæşÂ}ÎExŸÎgòùü4~_ÈÏãKø•¼ŸßÀoãoåáŸâÏX¥V£5ÉšnÍ´æZ—Xë­+­›­·Y°¾Î¤ËÒµé†tSº9KÏJÏN/OoI÷Ù›Îfµƒ±ÇÛuö{²}’=ÃcŸf/´wÙûí›í[í7Ùo±ï·?l?lÜş„ıYûïìoÙOgfº2‹3›3[3Û3»2ı9İ9ës“î·ŞÓæŒôŒf„™1R82odşHÉHUÄı&¥˜ícƒìFv3¢°ƒı	{Bj–î–I…Ô¢°.™ã¹r®ZD¡‰ëçåçŞàNrã¾à7 
+—ğüìq®àƒü&~¿o…D…ÅÖ:ë2Da×ôˆBJzšˆBszEÿªÇQØeßgh…ßØ_FæŒ£àËìDšsÖ 
+I÷o=CÎHÎ¨FÈHêÈ,DÁ5²`Äá¢ÃÑg¢OF>===Œş,:+šÍşşsøãğûá¡ğ©ğ»áwÂo‡ÿ~+üÇğá?„_¿~%ürø÷á—Â¿¿~>ü\øéğñğSáÇÃûÃ·‡ooo	_„„óÂéa>œ6†ãOvúãÓïŸ~êôÑÓN¯?½ètÙé¢ÓóN}zÆiÇéœÓº¾úàË–Põk¸eØ;Ü8Ü0\;\5\9\:<oxæpşpê°jX>,&C‘¡¿}<ôÁĞ»C'‡Şzeèå¡_õuuU-ªZ4TşNã;zÔûoMòÉäw’ÿ¨>©şúEõê_«ŸW?§:«L­”ÿï“ŒQ	ßÂƒ #RÌ¿è#Ö’Eÿ"ú(Aqè¿Õè´ =À	`‚DH‚dH3XĞ;¥Bp¸­6È ;dÂd˜Yp	dC8 ò ¦B8aL‡0fÁl˜—B!Ì…yP.˜Å° J ÜPå°ATÂbXUP5PuPp\à¥°–Ã
+X	MĞ^”ÿ‡°¶ÁpÜ÷ÀOà Ü÷ÁOá~x~ÁÃğs8!ƒp£ğ(ƒ_ÀğKøxRş	ôAø Sş\	û¡V+fÁ:¸Bá­p—¢ŠåŠ°
+Ö+*UŠ%lŸârè‚«Ùeğ <?€VèQÔ‘zE£b1tÃ5ò¿@\7ÀH1Éß“Ÿ’(ÿHş¾üxL±&säÅù×òÅ»Š÷äŸÂùiùÇò/`3Ü×Ãv€°vÃ¸nÇŞ
+wÃaüÙÊÜk˜»˜=Ìİ°‘ÙËü˜Ù†»ÓvÔO9î*ZğKçJ+ÏW2û0jíN€è'7öTF¿şß4HÅq¢}¼Ï‹¼õØ	×`ÎÄô4¼€õÖcY5êô¡ïíöaÔÕRJU£¾¯fòé·h_ob=¨ß±ô"\…úØ#W£¤€¸áop®€?ÁsH-U‹#¾¯3ˆÄxº?·S²3o÷w³1ï#u'–TÓ¼b(&A¸›ìÅvŒÏ¸ğ[ò]ƒ6
+hÍhY[ÄqŠ¿ù“´×ñµØ²3æ •— õ¾Â
+kóA²‰ÜˆÏZs,]¹‘ÊÈg”³W02Ìè-˜»Ûì/A„™íì|ºôó¢:œÕ³…ÈªH#y‘¼è¹áCÒ‡õÀöÈİpyèŸi”m 5Ébíè¾#1Ó@ùš)ˆ~Îf ×hˆË‹VDÿÎzÿM7¶[Ò­!úAäªH›t‰4Wè ®²eK=õuµ5ÕUKWV,ZX^æ.-YP<ßU4oná¥sfÏš9cúÔü¼\GÎ”É™ö[º•KNĞë´uœJ©Ë¤–!Ã‡Hsiˆµóz·×Vjó–;røÒäGN©Íİâ½|’L[y9Í²yC|3ÊÄ‡wBvsÈ…5Û/¨éŠÕt×$:¾
+…!l|è¥Œ,­iDz{‰ÍÃ‡>¥ôbJK2)£FÆjÅT*AZ¾4ä^×1PÚŒ2’Á8ÕÛŸÊ‘ƒª8$ã
+M±õ’)ó%˜)¥sP¨…aq¦¥Ş¶PuMci‰Åjõ8r†4¶Zh—!Ù‚œvÉw
+¢Ãü`Îñ›é ¥9;¾ÍÖæ]Şb½Øv€-ØÒg‡²l%¡¬ï'ãÌ}¡[Ii([èµ¢v|œŠsC’ÔAÑÀYÀéØ>ıäü¯˜#³ëÎ‚@†˜!RÛh’ÅX¸m¼{ yÀ{,Úßbãu¶ÁøøŞR„ª±‹cÑÇo´„Ü7yBºæ2Ç#Nİ][2Ö,k1v7ßáÅüWd³Î²Xõãuª¿¯¶Zn<æ‚dBı51‡Ëapåe{BL³Pr|¬ÄÔ ”ô•Œ7o¶¡n+êBûÂ6[)"~£7Ôß‚Öu… ›.¤ùÂbµôüì<­Ë£TÛ:ù4AÂV İMt”Ñ|{|jÁ2õ~¶»ú)µ•6‹ÿÖu$c<]3„úÆ«	—WÔXé`~¶ğ6£Â:K¨2Cy¶ŞP‚­x\»‚X¥u´‰Ø,”° „';±U(¯”®+¾t ¹$&‚Ğ—­¦ñ1pFONã-G„pÀS"TN\€V–Y:ĞØÖâš-m¸îÚùF‹5äò †=¶FŸG0;D(ë”…‡‡ÚJ}cE­¢fiã,QXĞÄ^zA7¶FK¬4ÀÂ®àëÁŠ:ÌàİHØŠñ3$·+ğÖ!à4W0ÜâB¾‘X`¬6ŠÊâK}%b=?¯S©`NÊÇz“	,ö³ ÜbõXcÉ‘Ã`1/Œ-¨åcEè¦°@ö¹ œf	X&FÏ7Ú|6­ƒ¹ª…¹	ğP”E0(æ¢®êÏã&€…0‹ÇÌ;Û2ÜPåÇÙòŠó
+[Eİ€Ğ¹MìPò…!LØ5Ko¡¾@XĞ6ô½xuÇôÀ Ë%,æ9B'¶…m¶ºÆBZıÉ5–ÂX¨ õÅtmÅƒ6²µfĞE¶Ö-m|L‡'Á­õ‡Â,h.öf`Yãcx\vÑ\FÈ2†¡§Zd´¾å1@?-•ĞÊ·#@ócyZ1±<]l L:ãêÖc’X‰k¬¶ó±¼~šGÓ ¹TR—Â¥tÅ3jÆ2H„¬Ã˜ó8îñJGâ‰šX±U-Í>Fú•.K¬F?ÖpÅ$ÜÚpnè†¥G0J'ú‰	Í%¹•ÛJ)ß&ÊÕf°Ø UƒÿHˆØæ¡šlóPY|Heó‡âlÅB~‘_Ë—	ùr4Q’H°y?ê¾:DXÖhÅ%É›_´è>4åA§2 ûÀÂ­Š~"ıF j<!ä¸’ä0Ìi\"ÛäI”hTM±—#+ (’‹²õ2{¶Ş©wNÍ'Ó2mé2Æ”è,˜a é™Ó§2œ’DS#‘¼üÒ·}õãï»mtïèû#Ñ/¥ïî'dÇ‹‘ûY×Ÿÿ6òÃãÏŸy‘líØòÅ%[^İrö®O#}/£Û£²bl…®Lu¼L.W*R 
+cê¤äÄ*O²VÍêØZ.1^Yå‰7ÉµP$
+Îsb:I…(®Ê9Óèd“äÖ™bKGyg'Ï´²2Ÿ?­âà,ÿ}w®SD>¶ÔmôµÇµû$¥=éiÇ¬k–1W~sWŠãéÕ=İíÚÅLu²cô—×¢œ‹0"\Ã>‡'§®ùxÜJ²$'ÇgÄkµJYÖ”t›Í!ËÈÏsåm>‰c³ÒrÒj=9ºÉö*Ïdm†)Ù¬¡ÖÃê`LzœÇ¹Ù¦•+Vèâtœ±	!cQóˆ³ !—	ó2Î˜.hECä¬í<§)§ÙÎ’‡«ê½Êöë•‘×V%]âÈÙØªj½¯=%'/§¿EÙ*@@'¹.nô2{7®ö%–Lq0îÇÌúëggÜ×Û3=›fgÛSÏ´^émˆ¸Ù¨36ºÜI&Sš65•aâIZo•ÆÇ[µ'˜Ss/s”y–aua!:	“šÊÍ5MbZbn"Ï&&'AZ•Wê´ @€Á™‡PlòœH5­X±Â©'c0¨=ÆlÒhµaÚ“g:9Ñ0¶t¤“PõÆ™ìäivÿÙuI²âIs]$ØwÃu•5%v‡.eö–Û¿èeÍ ·÷ÖØsä¤)UÛG}Ï¨4ü¶9‰hjÙ¥)¨ïòH%kÄ³›Lq½Ç€L¦7ÄÅŸõÄËœõ°ÿH›ÔˆË@¦H†$Èçò¾Üj ›iiµ”Œ•‚t¡ÅGä^Z©~¬XBó_+ïQg ¶Ãf§ä¸„¤Ê@ò„§eX4û-Øe ½Ò<–{Â@öH?Í<EÙXã~Ú3­¬ÓL}±´rÅxfÓ1õõ}«p…X4ÁMÄ–İL]’<“™>ÍLfÌ”kˆŠŒœÒ¾üÈ²ŸF^ÒŞptİÒë#?ßU¿L{'D~Drş³­Şı‡ÈP$íio¤’YXëákWH‰P«Õ£JyÖƒGrÖÿ˜f$F’`$`$ŸÉûFòº‘5’{¤„éŒˆ”‘tŸ1’SFrÜHBFÒk$ÍFRM±ìÍß5–9'Æjî3’~š¯5’¹¡¹;¤ÉHªŒ¤ÈHòÆºÀ{ÄOÇ8DÛ`‘oõ-üš&âwxtq³3ç3¡h0%¨ˆÄ«½~0Øì_£}ığ²ûğ XY_ú*1rğÓòúk#'Ş¾?Òyy8ö.i[t˜Q°Ç!’`Š+!Ş`@S’MÚ=ËL:V¹g»ï|…é©£”Å|#zãš\U:mZ©Ûéto#–O-/Ÿêt»™c"Lt€äci9®^ø]óô­V"“Ôºøx¹\'a	j^Óì1èõŒO|Úx¹„‘4yTŒáL9•@N$ã	$”@ö%ˆ	ENaõ;Ñ7:q¹çQ%NšM]Àì‚|Î¢Ë­E„8IÂ“µ²Jb%
+UäfU/óĞS__±Çíty‰©<@^›>}ºEòåˆÂ‚Or}äIÇèZŠ[ô,Îát.È!>wıT§Õjä
+™L©Ô0&)Å,W4{´r¢•sò*y“\ÏÊ]Æ”r¹<^¯×6yô²fUjâ5MxƒÎLÀŒ‹ÒLN™É	39n&!3Ùg&»Ì¤ßLzÍ¤ÙLªÍÄe&ùfÂ›I¬Áÿiı5¤¾ÒJGqƒAuÃìä¼lt¦}ç¶tÁ•íí¼~Zf6aå,…RØ>„=FbeÚÈæİ7ßÚ««z[5úŒêÀ+¨˜”?~y;r†é ¾[FoX)•Üc~$têÁçFÿÌaŸÅµœe®Œeš„ez¥ãu:µ©Ú£ÖI&É&Õzd‰,TyXLÜÎ‘º`GG]ÛxÌ:…¨#i¦SKÆ’™¬i"2œúàMn¹“ÀíV;fürrIAÛıÍ•k~èNqÜ=xøîCdêÏ.I_o1ı(
+7®î¿Qx¿Zı„]{º–ºf%Ê@-S[&©Õµ{´Öh% %J­V¥Óš9s™U³f3Ë&×xØÄ}“È‰I¤ÚílaëÂÑŸ;ÙÅøC<1‰µM¦µI'.«ùÍ²ı¡›»£lß4ÇL]Qgóım¿ß¹gGÅåß{pÓ#_,Ú¹#
+m±u.ÈÜ„2'J]É‰Ş‡h§ÛØd“Õàv\í1éT\ØkOØÈ8+Q[˜0@‚D*ELIc²R'0ˆQÛ	E>¬î\zGqêò—–8´ıëmWİ6úãç?›;Ç½¹™ùrëqãÂM?˜;ù’%õ<x?±YÙª½{Í¬ò¾ã(3Á½ôY´	-äÀWV†:1GÇJ$i©‰©\kV‡Ø1f²Û­³²ÚcÖéÀµcâÄ(IÆ%C"»çå²Ò„Ä°¦œÌ˜IÌÚ6¿'9Ó~‰¥íá)-,ÛtóDzgáÓØß|µñ‰ÙGFÍw%w,šÏ\!SÉØÛ#;»6Íªj?²çqJ2|SüÚ“Yiï_[µé¦˜>úĞF0¦–£Ì‹\—(4V.…eLú¸:^"“TydÚ˜¥ç™g"ZÙk"+Îíçyeı¸ÉKñ<¯œñcEä±;  Ùó\—+ÇáBë3âŒ±.ú½ÁB ögh#¨pM¦Á´X©“R0¦N1©e± ZGãR­Ü4!¨>?ªv­ÂØ!à¼s<eş?mÑ¡Ù=±ÒRôr_»¢ózEäµö$æÇ¬kWŒ°«RÇ»ººÛ5sF÷$c”¹)æ/>a…²ªQZ<“€^¬O”jR	F¬a«Ñ„÷¥~×™Ä(˜ì¸‰ÇÍO$²O;W.ûisgË²Ÿ¬|ò¾ÎŞ)|ú-;oİ=€ÉÙOwãgä³»)fuˆ™åĞ£×2k5
+¥2N¥20Fu\•G­U™´RÖz$Ç¢Ç]*e|¹Dº¨Q« /;f¥(që^IrÛä‰ˆ1¯¤ædgVÿ¬l5ÊÄU<Æ>§øbÓÆ¶Ñ;5¾¾æjA–”è'Ì{(‹j\9jà`L–J“3'«yšS«=Bâ%))‰:6®Úc•í–í—±2‹Æ™·bâjD‹BvÎİ%¬‰4T mäj]‚¬‚~qasôø¯vd9ôæ¦Â·WtúZß³f=OS´ª¶¥~mG3IøÑîyCÛ&å¹t¹sêúêÍ»m¯tÍª¨šQ[8ãjŠç$Ôëv<#à2×4PÅÅétrÜÿãŒZ&¾Ê#Ñh]ºj“ ËĞMÓ±ı:Ô]\â¦Ò”@Šh<€Ó¢¥¢± `öø €šãXèoc_<0ã}ÏÂÿXƒ§Šİ_¹ØÉ±¿qóè2vcŠCû;„}¿9Ò,â¾/EOºÒ•!Uiµ)!ŒF1Ô*V‘¢H6¨µê&–Á€MÄ£¿ŞoTÉğ ,“6{d(UïŒÂAÅ4ûÜÑMÜ¾ŒVÑ4ƒ™3‚) Ëæü.²kæ_÷\õàüâ½ƒ_N»_É~®<j›Ÿ¼T²-òÂèíá¥‘fòNÂ³šÌ2OŸniIˆd}å2á{BäÅ}ùÊ‹ûòå”ÏÙÈ3T?—¢½ÿõc„€kDÏ²Æ¸`ÔÆÅË¤R•*ŞÈ&(&-ªJ«Õê‰Zª—èâ$r£É ’Ê¥U¹–eôjŒöÜö"l‚Eˆ Ÿ3/{½sÜ³ÑÀ¯p'
+‚!œ£ÛI½œ<{™‚d(j"OÑ¢øäı]Å÷±«’‘²×âp$EŞŒH“äÍ¾È<7<ıDÆ9¤B—ëR³J•¢‰KNÒšu›Å±§å8.c•,“f2TyL&\2êØŠÖ&'à‰ÁI"]Ä±3gÑXô)HÓõ9şrAĞg’°~„å3Ã"LÁHè{#š¡œÑìü¶^¿²²x@Afµ‘ĞS7û‘ğ¶Èä…½S‹j[¬?ÌÑ¿G.!r´Ç&üÍÉÖòÍ+lŞ›‘ßm‰}÷[*|7ˆsÓÂ2×TÑ}k5Rô;DAtz­¾IïÇÀ“UË0 Rm\:ò8­„Ty“F‹ŞÜ ìø„Nå|N}•ÜóP¬ÕÈ>LE-TŞ·GĞG%Yëf$$‡"5T—“©½Q¿öTKíKÜs¯·¿õ”wS^|‚<+ğcï—Ğù¶G:è{ TXáÊµ $›âãĞ«•Â´qö
+“"3cˆ#7kµ¬÷.C¢§¬1Å#ºó^	9ÏmÎ‰¶'yÆßá¬mßÿvhí¯8ğ}¯‡"—’;.xC$ø”gƒ•xSâ,Ú\Óõj4A§°˜Í	:Vƒö˜Ç1JV“¦S¢çV*uIILµ'IgÑith•* 9çÑu,mQœªOôØ—Öh#6<‰ŞƒŸ$9óĞÜŠÀúşšù·FŞVÔíÂåo=ŸÿXåîëìåš®Öº¦È$rk¤Ë‘Dz’6Õl¿KÿÍşdGì·L
+ı6·I[x¸Ø÷ÇOY¼g„çÉ«ü¹oôU…ü-ô'Šñß2?ˆ²FJárÕœ‘û¾QU`ØšzŞ·–_Éf£%üV¡ÚÛñ¹ˆİmø¾ï™‡ œy(º÷úí7ö³íûÊ$ÃÂ9ö¿—°íÙÿ©lˆÃ\ŠÌv(šø”ˆ¿ af1æ·Ú,kGÛ¤BŞ)ãüv˜tñG8ÓÅt1]LÓÅt1]LÓÅt1]Lÿ÷%iR´ùßª‡çæÿñ&'œ‹&”Ó_X³O
+ï	q\Kô9öK(Ú	gÏ±úß…vì±{Ş‹`Z÷rûÄ‹©d>ûW;å¼kàŸ]’‚ymÅkH2$-Äë!¼>»d‹d;èõº|½~xñºx]¼.^¯‹×ÿC×éï¸>û7®/Æ¯ˆp)dxuàõ†2S™«œ×<¥[¹„^¡/U¢ğ6[BH-ÔÃ6¾…ÔA,Ç8b3á]wéÿ{ÉËà HĞ‘É"Í€Œ¸Çÿ2ÒBni	$‘WDZ
+jF*Ò2Hdæ‹´6²KDZ	ìßEZ	I¦H«HÜ(Òq0Iñ„HÇC®r¦H«aºòU‘Ö€Y5Oø«p‰ğWXS©š O¤"Í@<™%Ò,Ì ‹EZ¹d¿HKÁL>iä0F‘–ÃçL£H+`
+û¢H+a’D!Ò*æÉt‘ƒYŠëD:–+Şi5\¡liLS) :1–ì„ ŞÁmÀãíEŞ‹T+ø¡6@­Õ¹<LÁÜ,|Ğ¿ÍGªkù±¼Ûó° é>l%|zi¿~è\PÑ’Ş[Rµ¢å´uR±}+ö %«:ƒ}m|›7èå[ı½ú:Wuù)­Y|AşÔ|¾Ìï_Õåãøûzı}Ş`§¿'WµàÂj|-vQîæğ{Z±ßJ¨‡(0u4§S+;[|±îø:__g»û
+uaq+2AoW'>çC Y¶n£mypàı/{Ÿhõõ´ùúxÿíşUkş|Q.ì€“í2Ú"0ŞC:ïéXäë
+r§æNÿîÏçø¾ñèp±á¾[ìN€§–¤%LİøìƒÕ˜ç§Óù~ıóXÏG­5€%>ÊµÑ^…¾°F­UM[
+jÒÑzh­úï±
+Gl§ñM¨ÙJû&ëÙt‡¨Ğ+`-"€5…vcsö9üÎ ïåƒ}Ş6_··o5ïo?ßæø>ßªÎ@Ğ×‡™=|Cn]._íúz‚¼·§¯oXÕŞŞÙê£™­¾¾ +ûƒh+W¬íë´u¶
+£r¿Ëö¾{!³¶	‹9±u‡Å´ºÀbMê‚¾u>~±7ô„ÊÅX! ‚Sl=…Ê¹‚ÂÖ#\8”öR¥·Ñî„…ß#¶lAWÀÿÓy±­W4:Æ:q6B›Ñ(Úég€ÛƒcğT¾±2ql*ÓKM#fİX¤u[©]wQ¹××èÅÆjÛzê*;ÄwÓ~yX‚ÏõÔtıÔ¸z¬éÔÏ¡3îvqò´m/Ò~:‹1T‡ÂL|TRòRwÜ‚-ºèØ1Ù:¨	{©úDƒÒ&rÌly:¡÷Rj¼‚ö‰˜^Î»ò;{Œ!8q	:é¢ò&ôİC¥mŸcm¡V—8RlÆ]t“X=®Ÿvj—1DÛhoïÁ¼bGõS‰ÚğŠi<f[~l»–ê#¶ècVür^Š¯_l×‹%ÂX1Yºc‹¸ØÀE‰K¸¾³ÇÈá×wt¶vğë½¾Íè\Õƒ…-øó—¥^\ô==şu¸ Öùrp·÷ù=«ø uÄ±Ö|°Ã¼C·/Ø×ÙêíêÚ€ûXw/¶jÁk}g°îöø%¾õ|­¿ÛÛóPnLt"íè©ùÎîŞ>ÿ:*£#ĞÚçóõà`Ş6oKgWg{ëğöy[Ñµ élP×ƒïõö8J×öù{}(éåe•ç*¢€1·ğw­Ã‘…Ú=>_›0"Š½Î×…pà.¿µ0Ÿv
+ÚìpL¼İßÄ¦~ŞÛÖ†G´ü­k»‡†N&8&œ·µÏe½]Ş öÒ-8®ºä{aÆyhÂ•KşDwÖ*:³\ÑHò°a0Ø;'/oıúõ¹^Ñ§µ¢KËE¡òşûİ
+vÒK-z¢¿ê£¶!ôÙ-ü' ÿlèà†^Ÿh)}Ü`wWl7Œ;æ6×NpÔcK©wºJº+õŠÀ-š>A‚Û»pCŸJ7tÜƒPÁ‚×R'/è²na%_Õ‹fâFñb…~lÛŸš;õB¸bn¨ù x€.¢\
+Ö*,¯BÉ*Ça@#ììr]¹ş¾UyUn,›ß.âB:È*0Gša	i‚2æ>]XVŒÏÈÏ\2ú±Ş\ÌŸ‡|!æ_Š»º?óğ.Â{Ş¼c5ò±F>óDŞ|>sD¾yá¹ùr|–‰O7æ—â³Tä"O¨&rŒØóèç!"qéÉ‰QòÔ(Ñÿq/­ËÅıÃå¾¨Â­.äşz¦{Œ‰Á5£ûìÓBî“²(÷auÆûôû…ÜÕÓ¹÷ñşÏ£NîÔQ3÷ñGNî½“Nî]ÖÉÁGD)ü”¸ğ£8û#Â6ÀIœ÷Éü“Õ'ûO†NJ'1ï¬øÇêIÜ›x¿÷ª£Ü‹/Ìå^¨*ä~U•…£Ç¡Xš,.ïRôÌÎg˜§päcD}¸Ì€ø_ìrO®Ìâ´ÇˆÊ¥$¿üù4îñŸG9aXçcSÜUgpE¿ b£§í¡¦CşC{IzöÜuåæt<qğÔÁ3e?Ç:O=Â¥CØt‡-…8€Æ•›Å6hBòHô i>Ğ{ ÿ û !Ê=ÀF¹}NCÃİØrO]!wï¢B:²i¿5Ã½wÿ¡ıÌ](å‹¢ÜíXòI%IxàHò‘º,®èqäªH’ksÛ­…œöÖM·2Ê[ªçr7ã½QØuÓ\nçö,nÇö¹l'—rÛÉM8È–ë²¸Í×rı×íºY·¶ƒµ$¸„P\L.KoçïÉæzÊ.áÌq–†grƒÜÉ6ÈPØ'ˆ™$PR499×1’p8c²e>âÍÎ®x/gs77¹¸&¡?Ì¸}…9Í½¼Œç–-Íç––eq	ÄĞ`ÄYKQ{ìXËrl[ÅúÙìS¬\Q[“ÇÕ`ãSÕgªmW•WÅV”9¹EˆÅÂ²B®¼l§-ãÊòÊ^.{¯ì/e²½eˆŒ¥aR¹¥!ÑijĞmƒÎ©m`ªÁ	yÚ¨–Ñj›´›´¬Š€éO$RrŒì¬¯ËÎ®8&ÖV„”ÕËBdkÈ^'|ºj–†d[CĞ°tYã !;<7lßÅ©¡‚ºÆPsª§"Ô†„K ú‘Ğ¥&B±'fÇ	¬°3Vhå³Ï%ã×b]X«F«b¥±ØïZZŠ€lJbàä\¿+B7´+2Öš‹uB"xO”$0N$ÿ™`
+endstream
+endobj
+42 0 obj
+<< /Type /FontDescriptor /FontName /LSHCDS+LiberationSerif-Italic /Flags 4 /FontBBox [ 0 -216 1000 694 ] /Ascent 694 /CapHeight 655 /Descent -216 /ItalicAngle 0 /StemV 86 /XHeight 459 /FontFile2 44 0 R /CIDSet 43 0 R >>
+endobj
+45 0 obj
+<< /Filter /FlateDecode /Length 502 >>        
+stream
+xÚÓß‹â0ğ÷ş¹Á}èš6õ×"‚¶–+ìí.[9îµ6£WĞ´´õÁÿş’ùªÇ!'(ı83™$Mß>r¥ëùêYŠOêês[’ÿ(o0Hêò|"Ó¿iÒ·h÷">ÚºÌ©Ã8K2SõO693åñ¬é–õï¤5*ó•âúˆá–~ù¯ù÷8Éı×jGmÑWµÉ©­ö~ÖÇªô¥«İVıÑÖüOº°9âaà!RÛÙÀ‹¥”öÑq}rkî¼ÑuŞbt[É¾2º½N^ìÜR¼ º*û«ø·<ÙÍsÅù¥ëé”™}í-bôiƒ]ß^xOŞè½ÕvBæ †gj3ósÓÉÍJHo¹šö¶İ»·âDbä6$Ó6Zõ—Ç;óU¹½4$Bv€É—µ¦®)J[fä-ì†È¥X¤ö³ôÈè¿âU»=hnê*-´¶IÎ–¬š³‚„¥V¬0bEK)ÖX²"Ä&ˆEHA3h­ )„~ôĞ
+¡³¦!„StÏ¡‰“Š93
+"(…xLµá‘’ĞCsh­¡”@1´:¤J!^C„=S©‚B(‚4…x‘Ä(^ïõm¹íÎïıt•ç¶µG‹9Ÿwf*C÷{ĞÔ«â/_ ÛõvzO½?Îœ<õ
+endstream
+endobj
+22 0 obj
+<< /Type /Font /Subtype /Type0 /Encoding /Identity-H /BaseFont /LSHCDS+LiberationSerif-Italic /DescendantFonts [ 46 0 R ] /ToUnicode 45 0 R >>
+endobj
+46 0 obj
+<< /Type /Font /Subtype /CIDFontType2 /CIDToGIDMap /Identity /BaseFont /LSHCDS+LiberationSerif-Italic /FontDescriptor 42 0 R /W 41 0 R /CIDSystemInfo << /Registry (Adobe) /Ordering (Identity) /Supplement 0 >> >>
+endobj
+47 0 obj
+[ 11 [ 333 333 ] 15 [ 250 333 250 277.8 500 500 500 ] 23 [ 500 500 ] 29 [ 277.8 277.8 ] 32 [ 564 ] 36 [ 722.2 667 667 722.2 610.8 556.2 ] 47 [ 610.8 889.2 722.2 722.2 556.2 ] 53 [ 667 556.2 610.8 722.2 722.2 ] 60 [ 722.2 ] 65 [ 469.2 ] 68 [ 443.8 500 443.8 500 443.8 333 500 500 277.8 ] 79 [ 277.8 777.8 500 500 500 ] 85 [ 333 389.2 277.8 500 500 ] 92 [ 500 ] 107 [ 759.8 ] 116 [ 299.8 ] 963 [ 667 ] 968 [ 501 722.2 ] 973 [ 889.2 ] 976 [ 722.2 556.2 ] 990 [ 660.2 ] 993 [ 443.8 508.8 472.2 410.2 508.8 443.8 690.9 395 535.2 535.2 485.8 499 632.8 535.2 500 535.2 500 443.8 437 500 647.9 500 535.2 502.9 770 770 517.1 671.9 456.1 429.2 747.1 460 ] 1026 [ 443.8 ] 2015 [ 500 ] ]
+endobj
+49 0 obj
+<< /Filter /FlateDecode /Length 40 >>         
+stream
+xÚküÛÖğû	ÿŸßO0p0Ğ9ÀTÿÿÿÿË`ş
+endstream
+endobj
+50 0 obj
+<< /Filter /FlateDecode /Length 17818 >>      
+stream
+xÚí½y|TÕù0~»Ì’™ÌÜÙg2™™;’ !$dBX/!	‘u€ ¶L 			I E)±â†RQĞºUS‹JmZE‹K«µ«¿E[4•%]\¨¥Ö
+¹ù=÷Ü™dĞïû~ï¿÷óã^nî9çåyó¬ç; „Ia‰´pIA{ókİXò;¼bk6Ô·eıxö#„À8B4×léWyO DÛ@ó_Mmk7|«ş!i“°ìĞÚõW7íııì›	±|LÈ¼CÍõiÇ[HÈ*¥Ï‰ÍX¾\ûÌÿ	ó£š7t^õÈÇÌŸ'Äõ«õ­kêó÷„ly•óÏ7Ô_ÕfØÀ¿EÈØ'7ÖohìyuËC˜?@ˆ¡»­½±ÖŞ¥!äÎjBØ=„å`á	áïãÃu¶zg»Iìa4,ÏñËõ’´¹j {âE&Ì\2‹HD8Ïß&WAX„çc^úğßØº‡Ÿ¦ŒNLø—M\™D¡áÆahãQÉh1ÿ-¶•İÌ~‹İÅŞÆ~Ÿı=oã}ü/ù¿ñg}¿ñßïĞÿŸ€#àTæ®DË+Û‡¯şx/ğYàl@1KÌÅbq²8Uœ.Vˆ«ÄVñjñqŸø´ø’x&ÈmAW0+˜\¬	®
+îŞ<<–Ådi²ÌYÖ,GVFV kLV^VuÖê¬ÆBÁl’Íd³…l{¶;;3{Tö¸ìâì©Ùë³»²wfßœ}[öŞìïg÷d?™ı\öÙ¯fÿ.ûìÓ9Ss¤œòœXÎšœ¦œõ9­ã6ŒÛ:ŞõXğ±ÛÎpç˜sÏM=7ıÜÌsçÊ¡ó”^İl'»İ‰øûö(ŸÁßÁåÏøˆOF
+tHÀÕH‚u®À3×o>|!ÑŠ+‰eƒX'vŠ;Ä=b÷ œ	
+Ì.	.G
+ìI¡€)àÉò'(Ëj ¿†‘A
+ìÉîÎ~|¿É~)0y9-HØ¸MH×c7#àœïÜ$¤€tnÖ¹*YT(0pbàç/<7ğôÀ¡§88ğ£I…yû>éû{ßßúNö}Ô×Û÷Aßû}ïõ½Û÷NßŸúŞî{«ïXßõ½Ù÷Fßïû^ïû]ß¯û^ëûEßË}Gú^ê{®ïû}w÷İÙ·»ï¦¾kû:úfõôeõ‰}Î>[Ÿñô§§ÿvúäé—N:ığé­§çœ}zÆéé§§.;=ñtşéq§…Sÿ9õå©§’N¬>Q¢öÄÒ‹O,<1ïDå‰é'JOğH;¡=Á€ä>ÿèoúèƒôöGo~ôÆG¯|ÔöÑ†Ö´ğ£ùÍûhÎGÕï×¾¿ôİgêZ¿Èınúé¯¦¿’şóô—Ó¤¿”ö™Ş¥JÇÿ¯“¦Ü€\@ L"Åü7}¨-YÂ¡NÓ ^Ñ=I#Ô×é¨ÌD b%6b'â$.â&’A¼¨|ÄO(ƒA’EBdÉ&9$—Œ&cÈX’GÆ‘|2B2‘0)&%d")%“H™L¦©d™Nf FœIÊÉ,RA*I™MªÉed™Kæ‘ùdYH"dYL–²”\N® µ$J–‘ådYIV‘:#õÿä&r¹•ì%÷ÉÈÃd?y”<B#?$?"“òcòù	‰“ƒä)ò49D!‡ÉOÉäyò3ò¢öcÒNH#iÑ~J®"ß'mäJİ$²…¬ÓEÉÍä>]éĞ­Ğ­$kÉVİ<İBİ¶]wYO®e—“ä9rYC6ê–@®V7Ÿl ÛµŸ‘ÕäÛäò]°ƒCû¡¶Wûí_µ'µ§È³ºûÉË0Y+ëFk¿ÒÓ}¨ëÕ~B®ÖÖşMûÙIn#×“İd¹ì!wï»Èİˆá>ò ù¹Ÿü“¹™ylbîcîg Û˜‡˜ï1· 5ÚóSVÄLÚèßaÛƒ³v/!+¹¡¿ò¼¯şO2¤N½İƒ´?„8¼ƒs¤U8-d3–¤/“7±T9"8§#Î?zp®–%êÅ.÷~M½ù.Îî/‡ÁÙ¸ayš¼È¯‘á[Éç Ãûöú9–Í¿XWŒb‰›h²)¥ô=r?s+™ÃœÄÌ½Ê¦€È«äX…=w"»1zA§7‘íøw	iFÎºI-â§—èş‰XmG¾ÿ6JÃú”/ÀC,Ê8[CBš¾LË
+’µÕì:æ†éß‹™;7ï õ€¸3»Ù™ÿ§f”]JÒa›ZábT*&fù+¦hà,;
+µÆÒ3É²¹ÿdëå\—ÉOã~ûjìn¶&§äkä~ÿ(Îz_ÒìåË¢µKk–,^Y¸`ş¼¹s.«]UY1«|¦4cú´©S&—M*X2¡°`|ş¸Ñ¹9Ù£BYÁ€ÛnÌ¦tCš^§ÕğË 'Æ!Vg³EKU}¨2T_?N¬t7Wä«UÅâb½Ç—ª®¦E¡ú¸ã9x«O)Å%¬Ù4¢¦¤Ö”k‚ N%S•!BbüõŠx–-ªÅôîŠPTŒBÓóišË¡™tÌƒØ‚B¥@+VÆ«¶4ïªŒ!ŒpĞ6+4«1-9˜fÀ¤SñÑ¡¶ƒ0z:Ğ3ºròA†èÒ•aÓÊú†xdQme…7Œæ»,n
+UĞGdí2®™×Ò.Åtr«xpÜ‘]·ÈêX±!ÔP¿¢6ÎÖcÛ]lå®]7Å-yñ1¡Šø˜m'İˆyc|\¨¢2§ô:wñà8s‡†„8ŸĞ®D'ôÉÇÃKê%šlá_DIÆ™YqX\ToÒz×®ªXµ+¶«şğ@×ê(„v4wµU"¹I¤»8<ğÜ­ŞxÕmÑ¸k†ÉÑêU‹çÆm‹–×Æ™ì*±¹KğßŒPp’7h¬ùºÇÉ‚ÄA
+ƒ
+n=,‘Õ˜‰w-ªUó"Yí}’HyÑ8SI>q,Ut%Ÿ6…pnç.©İç²/kU"Åo­w­FîZ§LLHˆ›¾ğC»¬±¬ JëŠÕe-bœÏA"a«ÔÈ7J“]Í˜¾PoŸxq€‹U,a7J?•¡ÊXâß–f7v "¡«óTF¨©K˜ê3Vy°° [ÔÇpÂZ*èdÆBmq{¨|pv°*[–ÔÒ&‰fqû¬8Fr‰Vñ‚J*Wbå®X…
+‚ÒWhQí³$<Ğ{°Xô>¥¸Ñ
+¥²srYNå®Ú†¦x æm@¹kk½Á¸Å†j£
+Û!…Æôz)sD)¯ÔÔÎ]š»hYí¤ ê¥;.»rD7¡Z¯Ú2`\—­k/ÅŠˆU˜•OÅ¿qm¶/	NKÆ-Ÿ*Ö‚—$k#ñ1becE¢’Ö)¯°Ó¬êdo%‹ıÌªö£AõÈÇàc110¶Ğ)D­N>B5…tÈŸ³ªi‘BK·Âôbm¨15‹q)R«à¦‡R9AJóÄ\ÕË¥ÉD‚ø8™Qˆ¯Êó¦7>›æ³Õ#_–|,îÒ…æ.Ù¥tJtHòËâDaai’ÅKu"Ğ!Ô½rV©½ë $)ÂÜ<Yé$tYÃ®Ğ’Ú©´6ê“íŞmÊXV2æÖ”çCÕV~07/:(ÁÍK–Õ>‹°xsMí“0³båÑƒ£ğYí³"ZÊ(¥J¡’•ŒÒÓbÌèh}ï³!]ô)Gh~Ía ´L—,²æ0£–	ê@9t 	ıê5‡9õ‰”¬Ía™N-ë¢eô8H’Ii¼¤“ô’‘Ig¼A)zKCÿ[ä)#¤ƒ÷ ¶ZL‹C×A½äUktaI…ğæ¥CC/]Vûzéà¥q rå@vq7ãd£Y©F¹6Ú¼+U„8qjğÄ!4§)4Ñãi¡Æò¸!T®”ÏPÊg¨å¥\‹,
+NÀæ]8÷‘8(°¼6ˆ")füÚ»KøD™©(*•]Â©|¤ØôjnEÔFÖKcÒ3z»cŸc¿ãã¬ƒ;æ8‰7Öqxàˆ4fò´ê=`ˆCtD]ÎÄêX­‹òB,Ê³lJ˜º¨Ey‡İ3ò”Ô­ZY·2oå&‹µ¬Ì¶„'†KJ-¹%A‡Öâr1Äû”>ÒÓÓÿ—ş[zJ¼Üƒ%%çV{K0½÷Üo	:m§¸ÕÌ+ü6ŒwfJ9iƒ™cMi],˜Ù {;ûËéYÃm$jÆx§€°èå¬Z™G2ÜÂëÇÊ"„‹T  +'7ìÇìÄÒ°	 æ§Oñû5Í+W6köóOq«wî[»nİÚ»®§q—½«>ôÌ½ä˜Ô¨1XÓ|†Íîá¼^ƒµñ-ú0™>ŸTßPÍùì>f”¯ØWákğíôí÷½ê;æ;éÓ+å£°P):„…'}g}ie–)Õöa©f­­<à}Hó§|Ájå.5»ª%ÒŞWècô¬ÇnM7§G¢¼1ÃÆéf³WÃô†H”Ñ;ÈŒp’øa««LM'f oSûª•›Úó,ø@!AòœP˜­Ì‚èdèÎŒW½éí“/ßş|ü“P"Ÿi…Ç·?}ô:X¼^şJòóó]0_>èÈÏà¸Ã“Ÿï•?ïùqy¼ÓÎà*™u¼	ãT¼/­DcÕxÜz‡Ù±7ÊêÌnóhsµ¹ÙÌëÌÛ<°ÎË<0×S<çL¤yà?ø›ŞõÀo<ğ¼~äû=p›È5¸Ò+=0ßÓ<PàŸÒ=Ğ<à¿{àü6Ùâ{ØííhõÀò”¼´A¿>ñÀ‡Éú?N©¿!Yßã=…å¤yàU<ãG=p§vz İ«=Pã
+{ ÇNh<0	«¾–¬z·Gª…=Ğé¦då‰´²Õ@<pÆ½ÉŞãØï}´÷ˆÉ…i¥—<ğ„öP”0{@‡ÜMM›6ÕmJíuí©G²Îà±iØÑ>â¬^7²¾"U”Ó,VHJ5Ø5¡¬œ’â‰á"'Ÿ’fÖM;vòä±c'ÉL;fêôÜ±“¸ÇÇNÁ»R:eê¼«ëËäyL3ÆÇ’)‰ŞÄé9«-ğ^2cFêH‚ÕérŒ¦¤Ø:±Ôa¼UwozíÃ–æ~µmÏ,øT>/ÿöØÌš–ÿÀ¢Ï>……_®«©zO~ŸQcD’cè	r¦ÉjÃfÄ¶’é`µLNn‰¬;£)ßtwÕ¬=Û~õAsóò¼š™oA	° QïUÕ\ùoùà§ŸÊO|©â±@şì  '¹5„pƒÅÊrß‹šØË5¦£VˆYaåJRF‰cZÂªÚ5Ú’‰%Å9¹	ÒÁ‡îŒû³+*J¤…nyvìüImvÑ’&–­ ãÌƒ»™ƒzÜ'­g	Ïy6
+/ò0Š;gy8ÉÃ1ñ°Ÿ‡<tòPÁÃ>ºx`ÚxˆñáAâ›‰<ÊÎğp„‡^ÒDœ‡nZ½ÖÛÁÃÊ!–Y5Ä#©|DfPÌÊJó;Ü}ï½
+Ì7œ€«É[¨Ü’h4ÆtVÿrÖ–h Ã ÷ÀÕ•ÅÅ•UápÕŠ	ÕÕÂUUÊ:ØÀÇL_…xgIVxáĞ†ñ0µ›¢³iÓª•ÉÙœPè
+A¸¡ş¸ÚÎ/C}´`àcöI~1F±N"I9Ş@xârëLQ–±wDäâ†^7t»!æÌª¼ w¯$'³‹`YY	¦Ÿ”«ıéOï{ÿğ¶¿İŞÙµóZf54@Ì‡zùòP™òYù'rüw!N‡ĞÆÜÀW#\s¥|-áyƒ‘h­¨eõ¬VJÓå;¢¬[21B¯º3fCytÏÈP]‚©”<*õl_’f:ÀÚ_ 6ùpSq„Öªú’¨ÜáØ·óóH&‰I¥^ÉÔ:‡Ï¯µz‰I0¡Í1™¬Ö´¨UÃxÁ»%
+nÉÄ½~èöCÌ˜ı[@!)KĞ+L%¥ÓQpsBY3„,Ê;ì&Ğj´Aööó¿}î©—m¹±¤-/TşÌ÷_qèh´yrï¿÷óßßğí›}îıÀäıô±¶_şâà¼åtÍt4ÂŞËW İLd±TÎé@cE³ ãM¬is”°,´„Z "@¯ İÄÀlj4—eªíTÁu%l#XB–`	`Ú!²c{úgnïxF~—E8¹ò;{{ÏùöÛÙ¢ş•ªüoE‹£_å'íR¥ÏíÖ[XÖ«g¢ËAÔ9aŒ,!'sKÔ£Ñ óµ¥u¥1æ4HKÓx$ˆ½"t‹³I8Ã+W&˜”Q'´pÒ¦#Ä
+AQ€rÙ°‹ú7%Åã!”¥E<AËD8õ—_œzñ.úŸ×Lzğ.é¶-Ë¯ˆ1úŸ\Ï
+/¾ò›wò ã·ÿ®ƒ×î˜êfî½W®qS:?Œr»—}Y±ã$.]m$ÄªÑ¸=óıË‚*Âªİ:DíÖNjå< š­Q°{€ó@ÙYZ©+ùX5‚GSZ¢…cOÂvS+×æ5‚ØÙ %ªKµYÃ,[ŠœiÖAbIÕ.{+ÃŠv)ªª*
+WU‡+Z¦’9Œª&Œ÷u¨Ï ¸g’fi¦Õht¡æ2»\>¿Yø^4Ã|`¹5CÏŞ¿\/tQÁ˜±Ç˜:ê‡8‘^š>B³]ª¬¬LhÏv
+í0Kp¡=µ]`ö&Ö?´÷ 8ª¢²XŠ°Õ	˜ÏV…C´fÍœX¶\Á¡	pö êL-ê½Q†ÇBe~ŒòÈ ZI«ùq4 ³´’Q¨Ö’tÛ©óü{Êh)zµŠrqó³ÙgÏÏfLMMp_SviÇ˜â0ê13±Bô¹Åd6sÖtÁhÔjµÙÓMS,jµX@ĞğœQË™Á\MëY;œ´Ã1;¼j‡CvØo‡}vØi‡N;4Ø¡Æv(¶Ã(;ØíÀÙá·~Ù74H­ÍÑ:GìÀÄíĞm‡=vè²C›"vìPhÑ‚zi¥ÚáBßªn¤kõßøaTĞıxU3‘ñƒR®ÆQŠi£;„UÏ²Àáuyö=ğëá½Çû}è†ş37Á­§á%ŠºÿòœNQûp½¼kîß¬¾Mš2ğ÷9ê*F99ä¸´WŸE2y“Éádfq£s³1ÀË¶x#oŒEÍ<XwÛÜÎº¨›‹Eİ¬ÍQµY»GÃÑĞ5ÚFCl4H£¡w4<DK0¡%âhøp4¡%…4KFÃä7èca4œ¡]Úòèhè¦}©-W	L’vÃ\Ö„À§*E%EUÀP°ƒl[œ“T‰6špbŠWcQQÑ™Z?8ì\0›}ñ¾¿ñŞÃ÷6¾ğÆ™]üèñóî¦;®ú5ù_D®a¿¼¦Mæ»dçîëû§¹ã”±~wÿ–G3m?¾ùå_j¨¨ø˜;…vÕK¦KA«÷°LŸÆT%i gQÓs!vÌÛ0À[™0¨åGÈ/‹@‚E.[(•¹¨úg@˜Õ°ù9y¬‚Ú7ÏhÊıUÏÆäÿıqûo¦dÏÔ¼o‡5 Á2X–ßûI^ü_ò+òûòïJÇÿJşÅE/L8ÏoÆù×£^Ÿ'ğv’nOw{\8­.œ`+ |‚6¬¨’gHTA÷RÍÜFµ±V"äÉHñH0¤ĞØ
+*ôÙ!Jkn¿ü¦ÜwèªG¾økÿ—ĞMòcòå¬¤ñğ@Ö¹ktÅşB~Z>$ÇåG9•´”SĞ•Ş°zÉF©ÊˆbíA‚Ëôm±h±ÕÈä%FÁÈèy£Ãs{,ê…º¨×ÊbQ©‹rl¯º}Ğæƒˆ¢'ÆBovˆy&Î …I,¡\…m‚¥aL-AQ¡pJOûi¹Øvì=X¤€|7è€‰”•ÛÎ½©Â.¿ô©ÿl·ÜğpÿqáKùÁA\Æ ..rVzÔiµÚ- İÀzÜ‚èXZ-L¾Ñ±DÇbÑèõ(Šzm]Ta§Ad¬‡’1â =å¨ÙTCÔ}´0v1#»/ÅB×$´˜j¤O&ëaşšdGQ‘]L}]À¯¡fÒ¯R×~F’|ØÿòCƒ½50mZ€YÖÿõW“´|S¡e‚†ÍÊ;T˜$½Ëh1ÊÀh2Öaœ¥7 TiÁÄjµz=‹t³²À~ì³ÀNtZ É—[ Ê9pZ@c³8mcxÍÏXàQl¡Õj’ÕŞ¶À«Híg°B…ŠpEà<RĞ'igX±ÁÅÉÌôZà¨X Í’
+-J;!¥<nnú4B+\`%êRIİÅíHŠ¹!Cî¸ê©q»¥L™­%XTjC>V'ƒÙúèŞj˜>ÓzîJäT^—q®Ù.yÇp9Ôüéî&×IV“Ëe’ndY.İÊfxÒ|)MÔ§W§4n‹Ş Çù`t˜g¬ËÊê4:œ ‡ÆÚ›G3àHÄ3 ;fd@ÒSÜ A˜—tÌËR¹(ÁHÁP
++éahU‘]’‡äÒ¸ÁûĞÕÓÓß{ˆ»îÜIf:Ï±çW'$nü=tMô
+©Ğ¦ÕXõz“Æä°óÄlAGEÇ 7Q‡Û´F+q Ft€è€^t; ©ÃaUÂ©!…
+5’\]ûL…¸ëÁ¯{êÏÿ"0ó$÷)]µrÏœ»oŞ€ºOí
+ßvÅ€1ìDÉOŒ‹ÑârÛÙº¨İfRèÍa ;WÑˆ†/Œ\•@ÕBƒVVªZ$ı§Ó§Ş}çtßßdn‡
+˜‡*øˆü²gºåŸÉ@Ì‚™à•OÉ/1=ò#òòãòÃh¹*‹AêG¸É©‹8ø´4³ÃœáÑkPúôéV+J¡U¨‹ZÙ4s:R2İz{ìÈ€Ö(È s|˜/eÀC´d!å, åoĞÂ:Zm’Zï%ÚXmùm¶ƒ¶	Ğ]Š›pQŸa¤–ÊK™£Gš#Q	Øe÷=³ºù‡ß—¼ÕÿÛ‡zà+øø?eã|§ÿ†ûÎÊåƒZjóïßViÂ/Aš80Ü(Mw‚7İ‹jŞ™n·X-é. 
+hÌĞHyõœŞ“ÔîU½Û9« ÂQÚ’!`{Ò/L…{XøGİÃú•ÆƒZÅIÔâ~ÛÿÖC=Ì¬ógî¼®¼C~I¾	ÒîzşGŸú.3Oæ’ˆ<şÂ¯äôÿÅ[ÂÌƒí÷^×ÿÊŠŒÜ‚ñíYä¿|•Š]º\?±äZ
+Æûuö±cùº(ŒµÙ½èÚ¹3Ğ[ GàHœ¡@,PÃY:a…1Ã™á¶¡èUCc—b'BY‡İ¯¡nNî­3CÙO×Şö½ik¾uÃ·ÖL;óÖÃ/Î5İ}ãw§­ÙqÃ5Ó>í]ÿîRhyº úöoU¯š™?~Òå;Vv?“'ÿuÿœ±™—OW0eùõ±Ÿ¿•¤²Ÿ<ü2Î—¦JÇ­ŒÑ±§‘èĞYÓé0ˆ§†„µÒWÄ:Ã	f'ô:á%'Üî„N¨sŠ´üÊ3NxÃ	İôY›:!@¨åq'<DµÒf’
+iâ„éÓ.Z^HK¦ĞqÔf·Óé³3´<Cm Ò6ghGGè0]ô)‚Vã"&cDprS²j¨Mê:E5-I6D•Œ|ÊRVwÛ>òf„)o…ûWzgqTxı¿¹jÂ[È`ßµ¿	Sä_¼©5œ»RyÃ£ÌAê¶¨mÙ+ÅlF·Æ¨ñdXy’nN¯‹2fVïÀ9°q(ëP“Pœ£2À‡2`ìË€Ğ™,2 kŸÍ ´6ÌÑ¤­iË€HÂÜÔ]@„¤ÂL˜ Tµ©ên;G•$^b	AäRî&EËÿ>/ÿKşwãî5G^WuøùÿqæÇÙbš~OŞûÌS
+®?óÊ‘‰üNºÕÈp¬!ç¨‹ÍÆ4†×¢™´¬µÕ	à3`‡ ˜!€Y€> .@]È"L9BóêÚV„–
+°G€.DÎĞ•¯£É:jy[JM‘ö2Òµ»WPÁM¡ª}+Z%_å–ğñ½ı§Âı~—ñB3|b\’ñÕ?ùtJŒlö=ô(¨'÷*rGZ¥J¢Õ¢Â2§ëÒĞOĞËYÒ^dİ*.‘$£÷R!SY<’”¤TøW%«”wbÉ¥æ¤š‚olÕ[ıw½%ù.Sz®ƒÃ¡½Œ K4x~9©ÀŞs¥r§<ëƒØG~¹LÊã5@8–a8«Õicl,upF½:ˆë [1DtÉ¸V°¨`$!ÃÒ#)=zÖÊË7ñÓÎW³cÎÿQõªQob_Fó‘M6H3,ºìlN4=››“•–µ(êvX,™‘¨Ù°0FÖb!º4§–‹DµâˆD‰Ğ•u¹ å&VnŒ¢¾·–FÑ#LbQ![.ê`Kñt˜t9å½d"hMC+/UáÍûîØ,Ë¶öƒÿ¸¬ûİ³ç4,Éšô0ëo¬»½bMûò·¾İƒ'U;¸W]3“åöÖ¯(ØüzHösüªñ€›î‡¥kõ»ÑÏñ‘.i‘U«õ—Ïådè#Ñ§£&;»(jG™Q^ùJè
+ 	@Ù èÀ‘ Ä°‡>ˆ@¢%jZÀ0§`ÕÊ•I¨JmÆ>Z-]5PøÄb×ª‹×ŒbŠ¹ëÆ)5›w]Ûë-P i¸çÈë~ëò7À™Ã‡Æ~—ğ'n¼;_OÜ³à¯÷ËÿÉ	¨ïŠÇì/Ğ“‹IS-¼ÁÉ;]n95ê§µ/Š²Ntæ¦£3WHı9ÁgÜp”¾è¢o'pCòbPƒ¥p|ªÏ—m‚h²¥èÑ 2¥ì‚	=ËäÒ¿¾sSwiŞ’Nùì~tçú²QcàïÈ_=Z 7{:¨ÌÇ„µçÃFçc¡3GàÀ&D¢6‡:Zd:­àÁŒkQ”qâ„ÌPÚRª“ä$\|6ÚS1 ÓàÊ!TTl4
+2èÅºr¦Ñù@–ŠQcş°é»òw­oÕ<ò—r kç¦eÑvù|Õ2øó¿\ÁÎºó¿zÖ“¯¿ø|.Óg¡rA«p>$“ì––y İIÃìğù=±ó<(LÑjuFĞŸ5ò‹¢Fç‘äB¯ºîÛF_ŠDèRğô}=RèÑ‚ÎĞzXiÕÖ­‡V±’‘ªZíê~ÎcV2‘¢Åè‹s€›¶cíÄ}……\şŞoÿ´Èßmn…;WÀ;Ö]÷F¬†IñÿÅçrÓbxàÀş§è»8eèqşaâ…‰ÒŸ¬N'ëõºliœ/Óéõx#QƒØmöH”µ™µ¦HÔ ¯8œõÁó>ØéƒN4ø Ï—(¿ò¤ùàUòÁ>ZÏMió#Z¾œ¶±Óòß&Ë±¯T$Ë'ÿv´ß{R†*öÁ(ZU.sÆ½>8J×sºè’äÑ‚â4+Ğzœ‡»3#BæaNxĞ]É÷
+¶PI©êœ:TçÔaGHµ)~øáGîš_>!?«pFñW_ıVænek'ä–íµ½~£í¾jÎÌÏ¢}¨•«Øw8/É%ÅD‚¥q.»&cºoNrB¼×—a×Ï,gK"QW^^ïÍ	ql›&ZÄ)‘¨(XŠ"QKæ¡rè.‡}åĞUåĞP5åPQÅå0ªìåÀ•Co9+‡#å€•÷ÓÊ;‡WVk’r8['iåW‡Wn¸ Ï²Ôªû“•RÇæ.¨08¤DëˆåÀtØ3åR–åQ
+eœ¢´‡¢ÔV±r(¤•‡»)u_³aÕÿê~‡ÙCá+PÍİğE«¤a¦/×´(ŠAõÕ¥ú–¦t<””&ŞÎ¸J]Z'‹ö"¨XCj0”@F^œlÓÏŸY\5ƒ­Î{önşèûG~]+[ğàƒ¯<—İ8ºuÖ˜ªÙò¾±%×v=ö´üÔ†å«š[VÇ˜ë~Ô|½Å¿³³å¥[6”¬­´­(yrÎ;÷0§µæí™{~}™4ªµğò¹×2›·ï¸aSûÎW)2n'„=…:ÛG“®&v»'İdÒ{ôş€/#õ;f\´6.‡axŞ²8ÊİIÛ)¨æ´—šĞ6ª¨S5y€>V­k[ÒÀMZİî”òTú˜MCš~pÉ'Õòª4×N‡pÂï@w­8”¥MY=©ÒVÿtÆ¶kÛå+·?ºêúrÃÖÛ ˆı¢yü˜©ß¹©ÿnO~¾‡YÕãë·))qç£ÏCİg¥k(ò=©‰‹ÅådõK”÷aË:$‡5E›f1[Pñ;ì.à\Èé.Øã¦Í1D\ ¹àˆâ.è¦YÑ‚=Z8CK°jjÍ•,DÔQ*†SÃ^¶¥2\‚³Ø!¤¯‘òÇIÒ¸|)íû²§ûÈã>TóÒ¹É
+¬èQöøA<œ=yXjãizM$ª'ÊnTìcxÕ ‡°ß û°Ó h0À(ØÀ_ZcQ6@Ì H8b€¸ºiV0 1ÀšÅz©ÕV(ºÃdr(D|Ñ¦¡×ª`ÕUUƒsÊœi<h›'À“Ò€Å¨ÉÌ’Ñ£Q‡ÙpÑ„ñ‘èóè`¦Å˜Ÿ—‰ÌyF£×ÛGõB.Š›½8Ê
+[Âpy&†aTœaĞ„á‹0œÃ±0¼†ıa¸;«Ã ‘0T„¡Ö³‡Có™dÅCaèƒ†búŸÃ{a8†8ícgÂ‰.Ô:B²ÚÑ0¼†…a­ve¦„AL1I ;±0Ô$Ç°Ó–'iË}aèÂá¥¼”ç^Úö$€‰Ó
+mtxÕ\«ûæ°~¤‚©Eë†UJqĞ’â›ß¤§ªNdc*Á.å¯ÅØÄh‡¤:g„XÏ= UnöÍ£âÌÕòÒÛº3*+g8,»åò[—.­½~·|ùÖ­`ccy“‹ËòÊå¿'½¶G—–ÎMœ™Ì.‰úú=ƒA}îd†?#e’#Òvb³¹F£Ö­õù3Qfšm˜qº#Ñ4§CÙùÉ
+
+Ûì÷ÃI?¼êtÂ8?”afŸ:ıĞà‡?Tø¡Ø£üà¥ÑdR}A)e@wJy*EëşGšq¸^AÁŠù?™¬êÅEK—¡b\·iÙØ¸²AµX»¤.¡)yû£6Êş¨ç¤ë†öGE¢:AoqŠÉıQ“¨I/I¸!N#“=48iKn R›LyˆEhÑ`4C†·WÃµş]ùMìš\à½øÎ¬„ÎÔ&/ÚáäÎ¬·ß=ô­¯ß¼õº]ğl‘ÿñéùÿóO?®÷ÄÏ^Uãë <#\$HnùÍœÕêr§¹Ò²B.«-ƒİ›.F¢éNŸWë]å´‹ñk–BĞ‚²Âô†àÍÇB ¥¤g„†ÜÒ”À3ée¦¼¤I†İŠ³‰3êR§[‰9s>UŒ@uDï+AÇŒİ}Ù¡_üñ·›š4ûei+Ó°}ÇæÑuçÙ&O~é¨q_ıí3ù+gõ7»àÈóÁ~‹…$ìÄ=ˆ¯,’ò-Z-§ÆB_?šxËØ!=ÌZc†yi:º–(9aSÊjº‚D8¬ìû¢Ğ[ËŠÔÈ%”«„ÎƒŒ© ÁÜ“7¹è–¢ïËå(ÆVıÔ×§²¿7zıåInÜ\´‚$ß£3@ØF+ëÍA­=#Á36=Èº\şHÔëXÆœ¬³k,´…ØXˆŒq,<1êÆÂÂ±¤õ7¬7«V6·$ìBB–Àxf˜güãò³Ìş¸ê‡…ùæ^õó{£+Š~¸gíıcKÚ-¿`ï2œWİm{|Ö¾ë+İVìV¬©ºööÀë
+"e2ŠÆÏºœâcG|ò¹ëPÂfK¹i&“ÖÆ².7g4 aõZƒ}6Ë¢(q>D¥i†
+Ü‰åÿÔ×J	S
+óÈì–PÉ?” „†Á&Â‚Xİ5ÛgüñS
+'/	í´·¯eöæç¾õVMÿ™åÂL·ºáE™?Îö <wIuÄšÎqz«ŞåæmN’ÕiæYMœF=zŠn*­G’Â[Ö›"Ï„‚<(÷ñ¤<«%¢RÅ6UÑ±xï+s£Dõ‰?Wñ¸=JÄeİ×®ÿ„·ÊŸêf?7ãÌUàcO€éóäŸ¿Ï“?/·ìLUútÏ(§|]k‚Vi@ËèMŒÉ,˜ôZ†c0´åÌZ¤ë8;h F€
+Š%€] N€³œà˜ ¯
+pH€ıì`§ ßP¿÷§~ÙÿËº/V_]ÕhıWiŸ]:r‡è±jĞGn=úÚMà_·Wi(‚
+‡W­¼Èš9¶ºÊäÏ‘·Çà™»À
+š»`Å2;»Mùp +s«òá Î•ãá/q®2á„âçÙÜF·ßÃX!³|n›ÅhBAq˜ÌD»(Ê’L4ÂM~¸M®>§fú˜^óÃ3~¸…šhu1¦ÜEÔD£×ø¡ù?¼í‡ŸûáI? u¿Ó;ií&jĞ«hí,?X©A?ë‡Ó´>z ‡üğh²~»VûaqÒÈñƒ3YCÃûQ_…fÒ´ö 4û’½KW¤Â3ŠÂ£¬+Iî*TÚ—ì½âªö~–V`T·cĞYè³èƒáNáÈOş×çÿë#nå“ ”·)Ô>„S¶Úg%´ît(öõ	˜˜_.˜W”×^V*ßƒCûä/öÂªÕò3cr•õ·1×Ô-÷°m”Z™½
+ÿœ_şÈ9êŞ¶ÚùùÅDÙp;‰l¦)-•†ˆÛ­ˆL.+Å¢_Gsò›cbÈêHÃèY1GÌ1rFû¯¢F—ù«(ÇX"@$3—7\[~äd+¶
+qÊ§\(kSj·rá¢QÖ’bfT(‹c á a_„`ªo­¦öy˜öÜó =û´üÒ‹ÏÉGW=GñÀãòG=&÷>ÂlåøŞè¸—›`[¼eo¤ïãœÀ]Ë<ø3˜ùÌaùåŸ=+¿òÂa{Lşğ‘G°áÈÚéşßzùÍcşç[Â¿ ÿ`êÖ_æ¢¬U0.¦”¯"n2]ò»ÒÁ­µÍ“¡u	F£ èOF…¸NEáøğÍİ#wvCPİÙx@İ‚L©œ¾±ayîÎi%Ò‘w/¿ú!¸qÅ–oºfÑíÁÕ=ŞÖ†ú{Z¾£üÒÁ@r?¢U£¼EøêÑ6=ÂÏ'cÉåRşh›+;Û`5&¢!yãFÛ¬6k]Ôlk³±¬¬ŒºhÇê¢å‹‚pÒ“²¦lL M¿‚²–)Æ…¶Y:§@Ù¢#·¨+»ÙGÈñ§3”ç…v—Şuû®;n¿ıªí-ÛK·‹ÁòÇöı×ñı»r 6<ù†²…Ú)ŞñØÎ[´ºÅzÍ-Û¾İ´+;×<|ıÇHÊ·w^r“äÕ{<LšÓia,™ô[°C¾³>NùŒ¡_€+_ßÑ/ÀD_Ä×åãL¬ÙŞ%Ô¯ğÒyÖã´=–©âÙ?ÄSd-<A(ù>ÉùY”¤~úyãéa¶*o6G|¤w¾”ışè¡¯õØ·Ï×•(/s•¹T÷	á\&ó
+Î˜‡d^Ù3‚ù0ëMh£ÿÉÏ#~²PÊKwf²&ƒ!“ÍˆéÆXÔ˜>5}^:k`ÓÓ‰Ãã±ÔE=ÑÕE•O?T3|¦S$Rñ’3lµK‚i Î­mb˜î|aÊÿõ¶ffvÉO·Ÿş7×ÿSaxï“Ø³UşrÍ™7¡.“ï´Ï€)¿3Æƒx)Èû	d‡å¸ü}ùEùÄ%ñ>q© ñCó¯òÏaŒ™K¦JYÖPˆè=Ä3zŒ7=V§c«Sˆéöèºu¬Y:R°re’cS›`ˆ‚U6±ZŒ–Ãj Eõ…”C@®-­ûG+¦‹Ø¢ú=õ×]7Ù õ´{[®–k˜¸é|¹³‹)Ì|Òfsø=£EN£0÷®·W_ùŸÈøL‰}äØ«ªŞDÉc¯CûkCè³ÉFI2fõzFğef2Œ“KrÁË}^ŸİA_¦oo…o½7²>áyÄgñ2“ÌH” wEn°¤)P?)Ü·¢Èc8u×ŠCÙ’«	åRÁÌOBDó {ûv¸óøO74ì¸ùõÓæ}Û®»oİº«6´nkRC‡›cÍ.©©i÷5‘Ú†ºEò>x![´$÷y°6ÄÏLfI¹ƒç€À*n…‰G€‰@DÂê9b24:†¾Aß[>orT êşÅÁà†µ•æµÖ>|Ÿ<kûvæS¦ûQÛùOR×BäNö$oÁèr•Tì°XxkšÉ¦çM¼yDô0–7™¬iV%Ğ2m\ËY-gK$
+¼ÌDıºVİy‘X&JÑÈê> ›*ÈlˆâU:ÑZÊ-!óæıö;-3¯èßxÅLË¾E›„xâLúvz¾W§Ãmr'üÜv<tòü'¬í=y­ªŸïÇÏ«Z|‰2½qÉ%{¤ˆèõfdF£Íudµö¬¬ô\mF.Ë2>“3ZÓ5æÈÖ<ôl†Ãf2jõÚH4Hìé"x5:Æ%èÍ¹Y™<ƒ“`dpM‰n„O¾½W¿id«kè»	ÊFÉ=P¹hˆJU‰¤nS_ñcè‚„†c¶tÉ½Ìƒ9r#ÕÂ¦¥PY›j¡¨Q†9ó>{»jäç—BG“œ›ïb´às)ß¹®†neVå<èÍÏwÉ'úÿãÊ‡wšä?(Å”Ï&cœw’Æ­(CIÛ¥S>3–Ú®H4Ó6Î¶Â¶Şv­·Ùø±~ğ ™A÷Ì ñ£5‹D³½7,ŠòÎTë«î©Utİ×Ø4e$·Ä™˜’pòDŠyÖ2Á¥åØœïV\wëwÚ–]uõåÑucj}£JïhıYOlœ6mš/ÿ×XßTïŠ¦yÑ%+/_•á¸ù/mß^ÔêKî™rÓo£×H5N§Wk³™¼¦L_¡OòÅ|,ëuÚˆ¼Æ$˜"Qà0Û1gO×)  3f’jœ–J5[P·r¸²}ÂûÃÛá®v8¬üUV¼äjå¯²ì‘ïé?ïwx(kÓU¯©ò¨˜’@~¦ğóÛ¬9ì_QìµÓïuÄ)ŠWƒTlOOwjF“WAPEøPa81­¼)uhìécñ8ŒZ+}
+V#¿ÅNÁHÕy©ˆ%"%ua' ŠX×j˜·Y>µ+ä[.—åmCØ²à§ıŸ"kzà®æ$Òµö÷ˆ‡ŸD¤<Çe˜Ó2Ò¢YTDĞé$‹¢N§²!3Mwè9‰jPÉhL
+×¯Â\Z41á©'&"Ä2ôuX(¶öqsóÆ^Ïœ¥³1—?cEE°Ô¤Éh¼—ŸES¤šÖ&ÿUşàF‡ñ%†Œä-×‹p»ITŞ¢Ş­÷d2€d€‘uÛLzƒ>å§ÅàĞQ²[Í<K)ÚkM!ıE¸)uË0$÷ä>ÜóÁv(Gàw´È‡&Ê/¬’ßèPèİóÃAFúäüëla¿“;UZ%)UˆO@y`M¬•·Q“©™§Y¡Y¯A‹©ÑŒ×i²	6*“Š”}h	Û9‚‹†Ø'xÁï*|³\ÈûaÅĞ,À&ùv•mP.ëÀ¨ç“T9·‘ji´ÉfĞØ4vqBâe3©vÒ¢s¨0éx1QøBöz°ì?/ 3É$ªUíPb}á[2ïš¯¢ğúQ~ë)¼s%«ÖF+«ÂË¤³`µè•zcµÕ¦1ÙP/ÙÌª-Ò;†omÌKšUWb¿Xª±W79²õŠ½Ï¹QuGvmk^)Û#Ÿ´ù6Û£`TàK¬i |+¨5WÇäw#]Ç“2r•4³8S£ë1B9Ö‚54yŠ8¥p
+cé¬×ƒ.#™ïÈDE¿Ë!$œoñØÑ¥¤4L,AQT4ôÛ	îO.)7˜Š½T£6Dr!¹¤¸tpOM®¢a-ÉN ¨Ûj²@P–ši¤Äîõk®•×måV5Ê¯<ùãª|8Ùem{~ğìùcÏÍŸ)UaÃÏÏ—<‹³VGí–êª/”Uç­©ª„?Ÿ]ÎÓgİùòJÿşäïòğgyû(æ»Ü7ú&át^¿½tcU>”;¹œW¹Bš`uèG†MN—è*tE\,±Çíè+ÙÕÈ•o¶0Ô	Õ'ÑT†¤òC^Óğ8hPœĞuRÎ¤uZfÖ«şò&:G!§‰Â@˜ß¢:w•TDÜ¼Åbt¢•çY»8jvVÏ:&º˜eBŸ\T¯.UòÕÅ…”/}G.Œ:+£ƒr¤îGP‹ |ş¬Æ“‚¿áöÉ›¶)fôôH~”"øÓJÆì¼f&mFHùÁJªÇVJaKZšGÏX=ŒGÕc† œÕo’Ä…Æz…¾fĞİGX‡}1BøUr!¥‡XH¥7®Vşn¿€äƒ¤O¬ñ†äËùÿ Ü>²NššáCÈÂí€‘ g6g2ë2Y›ù¿€Ê,©6ğ¿AÙæB4.Ê<)L$ÂãJŒ0
+yèd"[#ÙÌÌt—V›ne}~=å'o²ul+‹F„eVeÀ£OG…FÕ£¨4`TÄ†” ÑJ‰‘S>G€U§0¤°]ù€„ïha–n_óî¯–·oßZ’WÊğ{¶n¹cÛƒäÑ-7Üu­¢èİ`<¿y½mÆ‘|!â #ºKušÀ²NÑ¨Ó9³E§˜“‹íN4ˆÊöÆ…Få#>ÄÇh´ëíºH4dw2\ôÇm2õ#â` 9ò›„óŸ„İ6±Ü>E\àÇ
+&ˆE¯e;šŸ¤¼DTTØ)Xâ¬UÉ2OŠŸØœÀq…4QAœB†×ìE'åkQSğ¶;TÜÔ.øfn„‘ÿ&„.Dâk@Wd¤ídc/Y+MÓy‘ar(.ŠË#¯ÍCû´ğÊÏ [å²¸E-èÈäi¯Ñ²¬Y‹®»Ö`@/Ñ ¡Pd¤¢JÎ]{±•ßZI£ûei`R|îÔ^³m]õèÒî­ÿõÎ¹¿×|[ŒİøÀƒZy#c:ôTÁ£ 	œıìŸr^æTïO¥r1ğ1ßƒğ+µI’lZ­hçycF1’œ\—/u	6Ô£F[¦m­›Íœ¦şj’yğı%RŞeíøCê:µ—Eƒ¯•sƒCÁ¾"îtE&õ-3ß#W¿ş¶N–6¢’Ï¤ıéÍïœÿögÕÛR5¼ÿO'RŞ@3Dƒ|uò•ç¤Q*±s-§Mg3­Öt=›Îú}œİkG|¼ ã½^AŸÎZ«²­Û¡GÖÒl5´ğ>ÌŒ—¤"Ã`Ù6J„10äÑÛ(RSào'}ØĞ
+ß{¶o—W_sçMÛZßİœï‚®12ˆt›µ<újr€7Ys”u‹–pô·`?eMÏlÏÎ+¡ß|s&F@má”Ò€g8–y.ÊşLa.ü­Îtî$#45Ñß@f<ôWeëÌSÿEêïØşªâèï•ûñkÚ¿uîÑş½i“µïÒ¹e†~;Y”+ÉiŸ{ô«Ó&üfÓ”¡¶ú%™Â<>pŠ#ÄÊ<®ì½øÏ–áUN†~ºyæçáı&ûÁöğ:„ı5\¼Ækëı”‘‡ñZGë\Ÿúûµ;9™‚Ww¯eÍôÂCy¦õaİ_Ò«&YOié[ğy6–çáåJéßuÁoÈ¾Œ¶3™ŞMª9õ®à2ï…&˜®ÅËpç¥à1é—‡å	Üƒ	:a}¤ŸÛ±ÌË¥ÂLˆçüsÚvRûßÕašèJì¥ãÒqé¸t\:.—KÇ¥ãÒqé¸t\:¾áPâÆbL†Ô+ñej™s¦Ä“_Ÿ~ãXÕdÓ°˜ÓJbì/I6[M²9+-‹ğ7|É!“9¥/ãYVÆøXÀxS)SbNõTâUvñ+ñ%_@æ*±<}¦!ÍR..DFñ1ìãQ¼ZI%ÿÅşDYsQÇã.±À¥ãÒqé¸t\:.ÿŸÓ[-ÙELõ°sÓCÏ^v2»‚İÆ¾ÆqÜj<{xçà¹ÿ‚ÿB3V=µŒ6®ctµºõ±¡3-3mWÚû†CÜ7foNŸ“ş¢©‚ûÏ”Ó1ÿ\p»,ÄòªõsÛ·lŸ+§½Öq­3Íù—Ï×nÎ½Å3O93Ú¾éô2œs.—ÎKç¥óÒyéüÿÜ¹xğ|1³0qN¢§”Yıµç£ôü‰Ïè»Ö÷‚?ÃŸå²ß|'ğ¹¸@<4ÁUÁ¦àÆà3Á³g-Ëê	CÍ¡ß*õğ¨¯²—eÿ>g<å—ÎKç¥óÒyé¼t^:ÿ/:•sÊ~½^XLjÈ­DC"å»	æö5ÂÒ½{~Ø8¸‡ïrò“DZùãÜDš!Z¨N¤Yâ…›ië¼–Hó$ş™Hkˆ™	&ÒZ²Mö£#vöw‰´˜ØD:6j>N¤$SwW"m$ãõB"NJô?J¤M$#Í¥@Ï)ÿC{…JI+ÿ×ŸH3Ä“i–L„H"Íaı‰4O2à‰´†øH¤µä,3!‘Ö‘ÑìÃ‰´d²N¤Ó˜÷9S"m “tËi#Y¡{2‘N'ëô3i)Öÿ™T²¯N¼¶‘FÒ@D¼ê1_©5¤•´‘«I;­ÕŒ¥"¥cğ^D
+É¼D2kµâóõØ^$³0İ­”¿õ´ßV²‘Œ'iôÉ7÷V„©Å	(ªiëq˜ºÛ¯ÁHEËÚ–Î–mbC}g½¸¦µíêö–µÍâè5cÄ¢Â	…âìÖÖµëÅY­ím­íõ-­Ç§ÍY­H\Œ]T×w/Û¸û‡ ­ÆaSÉZÒ¢lİœ×²ºQíN\ÒØŞ‚%
+”kÉfÄ¹+‘Åk7¯¯ÇÄLÒ°6b´¹Hòñúo˜Ù±¦qcCc»˜/^8Öÿ ¼ËéÃÁÊEH¾	x•à£Æö¥fÑø	ãK.ŞùE»şF`Zp,‘²L'}¢ ¿’æJ,kÅ¾ibE¬×HÙ°Ÿ4Ò\íUé{)ÖXBkEhK…¸t´´VÍEF\ˆ#6aû5”%“5×Ğ¾ÖV{nÅtsbšÖád¶Sh»$n
+ã¥¸¥C¬;Ûë7Ô·_)¶6g&±½qmKGgc;¶l—_2^ŒÔw6nìë76ˆ5ƒ65µ¬i¤…kÛ;ë±rkg3rÀºÍí--k”Ñ:Æ_Œ£..aC<”Âı)§Pl¥Ã|Z]Éw¨M–t6niç×wv6v(•Ë±BG‚øêÄÖPRµb©2a[‘\
+qšiºNzíN‘è‰–«QÆÅoXL´­O0ÏF:Æ–6J›q	¦h¢;è¸q‘Â§2çğ±E:™õ”5TvÜ€O;iİ5X¾Ï«:mROkuBkm¥:°9ñÚ¯Hà}+eİVÊ\ƒY”‡¨¢2wSBÜDÚ¶Ó­‹$óé*˜4RH•T=Õ³«±Åz:¶
+[3eázÊ€	†ì¤t¤0²Ê¶"ÅBé½’2¯¢]4½µò¼‹ö¨R0U€”9YOáíHé{#…¶aG•ÚJ­õ‰‘TŒ×Síåàü4Q¾T)Ú@{Ëÿš7QÚt&Fm¥5à©Î¸Ê[­Øv3UèU®ï¼€rõ”¾­‰vmT/w&`Ù 
+qy}
+%ŠpMËÆÖqâÖæ–5ÍâÖú±¡±£eíF|¸újq¸Hˆø´…~ãÆÖ-(P[Ç¡€7µ7v4·l\+v(*1ÑZìl®ïT´Ã†ÆÎö–5õë×_jC¶ZikKg3¼¡±C\Ğ¸U\Üº¡~ãããUPP‰4¡R[6´µ·n¡0æw¬iolÜˆƒÕ7Ô¯nYßÒ‰½5×·×¯AÕ‚ú¥eMU¨1Ä¶úù•›Û[ÛÒ+fÏªˆ ªj§£uıY©½±±±AÁŞÒ¸áÀë[[¯TğijmG@:›óS ojİØ‰M[Åú†D©ÕºfóE¡¡’éLW¿¦½Ÿµ­¯ïÄ^6(Š«™Š|™Œ^²ƒr§‚ŸªÎÖ$”Ùø“`ÃÎÎ¶É[·n_ŸĞikP¥G 
+şçİ*|ÒF9:U_µSŞPúÜ€<óCw^İÖ˜à”öñÍÖ«ÖP6©67§(ê¤(-AK7Z¥¶„¨J°¾8¢Eí´İ¨íF„ğ(¼™*ye.—\6O\Ø†lR…s$&*Œ“~Âø	#É¥ª¡ÌwRÄ;¨§ÄZ‹Ï"dóÉ€LØÒÖÙ1¾£eıøÖöµ«æ‘ƒúÈÌÕĞH ša-±‘ ÄÈ¨#Ka&™Ş%|V÷Y˜WîãaéÂzÓ°|:æ§bù´êü;¯…xİ‡—Z£kà½ ‘ÏÇü8lñşz)¥3°T¹ÏÁ|5Şg'îUX^‰÷ÊDş2ÌãÄ@«ü0>ıûpÒSĞÛoôƒØ;ÎAät}¾çsægÆ8óÒfáguŸ=ñ[ø˜?ùDø$òIì“¶Oº?Ñ¤™?#ù;XNôN
+|8íøÒ¦½¿”GÌï:?Îvéû¬3 i;Òuäè‘Ş#gèº^Üó"ó³
+æ/0§>µã)6v Ì˜Èı±û™=€ùÀ°÷İ;>pïlà»wçzï>s7sxàÈSw§[ª^€…0LC.xŠ<1Óó-3şàU€×B¼Zñº/Œ°z ¯˜'MbëîÃŞ;óî¼æÎ[ïäÛnìºqÏl×{n`ØòÒ¦#2&Ğº1/°qöØ€'ì^ª³K58Œò!êe«³GWÅê¤@VZ¾¬0°lö˜€-l]Ê#ÂVT>_Á.d[ÙÛÙ—X­nqÄX„WoäL„‘"zc•ya`aÁBVùN¿qn{›Ó6§k{YÕ˜@õìIóìÀì‚ÙoÌşpög³5u³á!üWõDÕKU¬T5¦ Jªò«2«½KaÇR˜—
+aóRŒ”–B˜,-0˜³¹Î¼ÃÌšÉÂt9‡Ã°ç`Í’¼¼¹‡µ‹çÆu‘åq¸9½Dù+-Z×Ü'K—-¯=ğè»w“rßÜxÑ’ÚxÌoÀ„¤$º0!ø:Iy´££3—‡éÍø—ämÎÃÂUj)|Nò: íRmyJ5ø7Oy†J;ÀÖ«:ˆòGy˜§6RZw$º£Õ?4á^õÿ 9\Î
+endstream
+endobj
+48 0 obj
+<< /Type /FontDescriptor /FontName /MMKXLV+LiberationSerif /Flags 4 /FontBBox [ 0 -216 1000 694 ] /Ascent 694 /CapHeight 655 /Descent -216 /ItalicAngle 0 /StemV 86 /XHeight 459 /FontFile2 50 0 R /CIDSet 49 0 R >>
+endobj
+51 0 obj
+<< /Filter /FlateDecode /Length 775 >>        
+stream
+xÚ}•]kÛ0Fïı+´‹Bw‘Åñ+Éé(|X¶¶c)c·©­t†ÆsÑ?Y'é`t+´ôD²ŸçÈ‘|õáÛf4¯Ú'?’O©úîí©+ıhy·=$WW«¶<í}Óß{_ùê2zü¬¾um¹ñ½º^®Wë¦î?†Éë¦|9Uş2ëıIÿ\7¦9êúÑÿİİ}ùùõÇèkıä»m_·ÍÆwõn”=ÖıK˜üßy*ª÷U¼ÉßÃ'ŸÕäSš¦áƒ¢©–í~Ğ;&ãsE5¾”ŞÕMÕ{ª§¡u2ÉTU—ı™âßrÖi¸xózìı~İìÚäöV¿‡Ácß½ÆÎ“ñCW…&Í³º~¿b˜²9/~¨£Òd6S•ß…;‡õ¹ßî½îë*ŒÖıë?áÏ%¯¯²Èê–må‡mæ7Ï>¹KÎÔ­?³Ä7Õ_ã)W=íÀ0áòï¹•¿¶]¼Ñ"Ü(M³é,Òº´Œ4I¡4
+(ƒ$‘$…44”A9¤¡)d 4‡
+h)£‹Ğ%#A“‘ IÈ,$yš¼Œ<M^d!Ü5îB&Op×¸îwÁİà.t1tºº]]„.†.BCá©Š&İ®q·¸kò,yš<K&Ï’§É³äiò,yzåßË7DÓÅ»°J–U2¬’e•=-=«dY%Ã*å¬’¡uNkCëœÖ†Ö9­­sZZç´64Ëifi=‡rVidÓõäLS(‡n )´‚¢Ÿ¬RÈAÑOg)T@Ñ]
+ÆØRdĞ" …†2†,d ²­…Ö­…ÖÅºĞZB?Á¯ÀAÎŠÏOî‚»ÃOãçğcÿ‰Ãı'?öŸ8üØâğcÿ‰Ãı'?ŸÃOãçğÓø9ü4~?ŸÃ],?v±8üØÅ:Å]¬SŒL4ÊWÃÌl8Ö8KãÙ9»Ãûãí/O]Nøø’‰çøp‚×{ÚÃpUü/°Ë›t —üÙ%ä
+endstream
+endobj
+21 0 obj
+<< /Type /Font /Subtype /Type0 /Encoding /Identity-H /BaseFont /MMKXLV+LiberationSerif /DescendantFonts [ 52 0 R ] /ToUnicode 51 0 R >>
+endobj
+52 0 obj
+<< /Type /Font /Subtype /CIDFontType2 /CIDToGIDMap /Identity /BaseFont /MMKXLV+LiberationSerif /FontDescriptor 48 0 R /W 47 0 R /CIDSystemInfo << /Registry (Adobe) /Ordering (Identity) /Supplement 0 >> >>
+endobj
+53 0 obj
+[ 114 [ 500 ] ]
+endobj
+55 0 obj
+<< /Filter /FlateDecode /Length 12 >>         
+stream
+xÚc`@
+  / !
+endstream
+endobj
+56 0 obj
+<< /Subtype /CIDFontType0C /Filter /FlateDecode /Length 513 >>        
+stream
+xÚ}QİjAI¢ÁvšV± šŸO±E1»kJ¼¨x“†F[“6m¶"âÍ&;É.YvÃî,5}…ˆ›Qz£7ğ| ƒ^è;gÓKÑæÌğÍ9¾ï`”H Œq®T-×7ŞªjÌ´kN]»¦1CÚ§ßÒÜˆò€¿: YF<ƒy6Æsq~)1}Jâc’øı>ı“¤¤¾É „?/Føí|˜$×Ä+–!×£Æ²‚’1„Qåñ
+¾‡kx?ù¿ù#êz¦cCA^¿³^vz}×ìÖnÖ$I`Ú31œª!’Ã®Zf6dØÖZ]çĞëšy¨ËĞ`îµZGı.h¶uê¦fÏşá†ğiRC³Úà´A¥Á÷„=t\Çïy7ePÓƒCÇí‚¸]jQÍ£:ø¶°fP¸ĞP¡âØªf‹ÚIR0ëİUæwdÇí(mAñë”ã)‘Lªìî¨Ru«¼¹ÓØ”Ù36›K§L3-OşÇrş»¤;Mº¥S›™¬D¹q±nQ1Ã8‘Ÿ~J­~ä—±8q¾¾XQq2EST,F8)†(D“Iˆ²©(õ%~…¬ŠäP)J±pá×»‹üû²ÂËoC{ğêÃÙióy2»­Z
+9wLæd~<wòr¯‡#BÆóãÑ›`8
+‚Ñè8 ’úzËß
+endstream
+endobj
+54 0 obj
+<< /Type /FontDescriptor /FontName /ALCPBK+LatinModernMath-Regular /Flags 4 /FontBBox [ -1042 -3060 4082 3560 ] /Ascent 806 /CapHeight 683 /Descent -194 /ItalicAngle 0 /StemV 93 /XHeight 431 /FontFile3 56 0 R /CIDSet 55 0 R >>
+endobj
+57 0 obj
+<< /Filter /FlateDecode /Length 365 >>        
+stream
+xÚRM‹Â0½çWÌ=ÔÆîaAJÁÊú…Ê²×šŒ°IIÓƒÿ~'Ñ*,‹»…–Næ½™÷^ÛyYo£‘4{Œ^û6X›Æ
+Œ&‹¢bÎÔˆ¦Dí–ˆeÛ­‡°¶FlÑAw’Os­\À¹çFb‹ú4Æ£Òˆßİ~E£ùd=şˆæ…Sza$Z½(Ü)Úà±96â¼SîL¤á@ğaè'ÚZ=„AŸsNïZNLém×,¾I‡¸5sPZÚ›~Ø{7l€TÂİªğ%åçÉÛKí°ÌõÁ°4…˜6«ÚÙKğĞcñÊ’(¥Ğ}.• Û¦ªÎèegY´ò[%Bì3É%u•»üÎƒº»TI¨Wù‚ĞuU´…>"K)A:£+c¨å>¿²ö‡kI€öuĞvÄ©°~Î[Bs$ÙÎıDÕİ‡h¬%!Ï Ñ‹Sï‘W¦ò¬p‡oÕşL¾ZÍØ7é#íç
+endstream
+endobj
+20 0 obj
+<< /Type /Font /Subtype /Type0 /Encoding /Identity-H /BaseFont /ALCPBK+LatinModernMath-Regular /DescendantFonts [ 58 0 R ] /ToUnicode 57 0 R >>
+endobj
+58 0 obj
+<< /Type /Font /Subtype /CIDFontType0 /BaseFont /ALCPBK+LatinModernMath-Regular /FontDescriptor 54 0 R /W 53 0 R /CIDSystemInfo << /Registry (Adobe) /Ordering (Identity) /Supplement 0 >> >>
+endobj
+59 0 obj
+[ 11 [ 333 333 ] 15 [ 250 333 ] 20 [ 500 ] 36 [ 722.2 ] 38 [ 722.2 ] 40 [ 667 610.8 ] 48 [ 943.8 ] 50 [ 777.8 610.8 ] 53 [ 722.2 556.2 ] 56 [ 722.2 ] 68 [ 500 556.2 443.8 556.2 443.8 ] 79 [ 277.8 ] 81 [ 556.2 500 ] 84 [ 556.2 443.8 389.2 333 556.2 ] 92 [ 500 ] 116 [ 299.8 ] 973 [ 943.8 ] 978 [ 722.2 ] 993 [ 500 500 540 454.1 505.9 443.8 ] 1000 [ 401.9 576.2 576.2 576.2 561 681.2 576.2 500 576.2 556.2 443.8 491.2 ] 1013 [ 691.9 500 576.2 564 844.2 ] 1020 [ 780.8 528.8 432.1 764.2 541 ] ]
+endobj
+61 0 obj
+<< /Filter /FlateDecode /Length 34 >>         
+stream
+xÚkì`à:°­¿1¿ƒƒn€E¡îÿ÷ó MP˜
+endstream
+endobj
+62 0 obj
+<< /Filter /FlateDecode /Length 13339 >>      
+stream
+xÚí|	|åİğóŸÙ{³÷ÎŞÃÎfÙÈ	KÇJ–@B0H0ì’ƒDÈA@ñ€¶j5x`µÖV«h½EYíû
+´o[|«m=
+JÚ*‚G©Š™|ÿyv6bû½ïïı~ßïû}Ì03ÏóÌsüïã™!d+aI´ziÁ5óÏaË+xÅ›:İ™Í¿ŸÈ%D5­icŸ¿¢úBÔÍ„0jí^Óqeâi!º¶íY³îÒÖâû®xË)Bò§¶µ$š™pîB¢ãq¾imØ`8ª™‹õXßÖÑw‰ûPÆ;XßJˆY±®«)ñìÕ/.$¤æ*B4ŠÄ%İê"E!õ×b¡3ÑÑrckóZ¬?Dˆş©î–nçCS¦Ò'„]@XÅÌ¿%!ÊŸ)Ãu(õdwVÆ
+J†Ñ°j¥’aGˆn¨†\2„³ğ"“ç,K"}£\+–CX€_Æ	ì;ü½Sy´:1â•/‘èF¹XZW(Ì¸¢TQcıJ¶‹İÀ^Éö³×³÷°¯)mJ^ù²òoÊ/øß»cÜ]ã¾òs~Ş_æ_ä¿Èó/÷¯ô_áßãÁÿ{ÿ»ş“ş/ü¢`2…,¡P˜*Ì"Âla°Jè.®nö	§Ê€-àd²ùª@m`UàªÀŞÌd2U™¦Lk&—éÉôgNÌÌÉ¬È\Ùd‚æ` DBL(#dÙC®/4>”šŠ„Ö…¶†®
+]º>tKèĞÎĞ¡çBÿz!ôJèíĞñ¬HV4«4+Õ”Õšµ.«+·#wS¾óÁÀƒ×ŸRœaÎL;93ûÌœ3óÎT‹Á¡o††(½v°}ìfö*¤Àì/ØƒJòfåAå)ğ"R`‡Ÿø]~Á_á¯‘)ĞèßêÚÿ’ÿşCşÏü§‘V¤À$aŠ0c˜}Âa»°c˜™‹KË‘ÛGQÀ‚pg“)Ïl¦¾ƒ5ÃØÚzd˜¿½˜9L–¬v¤@<w=RÀùàµH8ÃŸ™ˆ™{¦\$
+úÕĞóCÏ=5´gèÉ¡'†v=:4}¨p(ç/ÂÀ‰ş6ğÁÀÑ#ï¼7ğîÀ;oüiào¼9ğŸo¼>ğÚÀ«¯üfà¥ìØ7ğÜÀ=·ühà†\>Ğ;0w ` s@pØ2rüoÇ?8¾ïøã÷ßtüÂãó—Ÿ}<r|ÆñiÇóç7øÕ‡_~¸âÃê£ÇVK«?VwlÉ±êc•›}¬øXá1ş˜î˜ú˜â~vôoG?<úşÑCGÿpô£¯ıõÑî£G×­>ºèèÂ£­x¯ş½ºwN<“XìzÇğ¾áÃ¯¿20ì7ìÓÔ:SÚñÿõ¡btÒÈ·h„‘KÌ¿˜#5’%
+´i*´+¢%:¢G{m@kd"fb!Vb#vÂqqñ¢5âÉ8âGL$ãIˆd‘l2L$“HÉ%y$ŸB2™L!a2•‘i¤˜L'3ÈL2‹DÈd6)!Q2‡”’¹d)#åd>© È…¤’,$‹H©&5d1YB–’ZRG–‘‹H=‰‘²œ¬ +É*ÒHâ$ğ_C~H®#ÛÈ-ävrù¹—ÜG ÷“ÉÃäQòÙI#»Èã$Iv“'ÉSdyšì%Ï#¿$ÿNWLzH3i!íêOÈ%äÒMÖj¦“äbMŒ\K~¦©%½šš•dÙ¤Y¨©ÖT±=š‹È:r9»œ<D#ß#M¤S³j5õšE¤ƒ\¡>IV“ï“«ÉOÀœú°úˆú/ê¿ª?PHÕÜAÀLµ¨™ şZ}FsXsD}‚\ª>®ş›ú4¹Š\O~@n ıä&²ÜLn$?&·!†·’;ÉÏÉäsæZæ.²ùss'ÙÌÜÍüœ¹½ÑÈŸ.ô"&ù>æ`w"× dèc©6r}ı?)š”HY!@^$_Ar9Ø_Í¤‹\Nú!<FôfÁB|wyßw’@¼;—ˆ 8Cíwy•=çòëÉóäÔØ5°í6”…R;”ã\·Â¯a!4ãÒÌçšŠ¹o7áu	Ş;Y¿˜“µü‰¬`g>@î<.Ãg$Ã<|V"„ÏÈT¢Ì}ìE(t(C—¢¼nO5)/øæ¢úçºÀ†ä2ä~úøè¬·]”.¨+Ø‹™§fğ¬ÜŒóŞLğ6By;çŠ£l1ÀD6„Vá\TšJLâ×Ì”¡“ìx´uC§ÒmC•CŸ³‰ÿM3v³¢G“¡ÅËÄfe2¼ÿy7:yC¬¾®vé’Å5ÕU‹V^¸ b~yÙ¼¹¥s¢%³/ˆÌš9czñ´¢É…ùy¹²³Bãƒ™¿Ën1›Œ½N«Q«”
+ù—+$!^–dC‚¥<,&*òr…2WÛ¼¼Ü²`y<)$„$>YÁŠ
+ÚL$…¸ÌÂGbTs<Å­gõŒ¦zF‡{‚Yˆˆ´DPH¾:/(ì…†ÅõX¾a^0&$OĞò"ZVdÑŠ+  PIĞ
+eÉòmıeq„vëusƒs[ty¹d·NE=–’‚İ»aÂl fBÙÌİÑ¤eÓ²Ds²fq}Ù<o ËË]4çÑWd.2©š›TÓ)…v	t²MØ»¿ÿú½f²:“ÑlN¬¨O²	ÛÏ–õ÷ÿ0iÉINÎKNÜü1oIæç•%s¤Y+—¯S9²$$•!†úÿNà‰Ç¶$äUÈüw"“ÌÜ$,©H‡·iİß_Êûãı‰½C[Ws°wFFw’›ÔÔã{‡ÛæM–_Kšãm03&£^¾¤2i[¼¼>É„Ê…¶¶à¿’``º7`îSó]¯	’‰ƒ$2lÛ%«±’Üº¸>UÈjï$ZK2qéÍşô®Nz³5ıfxx<ˆ¼­\ZßŸT„4ËâÛÉ­«Qº.–4'§½`¿Õ"Ì(ˆÑ¾Bµ ¹]H*³H8jô ”iH¿™VŒ§S^\ Ëbfqi²`Y\ş·±Í…HèŠœ” ÔÖ'£ó°MÈ+Û]X€#qdXû<ÊÌdA°;i–sW«¬}i="KÚç&1›“G%Ê¨^	eıñy)¤¹‚‹ëŸ%á¡#»§
+Ş'¥ 6Oêì˜‹R–UÖ_ßÜšôÇ½Í¨w­B½7ŒÆÃ±`}KL;¤ĞÄ#^*1*+µõ•Kƒ•‹ê§Ë€¤^HÓ)BegM¬÷¦¦ALjB¡ñ²1ìhÆ¡ÁÒŞ“ê/3œ¶J‚[êÁKÒ½ŒäD¡¬eÜOª™T)‰ÓÜŠôl*©ŠóÌ­ğbÔ‘—ËàkA^Gh$¢V¤_¡™Â”Ï¹´I¢¥Kz¡>ØŒÛ„d´¦^ÂM"¥²LJs™Wµcj£ˆ…d"|®HÄL–çxG79ŸÖ‡«g½^~-ôk‚•Kû¥Éƒò„!_$’G§[¼ÔH
+DÛ‹igyJ¡ûwG£’2·Í”&	.hî.­ĞŞhO®ğn–Ö²’J¨¬-ÍËEÓVº;×.Ş…k—6Ô?‹É°pmmı0sã¥±İãñ]ı³¦ú´•‘Z¥F©"Hi¦%XÑĞşŞg£„l¥o´Ö›ö¡mšt¦½LªÍœZ(‹.ÅØºi¯"õ&šî­À6Mªm+m£Çn"‘,ªSF5Qm4ƒ10Şİ 5=-Ïat¡òdÀ»G-¡Í{aënmÔ›ê±{DS^[7²t]Cı“©ƒ—Şq¡Ré@qqµ!³Ñ­”	Í’ \këÇ$e#dşƒ$g#›‚³UFRl)Mêƒ¥R{‰Ô^’jWIíjQp ßŠ¼¯I‚$Ëë¨’‚ç7Ş~ó	‰S14*ıæó½¡ˆ3T~sˆ¢¨O§×›¬Qgbı,£eYŒùÕU1&˜œ¬Ì!—ùÕÆU+§X <Å¶„'BfVvxV§‡ µÏ¼¬|C•¨¬L¨ŞP¾¬ˆoÿQk"Ñú£í4¿ñˆû"f'~²5Zí#ƒÕ©´*… g«Šq&«ÁdÀå¼šq51ÆÁ¸kb„1“ 0 ³ & ûÀ tÓj4 …X™:zzVá}=)	çWê–c!aén…3$¨-a	ğiá)ÎÎ3³<8¹@Q±%»
+fª-ğøéÚŸ¾°ïıƒ¯Sõl]W@óã+«ĞÊ²—/8şåiñŒ·tÉ«®ÒR—b§«Tœ
+³gq4OÃàšı;Fò^2-·Tú¥Ç¦ğÚİ¨• s{9›…Uªõïø1ñ°ñ7ñwó»x6*5æOòáÍ<ƒ/ø½Cû£¶ØŠŠ®T©]àÙRlßõ]0§Bà¥A[ùíü~^ÅÂ,á•ÒÀ'gD*èsò4úŒNœ˜_áçğ eV7kwØ«b6O†Rf§PéY/x«b0IT´'R/luÎ E@ş¯ÌÉÉY¹>G*¬\¿¾‡’Ü‚¤Gxäœ\h+
+pjgq¶ôĞ¦ˆœ­¦-øátûuO­‚èRñK˜Ô êÚï{g•¸¿rÅÏØµsæxÿ–{ÎNü­8›3Ç98„w3ÄáJãq!Ó†¹”…ø¢F…‚hµV›(½¤¤Db4ò˜Š§İêprùÀMµN+æŒÀÀÚp×ò—··~iyçTøä„øş{e=í_ÁâSŸ@Í—m=eïˆï§òíR\£†®1.jĞJ¥Õ†ñïÈ"i4gƒµh*“•]4¬(TªÒå]á©Ëÿãı¶¶ÃâÂò÷ ô×ù§òµÿwŸ8)îú*µ†Wü5<y˜¹çFLï»Uü<ffZ®1ÛÌw,7“I‚srFá²«ÔE³«¬ì¬¢©’(Ã_.i˜<.oaCY]÷Åwşqê
+ÛìÊL‡àP;g^‡´V%lc™¸ÕV¡ò\¤Ù%ÍHq«’±Ã¶Ç§°İ‡r|›²#şâ¨OM”Ê½J«!j³ƒZ­U%«ì‹±."«X¸ …#l!Š`¦ôJ]
+3ıuĞø—Ø|c§kÙ2ûùÂº÷Ñ&Ø1³Ú‹k˜×E—¬˜XŒf“I¡0«Y»Í`´ã1«Åf¥Bab hŒéÀš´Ãv;lµC¢vì`¶Ã;´ÃÚŞm‡B»lÖ§Ñ=£@*‡X§ÄIëŒS$£&Q"$Ù,Ÿ°À`§ØÖ‡ Şm|ô­ƒƒ—Á÷Áxœñyñ	ËÅûÁ]H»æ¡•9Ê…(*+¢ÅfV§Õ:]¬ËÇ«±e:Ğ©8á'N(sKœ…NÆ tbkŒêe7<P3&ˆTmDè•i+&KR ´Sœ¶`vV0“±˜­hŠK Ìªl¸K¼Ú!ñ×¯U¾«vıåGş°şáBa¹ªAD:µÂP-sÅçÕ Šâ;‘‰ï‰;ƒ“S²$DqByâp}t©Ë­V-s†İ`V¹¼ÏhË°Åc–¼D!ÃœÁhU
+·×kÇ¼ĞóZúxL­P01{+}<Ôòå)äAğ“°Z™Â‘j©`á* áÎ(£R’¡¶ Â9`	‡±°„	é@pçNÅÆåB÷›¡Ñ‹ùÅ{©™±ÜvFbÓFÏñÑ·¢ıV±ùöÁ3æ/Åş4ßC<]pAôV •İétdèõëöØQ0ã1g£µËÊäYS«ÙÊh•V«V¡µÄc¦0±Z­º1¦eA¥P!²ÖØêjxÀä!œôÀ.lñ@ÜQœòÀì÷ÀMèò@#í_BûÏLxÙNÇÔx Ğf:×aì£¯ÓNÒFìŸ¤ıqÆn:Wèb+GYzÒÇªs¾!Ã^ï?PğHš3çd[Ë°EäÃ0{İáÁùwïT¬Z%L>:ç~˜/±†‰ˆ¼i®üä„Z=øî#bdgŠê%”ã¢ -¢Æ“Á²£ÓiÕXİb0³Â WY´zmcŒÉ0ºz–µ:YJƒ«²æxÀë½Îxà#¼ëßyà—”lwS
+1%”=fJ·}éÖ-£˜á§´14j)İ{×¨ŞÕ”)3“éÆš4ŸÏIŞUcøÑ¸~ä)q¦M”S&ó$ú¨à…Ú*j^ÁQ$×:Y¹Êö‹–="jc‚-ğCÆ³sç`ËEÇ™¤IşÍlÏÏ™~Z×ÒøL²Yo¡ÍÒc„Võ•%ÃâtÙÙÆ˜İfDJ%.(pÕY2:¤BæK–Çj1c@Å`´–²Kä®çÿ}×®~—¸‡yíM\¼SÜ)>&şŒÙ!O‚f£Ò‰§Å_3;ÅûÑd=*Ş«$x$½|å@C\ätôa¥Ng"“ÃíÑªâ1ô÷«ƒ¹1feu&ƒ©1fø¿§xÃ*7Âñÿ¢¢É
+6:LEªN•Œštå£g°k6İV½tÛ•â}‡ËïŞÉTÑÁ&wl|ìú¯Åei>ï{E\‘¢¥òm¤¥ğdM´Øn2y8ƒÑ²™A¥2óÛMÄƒ†ÎãA»æFòR{fN4›ÂzĞ…~Êx*”c Æê( %Ù”®1ö@‚Y)¹Sí0FŒ~çà¥ù÷`Œ?ƒÖ›Å*±Ô—ßıÍ?û>3]ÌM£ğôñÈÑì]ÀL‡ëoÛ0øÇ­)ÿÔ1ô±Â‡ò:\­ÄÔÌgrpœ:h
+NœäUç¨â+ôE}IŸÂ PûBÖ²1¶` hÇ2T²Yİ±‹à°*ª'AÉ$(˜Ô'¡«•òÙõR\%=\9Úÿ¦‚¿°óA
+ÅòY‹9-Ô«8»Ã9AfaÔQŸ7é‘åàïØ°ó'm³?ıËC¯ÄòZ¯½ìªÎ>Ú j{O.ƒ;ş8¹ôã['Ì˜¿®y÷³9â½._5·1TÙu_—X—-H8‡‡N(oE>ºÉüèD'fõ×ÁZl–Æ˜ÊÆH"f°íğB·j¼õB¡7%‘)M—QŠš2­ÈB#t‹]ÆWlùm÷íÿ¸]üâ+ñsñÏ·3[vşbóC¿`9Ï‚o>ÿË—gN°JZ>qÏN”±Ò¡Ù?³0^a,Wãt¹2,êPˆ2ØŒì,§“X,¾ª˜ÅBtºàâ˜Z‡şµ*¦âfÄL²¡²&dÃÖlˆg–£Ù@ÒU,+j’lRø¤õFzŒNòd)Ü’àe!(X¦Î†(šÌ4Aƒv›ÚÈ¥ğ”b&«ÄUWFÅCËî}|ó¶Ú¶¬ÒŸÜØ_›¨ŒÎ«aˆßşÜUZQ”®‹·\ `¯{dê†cÎÑÉ*Vµ×ÕSßğ<(“æzÔ³îh¹Y­æ‰‹wó{µÕ1¯ÃÊqlMŒ33ªbFBü øÁì,ÌB«ñÃ~?$ı°Ãİ´•Õnlj{î¤–Z;š¾NÉÛÕ³!æ†˜3ËÛ²øèÊ¦øà–8|O7á'¯üÛ§ïŞ+ş|úìN‹ep²ù€Âïœ#>¸2È;ò÷ÏÄO¤%¤|èÛ€y»—Ìf:TFƒÁ«òúxµ:fĞ™½,ë^c'yx‡]<‡t)æŒ‚/„<ÈÄ|EÊIC„`fšlCŞİµg¾ZÿŸÛ®¿¿bRfé´Yñ¢+®í_=cü„Ï¾ºãĞ† ø·ûİöUnúÍNé¼é¼éì ryt‘Sm$>ŸMmË:lU1g1¡¤¿:–¡3+<51¢p ALğ1Â@r¡&ûƒÂ tÓj4…Á¶“0ÆéÉ81'Iï³. TGiŠ“EbshzdaşÁWŞ=ØÑ¥B²¯o¯YU_³¬ª¦¡¹h¼ÓxòË/Do`ó'®Ò¯_u•Â»¿|1‡y{1%OíëÙ_å)éV*1QWØãüE5Zkb6ëÇÌâ¨F%:é‡×ı°Ï»ü°Å]~Œ‚¡Äş‘0dØuö6išâà1Œ°K:R¶œÂÌ‰¦,<5à“}Š¶Âu«ê¯)ŞµtàĞï™õ5‡ıõ+\bşñ•¥ü¢@Î§ƒ§?kùşı×tLMÙè	ˆ„ù¤%­Ñ¹˜BêôUULC¤Ô±*ÆrI=ìĞÃv=lÕC¢zHµÄõà×Ã=ì§-7é¡DúQÙ\ÏYq*Í9‡SNi+g×ÑÚŠo »4o»JbŒ)j©,ß]£W«Õ©rò>«*æ1Yõ*'ç¬Šqœ–cMKb„5ça9v<Ìx“‡x¸Šf25˜Æ`*ƒ™Ì)ğä!N[ı<ì§Õ#yÜˆéêiÒ’E1[™‹§…S¦Ñ‘[=âNá‰y×wƒb•˜W;¿táÂebŞŠĞÁ6+Ä‘Ğe
+jWeÎ¡Å/sI–ªĞ>?¸ë‰“\­Ï VQ¹]ZSuLkf¹jTâñnøÀÍn˜ç†©nÀªİ
+7¢î†FÕ¿pÃ70İ°ßq7Dİ@Üp7-È¸6ê®?GÌhW¥uÇ¡œ*»L´]ìoşÓ›<tøñİ95‹",¬F½üìï_õéWŸ¾÷ğ½Çî{,¥µâBEœ}q¤(`œÊbÉ nwF Óïó¡Éõ™íš\‡#Ãb²H»‹$„L0gfÌ„šLØŸ	ÉLØ‘	İ´Í„ÂÌoİ‘|¨DNFo'RÀSŸâYÑÔâaìœÅa¸tåÚ¬:~^mëjæ{­ƒ'ûu«oyã7~¯âõMËaÿİœ…yÅòÛo¬Çş¸2^õ|úµ3‡êÊ,›`‹±[WÔLôz³J©T‚5+9‡CÚĞOZAÀ‡ÙQè¨qÄİ¤ãˆã”Ckbíˆµİ¤7Íèr8Q©A­0KBFHÚÖk\Ÿ#í‚HÙFZgÃ,@C-9•á{uİ£ó§MŸU²ã‚Ÿ¾¶y3lcşzI»øğ•Å¡ÁGÈì¡™PŞ&Şh¹F­æ|^¯‰9çç
+8– ÓkPnÒÄ ÉÅº„ª˜ÏefÑ7jX‡iìš[&A×$hœÕéĞlŒM¦aåD£¼ù8’RáÊ¶Ğğc)>ƒ7¸”ëIhÀ|t`ïÂg
+J³‚=³.ª[Òó¥Ïß¶æñRo/¨([vÍ6Ã¤Ÿß°¹*XP9³¸4'ïÎ­·óŸvò¡Yá¢yònA\ˆë=Šï¡?šõéŒF5ËÚœ.…Ag@åŠªu&;!–Å1|ŸvWGIQj3¥Å,*0æ‚êBĞÃÓ?¼å²›7ÜöÒKÓr‹»Ù¾¹—Y;'û­·ÚœSj®ã2q}ÿĞ€"ÂîDÍ¾+ºF§$&“]iw¹[99³J‹F×ŠÂ`Œš¤åËÏÒì«ÜĞç†ÔiÔàB7˜İpŠêx’ê7¾ğS]Çê7t»¡À=Ö®Ã°…Ï£„Ôª š5P){Læ š4ñ›U°…Z4Ø´B¼eI°8f™«tpZ3fŸ«ô›Ç©-bËÙ_J¢ï©5F56jÿ«À ~¢6²ã¬nT{«O¥1°ÀBUL¡Ó³¬	½¡ßC~8LåİÔQ¢—¬N;J|kòÃZìq’vv¨Ã]¿kŠT»ËòÃ?Äı*×m÷ÃVİÅÓ@ÇwÛA;Äé+2â·×9¾NcJÍ£öRÏQÎn!Xg Ô÷½©HáLvQØ‰¼™ÍÀkâµ¥ğçîC/vBxxC4¾¡rqm$‡ÏËšÎçÙ.TwÏà—ŒŸöoº~qËÛgW:ÇÏk¢<šÎ¸˜iÊrÌ+gEy·‘ñ¨íŒİëS»‹îƒ˜å}Üà>ƒCDGJR€#J!éq h6æUY©˜=õÕÆ&0ÓDfÑÆš‰3‹ŠBÙëk®¾!·éâNØÄ¸Ö/íkë®.-ó÷ğt6Ï[×~Q#Jï+¡×+$R]Ş£Åz­ËùÖçQßRƒõ=Êç0×
+‘¶h†Gë°jpvV6µºr*vd£ÕÍ²·foÏVìÏ†Fš²XW°:ærØùê˜Õnk·kwhY“´¤`åJ9”¤RV®—®ÌL'ÍÖiÅ³™â°‘Qã¿0s@€Qî±fù‹÷ÜÙ<[SÎÎİvàŠŞ°N½ø]ø…X!Ö2Ñ´»dJ¥•¤İêxú~0ßm™Ñ¹í~Ñ!Zàä(ÿÉ’"Œ‡¬¨GäR€¬ë½Z¯ÓÉŒÓZF-Ãfõ^‡×QËğú¼Lëõb¨Š)1uSšK„Á‹CÊ;¸émBZ»G(‰[8åD$.ª9gWlé4ÓESs ¨±ş|êàQwTüÕªuİ]«ÛÅ—VŞóèÒ”kéİğØã77]
+Öš:ñË ñàÏ¨¼MC„:	G½*=`P`¶ĞLKY£I¯¢±'7’Œ	FRÊÃní¨ÌéªßüÓÁÆF¶˜¹ä9Û 7*œBùp‹wÒï|fD¿::I¥ÕZ­J»ÅlÔJ‡SiÔ«bR–¤ã2Ğã:`ÀäDú¬–“ÚW§
+iy‡Ãé½úåÌâdƒl ¯b«X‚Ìë¬¦ñ
+sûuâÄëÚ-ë·Ÿ5{üìÚ9¥®AKl€fñNxÜ81È1‰6BåZÎ!P®+(Ü(×JôËY$-vM,´òZå„ì,›Õ†àúl¹6†µÙTy>ğúÀà½Â'®ê˜`Öe¨2ÇTÑñdºmÓ‘¨ã0½£~¸ÈA0²Wâ2Êòˆ6«ÔLÁªKü¥~ßı½ÎµO]xÑOï.rgVÜqÙ«/¯^7.»å–°¯&¸ô¢{Zvßîq\ñ™¿÷òÊA’æ»¢•~o½,ºÀÊ0nænïsÙôV¯5ÇÊZÍ9èRŸµ•¬Ş Çß`rPXìÆ‚SaV
+V«P0’@k$‰"#‡lY¹R¶¡©!l³ç%¡*‰pÃâƒÜƒ¢ÔÓÉ17×‰ëÄ”ì·ê °Şjl,uÁçbßš´H•ºD\¿N* /K%¾Q¼”ß·f±ÅàA˜"¾6Ì‘|–,`ıÙGrŠş£tÈÅş?¥tXÍWU&“TJ•sDÎ å´>Ş¡¯Ë‹újÒ³.g6hôšª˜MÏ¥·õRÆf¤Êc6õfÈŒ*¬M¹
+¥üylThˆşc'ü,mÍâIh^!š–¬Fû láKJÜ§Ï¸KJ¼ĞP!~2‚¼,—Šù¿ÔDsÍ¬Û¨ÕºÇñ¦qã-ëæ8²8Æ9´ÆÔªNÃRd®–Ì¬O£dè¹œ§O.,"û7Ö ËĞì¶ ĞÓİ»fáÄììÆF1ĞøÇ	u-Ì¶h¢ÓÅpC$™#éGâ 8x¼Ã¬·^HÉ2ŒğºHct²ô…ˆAúHa5hX·Çä‘>¯ë•.£ÕkÑéMNk
+jNE”ÉÃ#DOS|F
+ğ´ÑLËÖè~Û¨~æ²BñùâHá¾¯@××Õ‰Å+˜SƒS€¿r–>Ç”#p×Yú²2:ÙÈ0j“×ëP;|¼ªcFŸí¼Ñ¨ĞIò¡Cù°êL^£V¨«bnÅQ†:mñÇhFK†%`Åæ¸xP¢w#n„Bé.Õà1ñ±Q
+ñ+˜í¦~Ê–É9,Ú²%cp±‘HÔo“|¦š³§ÀÖ!6:“Í¨f¨Ñ–1çŒÉà¾êX…8¶lÄŒ …0É¿kA˜˜a{Û@ëå){‹~é-	F0DïRg@†•µsvŞä>à˜môqåÀË‚ƒ¸/8æ]^àà®â ‡›Å­åØ!©ş;î]½‰ƒf®cpÌxn*Ç˜éÀ¸79fÌ
+¹8Çø9 †¢æ`?wsç¶rL	‚T{;Ì±[9èâ¶pÌ~î w„c9)®Éty+ü\	6³8†UmÆê˜…al¦µ…@;âA-á´²ÑŸ‚¬ı©£q$hœ®O‰·ô}`´Ë¥ñ…}½n•÷§ƒ÷Şç©êÊ©dwŠG@Ïë3ÇÍ|d{ „TÜ2_\¨,UŞ€‘Y!™	íQ1K9Í,9úĞd§3¤dgED`ZÆGÀ&oF¾ˆ0/Eà¾Ès[®ŠÀ²ÈÆ35YPD ı¯x òtäßµJïj#P) "Ì8"Œ@mäªS/ÛŒµ=‘"oF”…‘š£ˆŒ03¤¶/"¬7RaŞ@_äÖÈ}ØI±V³(pE`c.‹ÜA×óFfES´ŒÊUÅ2½Ór&N÷L¯‰ñC€W#µy\ÎÍ×ä×ÄìÆ<Æ˜¤?\ŒjI3itÆ¶jTV!goßÊ*Ò–(<¼İ™ÚÓ°b-¹7Ë¨æ¬á_R±#ÛŸÊôª¦1ÑU­wßöøÃs›•	èdƒ%7ßşÄ}ãWU­âøöÑù“"Ó&Í[À»ª ã‚ùL.ûäóÓÀd=uØ=G|x·;ûô'Ÿ‰ƒKEé1IõØì_>böÛ_}ºüƒQßª{òo¯P÷Ø”}ïTlFİãÈüèx‹‘^ñ€Ãi·d(´*É.«LV0.Óa”Èû’4ñÒŸ¬²©˜ß¶h¢]òÍó£ŒY¯¹wØP`$&±Â4mÖ"„iY—Êf3¸~c—H;éŸÁqãÜ)uójM£-Wê“ğ·>ÊûO£e•ì–ï*..MNÛÙ'n¼z›Tf¦WÏqšá#×\Ù²Á¥öUµMòPıXkFÇq`fy_ËøV™ÇÃ4Æó€¼ÿ÷ñpİ"İÈC³ôjÏàK3İ@m;ÍÃ´Ûş)ç7ò·ñğ
+7ÇùÓ<ó&/ñğSşYù>Òîi3İRUğSùy<‹C·ñò¿ãY?šyÅtl;(íÇŞ‡²k¥Úñr×ßñ0»ÜÊïáziÅ7ùxv+	_Ãwó¬†5s6NŠõl¤:fã¼“.å+\
+‰ä2ÍÓTO+Qã¨ıç´5;_?F‰¨şÎåe&=*BôŞøÕ£T ÖÈâ3"F#AKù£Eş¨1Ë"k£`ËcV `äØì	' ™ ù¬àÕ8\˜ÅiQÎ3´>-zx­ÖÆ»LYJ›¢*6ŞF=¤üyWú}”äÓS4ğ…Gêc“œµáMŠò1Jc¢íEßüeÓò¦¸x´ïá—WÆ÷°hC¬>gâÃ.ßò”xk-sŸøZQOûšŞiiÜÆ8~†úù4/G·§°äŒ^ßİ>ˆûÀä+ğ1}û|°Õ¾js“o—éößWâc¶`/&İkÎv_ÒwĞwÄwÊ§Üââ‹úâ>¶Ğ·Õ·Ã·Ÿ6«º}©>
+“OÏêÙsQÏe’¨F©—NGÑŒšÛõ#""—Ò1é¿  sü—:j¯‘©Õ¾ƒVòwa¶€~×èŠ–Ì =£QÃ±>x1¨Ã˜Æ,BÏ9-ÎÅ1‹#C×©a¡fª13RûÕjV«TëõŠê˜Ş<æwgëGY9ÌsÎNèmi/Uòİr67œíŞƒ|Eã’‹J&UÜí›şúTõó/î»r“R|ƒqılgŞıà~ó—Óâ„ñ‹øû‘âóĞÇÊ×IšÛ£3	[€dxUªŠ³Ç€¸x|ÄÅã±8Üô—«“ÑfÁ¼ÚÂiÇWÇ´v\uŒ5|!½e6#ûÜ#°Ç„‚£¿K0ëo½qø·¿ùšöétôÊ|1¼çbï­¯>üìø»c£ØÃ;.ú!¢GıÑ8’ˆNeÔjİ8ôÅTMgQ~5Ïğh„xŞfP‹Í"É—ÁY3˜ñ2±(kò^Kê‡éoßgoµPkƒ‰¢bKm|§uÒ–Bh0wm»_|pÉ‹–¿ü#Pu\S{Ñ²ê(7FíĞÁ_^uİe²"²æÆÚôïP÷O¥0¬Ñù;ñ§ş–pŸ7qJzº¬uÓ™oÑÀ¨Dú-43ò÷«ê€XF.Òógøú°îÀÙ« Õœú‘¡7½Ä£Hÿ‘âwÌ#¤¯R2òç³^¬W™‘H¿aıïÊ—¥ß§Òg3}.#AÅ1ü®şêRïæt?D|:ärø¿²>Â_*Ñ‚½”ãs©ôüNzÌ¾µâ˜^RŒãªär-)fy2iÀºÿ¬ùíÿ'ÿì™i%ÓÉùãüqş8œ?ÎçóÇùãüqş8œ?şGtÎyVŞÚüßæœ„Ô(–"ö^2M‘AÜé¼“-&nÅØ–ºrW·²W®cÎIŸr¾Ê~"}÷BX®#ó¥\¾û§: íåÉÿŸL	¶Í"ÓØ$¬â±\+íà1<+Î:o„ıô<Íå3ú/ÎÌNÖˆç÷>•*<«”_(¿P­RıIõ'uÖwœi¬ššƒÚÂ1ç%xÖÅñüO}¾ş>ı+R§!ÿ¿xn<?ÏŸçÏóçùóÿ‰óÊáóšzŞh$ÆVã]ÆÏŒ_¿6­6½f:n.7ßeşÚRo‰[îµ<byÂºÂºÂÖfë¶=g7ÛH'WË}à¨pìuz¤/
+€%¤–l'Ò¯jÌ¤@úßÿ˜‹·üìƒÎáïËÈãrˆ²å2ƒS”ÿ¯™^Ø"—„ƒ—å²’à+¹¬"vf²\V“ÍlD.kˆı³\Ö£Â.—uĞ©¹¬'>Í#r9ƒäkCrÙ@Š´ûå²‘xtô¦m½“B%• ”ËÑÀt¹Ì’i0_.+È$¸C.+‰Ée™À¨å²š|Á”Ëe™À>#—µÄÇ–Ë:æ=EP.ëÉtM·\Î +4/Ëe¹X[+—dªö4™GÚÉ¼úğÚLZ0¶ğJ`=¥&ÒEºÉ¥¤‡öjÃVLÀÖ‰øœBÿWÑB,ÍÇ^]ø~È\,÷à(é óv‘N’OtôÍ?Ÿm
+––ÈPTĞÑ¹XZ€ã›p2¯}M{_ûæ–f¡9Ñ—šºº/íi_ÓÖ'Lhš(L)œ\(ÌïêZ³®E˜ÛÕÓİÕ“èkïêÌ×Í=»Ûa	NQ‘èËt6á¼ Õ¸ìh€²”¶´“VìĞ¾º%5°´¥§[J±Ó:)/íZ‡÷9¤AlÁqÍt”@òğú—óÎémjélnéò„o/ñ¯F#@œ=XHAµŒöí;‰8¯"|ÕÒÓ+uŸ’?9¿èÜk¬”w®•èBy©…Îj;.-P9ê£o$Òtà³‡¬Å¶.ŠÂws[À~-T6{ñM­5ÓY¥¹ë°ÇRÚ«†”HßGWë¤½jÏ±b5®ØŠã›¨œ¦{6Ñ¹%yOÍÜ…å6™‰“”½ØS—Æ­W’ÆQDoïB_O¢¹¥#Ñ³Vèj+aBOËšöŞ¾–llïêò—æ5‰¾–Î>!ÑÙ,Ô¬nmmoj¡M-=}	ìÜÕ×†òqñ†öŞæö&iµŞüsÉÛ¹ÕnDÂF©AÊIÛHé°ˆv—ê½©!KûZ6¶‹}}-½RçRìĞ+?ÅØZJª.l•¶	É%§–”éÍt:IÍ;å‘«Qñ…º° MÈÂÓI×Ø(c#É•…¢•Ş{éº¸†@áKkÅèµÊÌ”8vàÛ>Ú·	Û×áy©lè:z©µVË¦l5Œm2Æt^Tásİ.*\L*ˆ#TI	w«¬}Ûå.ŠEšy”‡&-R©” Æw5XG×NÁÖFE8A°EÈ>ŠAï(AN‰­@±f/£Â+™Ü™¦¡©^xÎS­@½Tã7Ê8§çî¤Ğ6ã˜¢¶Ôk¼R
+ãuÔ%¬æO+•ËE›élyßAóVJ›>yÕ.
+Q3)§d«Çn üH)}Jêû¾E¹¥o—<®ßHk¥`éH)qi¢•U¸¶½³«7WØÔÖŞÔ&lJô
+Í-½ík:ñåêK…±*!àÛ*}gg×FT¨-¹¨à­=-½mík„^j€S£…¾¶DŸd:ZúzÚ›ëÖ]Š^«£G­F7µ©½¯îhéªZ6	Kº:ä§@A#ÒŠ6ZhïèîéÚHaÌëmêiiéÄÅÍ‰ÕíëÚûp¶¶DO¢	MÚ—ö¦^j:Ğbİ‰Î¼²=]İ-éEótD Sf§·kİF\YêİÙÒÒ,­ˆ`olY‡ƒpáu]]k%|Z»zĞæ¾¶¼Q·vuöáĞ.!ÑÜŒˆ#µºš6tHL_¸DSO¾ë^—èÃY:$ÃÕFU¾›ÌÄ¨¯ ÅA:ó©â6gM²1Ë—…¤ öõuÏ,(Ø´iS~B¶iMhÒò¨‚ÿş´’œtS‰m¯z¨lHsv ÌüÓ¥û.ín‘%¥§7¿­¯c]Ê¦–M›Í£uZ•–¢§[H½R·l ÊeÑÎšA2{g»òÉÔ•£Bx$	Ş@¼ÄË¥
+Õİ(&åÈ#Aî+¤şäüÉg“+e†Ú±ŞGï¥J”O‰µßW#d‡É€BØŞİ×›ßÛ¾.¿«gMAu¹ôÿw“9mÄ-d^»ğb¡Ö¶ÅI4’:˜C.€(>£0v¯ƒ¹X—ùpÙŠı.ÀöÙX`û,ôï&¼àU‚×¼D‹÷TŸBìS€Ï¹‡õ\³ï@/©µ[¥ç…X¯Àç|ùYíeø,“ë°Oéïpüô~7(¢°v]Á gÀpôH‘ÿpøPİûá÷êÈ!„õPá¡šC[%)[÷ëğwıò÷Lõï¡äWàÿÕá_1Ò/ïïÜ¯3”×ì‹ïëŞÇ>?’Ÿì…‚gŸ¹é™]Ï~FÙõ˜öø÷0]{Àÿdõ“CO²ï,õ›Úò³ë!è~JóíÂí…·³İ·ÃOnóù~\òcÆû#¸ùêfÿ®áúj¿Ÿ\¿šÙ~5ø¯†í?€ïcKÛF0o60}ñ!oã¿îÂ«sşßvÕ©ÃlŠòK >Ø”.ß¿$ Ş8Õß(M¸
+¢«´†ò-+nZq÷
+vyC¿ HC¼ÙŞpªñ7€-l­S"æ
+œIú¬¶šíbob÷±jÍÒşœ¦«jKÕMUì¢ùAÿ…ó¿©¢zSy9bšïŸÏø*¼u0WgS9lªc ™&u¦!c25š¶˜X)!Ìv(a/lß]»4'§r¯zhIeR]³<	×&CK¥{tqCRum’Ô5,¯ßpcìên ¥|erÊÒúdœU&›±•
+[±`æw;Hi¬··/‡Ğ›“Ó—CğÊYÕKë½}°ÖGrrz{i¼°Ò×ØĞ‹í½øÄ2*4K/ôö¡³éƒÒ+]}Xß –¦Ã†U½XÂx‘Ô’9tZºZªêú_S[b:
+endstream
+endobj
+60 0 obj
+<< /Type /FontDescriptor /FontName /RKCEYG+LiberationSerif-Bold /Flags 4 /FontBBox [ 0 -216 1000 694 ] /Ascent 694 /CapHeight 655 /Descent -216 /ItalicAngle 0 /StemV 150 /XHeight 459 /FontFile2 62 0 R /CIDSet 61 0 R >>
+endobj
+63 0 obj
+<< /Filter /FlateDecode /Length 631 >>        
+stream
+xÚ…”QoÚ0…ßó+¼‡JíÅ‰*„TĞº¶*Õ´=BbºH ø÷sü…Vš¦	Äß{Ï9Vì«/Ï«Á}Qoì@İJñbõ©Éí û¾>WWó:?ímÕ>Z[Øâ²z¼ÏM¯l+®³å|Y•í+^VùîTØKÕ¿‹fö­¬>J:qıj^¾e‹__åÆ6ë¶¬«•mÊí`VïŠì:_Ëvç:ş_,\…ø¤Bøq?lstïDx+¥tU‘Õû.í1öÅğ’a[VEÓÛ›.DF¢(ó¶'ÿ›ïİ¶uÍ«ó±µûeµ­ƒÉD_Üâ±mÎŞıM0|j
+g§z×Ÿøtu«Óá°³'!ƒéTvëÆ»={\ï­v[±,ÜjÙ?Û“¾×óÁŠÈsˆñ¼.ìñ°Î]Sõfƒ‰Û9ã>ÓÀVÅ_ë’®Ít—¿ÉûRş{İøA37HÊh4õ”AcÈ@™§PBsH{R¡§Ò=%‚FP¡Ä“b¦f¦Š )O±„b(‚PˆQP(Ä(h¼$xÑô%ôiúút
+iˆ)I?…ì	ÙãZ@øLğ£—¢£—¢£—¢£—¢£—¢³ó);Ÿ2sæ§¨lŞ‘½5÷ê:òzjái%!ÖT¿¦ ¦,4¤ ÒPÅĞJ¡14‚î¡14ƒî¡šA¸V¸^, 9d ¿ŸÊHÈ@$Ò$2$âÍR†DšD†š†¼gÊ¤P‘H“ÈH“ÈàZãÚàZãÚàš÷S\kïZK\k`¢ºÃØİ/ïç??5;üşò§»;×eeßï©C}èºü×_p—‹·£'ü´W‹º
+endstream
+endobj
+19 0 obj
+<< /Type /Font /Subtype /Type0 /Encoding /Identity-H /BaseFont /RKCEYG+LiberationSerif-Bold /DescendantFonts [ 64 0 R ] /ToUnicode 63 0 R >>
+endobj
+64 0 obj
+<< /Type /Font /Subtype /CIDFontType2 /CIDToGIDMap /Identity /BaseFont /RKCEYG+LiberationSerif-Bold /FontDescriptor 60 0 R /W 59 0 R /CIDSystemInfo << /Registry (Adobe) /Ordering (Identity) /Supplement 0 >> >>
+endobj
+24 0 obj
+<< /Type /Pages  /Count 1 /Kids [ 5 0 R ] >>
+endobj
+65 0 obj
+<< /Type /Outlines /First 27 0 R /Last 27 0 R /Count 1 >>
+endobj
+33 0 obj
+<< /Title 34 0 R /A 32 0 R /Parent 27 0 R /Prev 30 0 R >>
+endobj
+30 0 obj
+<< /Title 31 0 R /A 29 0 R /Parent 27 0 R /Next 33 0 R >>
+endobj
+27 0 obj
+<< /Title 28 0 R /A 26 0 R /Parent 65 0 R /First 30 0 R /Last 33 0 R /Count -2 >>
+endobj
+66 0 obj
+<< /Names [ (Doc-Start) 18 0 R (page.1) 17 0 R ] /Limits [ (Doc-Start) (page.1) ] >>
+endobj
+67 0 obj
+<< /Dests 66 0 R >>
+endobj
+68 0 obj
+<< /Type /Catalog /Pages 24 0 R /Outlines 65 0 R /Names 67 0 R /PageMode/UseOutlines/Lang(ru-RU)/Metadata 14 0 R /OpenAction 4 0 R >>
+endobj
+69 0 obj
+<< /Title(\376\377\000A\000l\000g\000o\000r\000i\000t\000h\000m\000i\000c\000\040\000P\000l\000a\000n\000e\000t\000o\000i\000d\000\040\000D\000o\000c\000u\000m\000e\000n\000t)/Subject(\376\377\000A\000l\000g\000o\000r\000i\000t\000h\000m\000i\000c\000\040\000P\000l\000a\000n\000e\000t\000o\000i\000d\000\040\000D\000o\000c\000u\000m\000e\000n\000t)/Creator(\376\377\000L\000a\000T\000e\000X\000\040\000v\000i\000a\000\040\000p\000a\000n\000d\000o\000c)/Producer(\376\377\000Z\000e\000t\000t\000l\000r\000\040\000+\000\040\000M\000e\000r\000m\000a\000i\000d\000.\000j\000s\000\040\000+\000\040\000P\000a\000n\000d\000o\000c\000\040\000+\000\040\000L\000u\000a\000L\000a\000T\000e\000X)/Trapped/False /CreationDate (D:20250930190218+03'00') /ModDate (D:20250930190218+03'00') /PTEX.FullBanner (This is LuaHBTeX, Version 1.18.1 (MiKTeX 24.4)) >>
+endobj
+xref
+0 70
+0000000000 65535 f 
+0000068564 00000 n 
+0000068584 00000 n 
+0000068604 00000 n 
+0000000020 00000 n 
+0000066215 00000 n 
+0000066418 00000 n 
+0000066653 00000 n 
+0000066882 00000 n 
+0000067115 00000 n 
+0000067359 00000 n 
+0000067600 00000 n 
+0000067840 00000 n 
+0000068045 00000 n 
+0000000069 00000 n 
+0000068391 00000 n 
+0000060159 00000 n 
+0000068272 00000 n 
+0000068332 00000 n 
+0000133154 00000 n 
+0000117798 00000 n 
+0000115993 00000 n 
+0000095809 00000 n 
+0000084730 00000 n 
+0000133537 00000 n 
+0000066346 00000 n 
+0000068657 00000 n 
+0000133820 00000 n 
+0000068703 00000 n 
+0000069115 00000 n 
+0000133746 00000 n 
+0000069161 00000 n 
+0000069357 00000 n 
+0000133672 00000 n 
+0000069403 00000 n 
+0000069567 00000 n 
+0000083917 00000 n 
+0000069815 00000 n 
+0000069920 00000 n 
+0000084152 00000 n 
+0000084887 00000 n 
+0000085113 00000 n 
+0000094990 00000 n 
+0000085459 00000 n 
+0000085572 00000 n 
+0000095226 00000 n 
+0000095968 00000 n 
+0000096196 00000 n 
+0000114908 00000 n 
+0000096888 00000 n 
+0000097009 00000 n 
+0000115137 00000 n 
+0000116145 00000 n 
+0000116366 00000 n 
+0000117109 00000 n 
+0000116398 00000 n 
+0000116491 00000 n 
+0000117352 00000 n 
+0000117958 00000 n 
+0000118164 00000 n 
+0000132207 00000 n 
+0000118672 00000 n 
+0000118787 00000 n 
+0000132442 00000 n 
+0000133311 00000 n 
+0000133598 00000 n 
+0000133918 00000 n 
+0000134019 00000 n 
+0000134055 00000 n 
+0000134205 00000 n 
+trailer
+<< /Size 70 /Root 68 0 R /Info 69 0 R /ID [ <E640AEA9B4BE48DB862EDE6D499B24D4> <E640AEA9B4BE48DB862EDE6D499B24D4> ] >>
+startxref
+135065
+%%EOF
